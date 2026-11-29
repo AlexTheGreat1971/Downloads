@@ -1,0 +1,18 @@
+[Helivanta.DiagnosticMessage] 2026-11-29T05:54:08.3124907Z
+Context: ThreadBuilder.coil-add-input
+stage=main-thread-start=maximum;operation=kNewBodyOperation;leadCm=0.075;revolutions=3.7411620770647467;heightCm=0.280587155779856;clockwiseRotation=True;taperAngleRad=0;profileClrType=System.__ComObject;axisStart2d=(0,0);axisEnd2d=(0,0.2805871557798558);axisLengthCm=0.2805871557798558
+---
+[2026-11-29 07:54:08] Построение НЕ ВЫПОЛНЕНО
+Выбранных рёбер: 1
+Параметры: внутренняя; стандарт: GOST; размер: M12 x 0.75; направление: правая; число заходов: 1; номинальный Ø: 12 мм; шаг: 0.75 мм; ход: 0.75 мм; зазор: 0 мм; сбег: Плавный (авто-резервный Coil при отказе Loft); длина: вся поверхность; выход инструмента: включён; скруглять: да; фаски: 0 / 1 мм
+Время до отказа: 5.1 с.
+Подсказка пользователю: Inventor не завершил один из этапов построения резьбы. Проверьте, что выбрано круговое ребро нужной цилиндрической поверхности, длины хватает для профиля и сбегов, а диаметр, шаг, ход, зазор и фаски согласованы с деталью. Если отказ возникает при создании геометрии, повторите попытку сначала без «Фаски», затем без «Скруглять» и «Выход инструмента за деталь», меняя по одному параметру. Если отказ связан с группировкой, не меняйте геометрию наугад: это отдельная проблема дерева построений. Модель не следует сохранять, пока не подтверждено её состояние.
+
+Меняйте по одному параметру и повторяйте построение после каждого шага: 1) отключите «Фаски»; 2) отключите «Скруглять»; 3) отключите «Выход инструмента за деталь» или выберите сбег «Упрощённый». Для конической резьбы дополнительно проверьте, что выбрана коническая поверхность и размер стандарта соответствует её диаметру. Если эти шаги не помогают, не перезаписывайте исходный файл: сначала убедитесь, что модель восстановлена, затем сохраните отдельную копию для дальнейшего разбора.
+Частичные тайминги отсутствуют.
+Полная техническая ошибка и стек:
+System.InvalidOperationException: Inventor не подтвердил добавление отдельного положительного объёма ограниченного режущего тела: main-thread-start=maximum; bodiesBeforeMask=2; bodiesBeforeCut=2; toolBodies=1; toolVolumeCm3=0
+   at ThreadPro.ThreadBuilder.<>c__DisplayClass111_0.<BuildAfterWallThicknessValidation>g__ApplySurfaceDomainClippedCutFeature|10(Object cutterFeature, String stage, List`1 temporaryObjects)
+   at ThreadPro.ThreadBuilder.BuildAfterWallThicknessValidation(Application app, ThreadTarget t, ThreadParams p, Boolean ownTransaction, String threadIdOverride)
+   at ThreadPro.ThreadBuilder.BuildAll(Application app, IList`1 targets, ThreadParams p)
+------------------------------------------------------------------------
