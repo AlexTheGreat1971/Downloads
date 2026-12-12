@@ -1,0 +1,361 @@
+[Helivanta.DiagnosticMessage] 2026-12-12T07:49:48.8482730Z
+Context: ThreadMetadataStore.TryResolveSelectedThreadMetadata.SelectedFolderResolved
+threadId=fce6a394c332495b9f2f11adba5be288; folderName=Резьба — Tr (ГОСТ 9484-81) · 20 x 4 (P2) · 2 захода · Правая (R); ownership=NativeBrowserNodeDefinition.AllReferencedNodes+parent-com-identity; descendantNativeObjectTraversal=false
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:49:48.8533833Z
+Context: ThreadMetadataStore.TryResolveSelectedThreadMetadata.Resolved
+threadId=fce6a394c332495b9f2f11adba5be288; selectSetCount=1; selectedBrowserNodeCount=1; candidateCount=2; distinctThreadIds=1; representativeType=System.__ComObject
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:49:49.5328407Z
+Context: ThreadEditService.TryGetFirstThreadHistoryAnchor.Resolved
+Insertion anchor resolved from validated metadata order; memberIndex=0; memberType=System.__ComObject; memberCount=36; browserNativeObjectTraversal=False.
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:49:51.0941347Z
+Context: ThreadBuilder.coil-orientation
+selectionMode=CircularEdge; startFromMaxAxial=False; nativeDirectionReversed=True; reverseSurfaceStartHand=True; rightHand=False; clockwiseRotation=True; heightCm=1.5; leadCm=0.6000000000000001; revolutions=2.4999999999999996; profileSegments=8
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:49:51.0973434Z
+Context: ThreadBuilder.coil-add-input
+stage=main-thread-start=minimum;operation=kCutOperation;leadCm=0.6000000000000001;revolutions=2.4999999999999996;heightCm=1.5;clockwiseRotation=True;taperAngleRad=0;profileClrType=System.__ComObject;axisStart2d=(0,0);axisEnd2d=(0,1.5);axisLengthCm=1.5
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:49:51.2433784Z
+Context: ThreadBuilder.coil-orientation
+selectionMode=CircularEdge; startFromMaxAxial=False; nativeDirectionReversed=True; reverseSurfaceStartHand=True; rightHand=False; clockwiseRotation=True; heightCm=1.3; leadCm=0.6000000000000001; revolutions=2.1666666666666665; profileSegments=8
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:49:51.2463923Z
+Context: ThreadBuilder.coil-add-input
+stage=main-thread-start=minimum;operation=kCutOperation;leadCm=0.6000000000000001;revolutions=2.1666666666666665;heightCm=1.3;clockwiseRotation=True;taperAngleRad=0;profileClrType=System.__ComObject;axisStart2d=(0,0);axisEnd2d=(0,1.2999999999999998);axisLengthCm=1.2999999999999998
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:49:51.3921110Z
+Context: ThreadBuilder.coil-orientation
+selectionMode=CircularEdge; startFromMaxAxial=False; nativeDirectionReversed=True; reverseSurfaceStartHand=True; rightHand=False; clockwiseRotation=True; heightCm=1.1; leadCm=0.6000000000000001; revolutions=1.8333333333333333; profileSegments=8
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:49:51.3953300Z
+Context: ThreadBuilder.coil-add-input
+stage=main-thread-start=minimum;operation=kCutOperation;leadCm=0.6000000000000001;revolutions=1.8333333333333333;heightCm=1.1;clockwiseRotation=True;taperAngleRad=0;profileClrType=System.__ComObject;axisStart2d=(0,0);axisEnd2d=(0,1.1);axisLengthCm=1.1
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:49:51.4616328Z
+Context: ThreadBuilder.coil-health-after-update
+stage=main-thread-start=minimum;healthStatus=kUpToDateHealth;axisReversedFallbackAllowed=False;radialFrameReversed=True;coilFeatureCount=3
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:49:52.6129121Z
+Context: ThreadBuilder.runout-segment-unhealthy-removed
+feature=Резьба: плавный сбег в начале 1/3; segment=1/8; healthStatus=kDriverLostHealth; factor=0.0625; segHeightCm=0.024999999999999994; revs=0.04166666666666665
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:49:52.7955202Z
+Context: ThreadBuilder.runout-segment-unhealthy-removed
+feature=Резьба: плавный сбег в начале 1/3; segment=2/8; healthStatus=kDriverLostHealth; factor=0.1875; segHeightCm=0.024999999999999994; revs=0.04166666666666665
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:49:52.9813365Z
+Context: ThreadBuilder.runout-segment-unhealthy-removed
+feature=Резьба: плавный сбег в начале 1/3; segment=3/8; healthStatus=kDriverLostHealth; factor=0.3125; segHeightCm=0.025000000000000022; revs=0.0416666666666667
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:49:53.1673070Z
+Context: ThreadBuilder.runout-segment-unhealthy-removed
+feature=Резьба: плавный сбег в начале 1/3; segment=4/8; healthStatus=kDriverLostHealth; factor=0.4375; segHeightCm=0.025000000000000022; revs=0.0416666666666667
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:49:53.3560962Z
+Context: ThreadBuilder.runout-segment-unhealthy-removed
+feature=Резьба: плавный сбег в начале 1/3; segment=5/8; healthStatus=kDriverLostHealth; factor=0.5625; segHeightCm=0.024999999999999967; revs=0.0416666666666666
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:49:53.5383233Z
+Context: ThreadBuilder.runout-segment-unhealthy-removed
+feature=Резьба: плавный сбег в начале 1/3; segment=6/8; healthStatus=kDriverLostHealth; factor=0.6875; segHeightCm=0.025000000000000022; revs=0.0416666666666667
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:49:53.7177020Z
+Context: ThreadBuilder.runout-segment-unhealthy-removed
+feature=Резьба: плавный сбег в начале 1/3; segment=7/8; healthStatus=kDriverLostHealth; factor=0.8125; segHeightCm=0.024999999999999967; revs=0.0416666666666666
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:49:53.8976692Z
+Context: ThreadBuilder.runout-segment-unhealthy-removed
+feature=Резьба: плавный сбег в начале 1/3; segment=8/8; healthStatus=kDriverLostHealth; factor=0.9375; segHeightCm=0.025000000000000022; revs=0.0416666666666667
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:49:55.2288159Z
+Context: ThreadBuilder.runout-segment-unhealthy-removed
+feature=Резьба: плавный сбег в начале 2/3; segment=1/8; healthStatus=kDriverLostHealth; factor=0.0625; segHeightCm=0.024999999999999994; revs=0.04166666666666665
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:49:55.4600683Z
+Context: ThreadBuilder.runout-segment-unhealthy-removed
+feature=Резьба: плавный сбег в начале 2/3; segment=2/8; healthStatus=kDriverLostHealth; factor=0.1875; segHeightCm=0.024999999999999994; revs=0.04166666666666665
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:49:55.7247881Z
+Context: ThreadBuilder.runout-segment-unhealthy-removed
+feature=Резьба: плавный сбег в начале 2/3; segment=3/8; healthStatus=kDriverLostHealth; factor=0.3125; segHeightCm=0.025000000000000022; revs=0.0416666666666667
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:49:55.9406495Z
+Context: ThreadBuilder.runout-segment-unhealthy-removed
+feature=Резьба: плавный сбег в начале 2/3; segment=4/8; healthStatus=kDriverLostHealth; factor=0.4375; segHeightCm=0.025000000000000022; revs=0.0416666666666667
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:49:56.1644904Z
+Context: ThreadBuilder.runout-segment-unhealthy-removed
+feature=Резьба: плавный сбег в начале 2/3; segment=5/8; healthStatus=kDriverLostHealth; factor=0.5625; segHeightCm=0.024999999999999967; revs=0.0416666666666666
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:49:56.9319180Z
+Context: ThreadBuilder.runout-segment-unhealthy-removed
+feature=Резьба: плавный сбег в начале 2/3; segment=6/8; healthStatus=kDriverLostHealth; factor=0.6875; segHeightCm=0.025000000000000022; revs=0.0416666666666667
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:49:57.1503054Z
+Context: ThreadBuilder.runout-segment-unhealthy-removed
+feature=Резьба: плавный сбег в начале 2/3; segment=7/8; healthStatus=kDriverLostHealth; factor=0.8125; segHeightCm=0.024999999999999967; revs=0.0416666666666666
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:49:57.3639459Z
+Context: ThreadBuilder.runout-segment-unhealthy-removed
+feature=Резьба: плавный сбег в начале 2/3; segment=8/8; healthStatus=kDriverLostHealth; factor=0.9375; segHeightCm=0.025000000000000022; revs=0.0416666666666667
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:50:03.9194036Z
+Context: ThreadBuilder.surface-boundary-ring-created
+feature=Резьба: приведение диаметра; operation=kJoinOperation; clipJoin=False; trimNotRequiredByExactDisjointness=True; trimSurfaceCount=0; startMm=0.957; endMm=15; rLowMm=8.5; rHighMm=10.2
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:50:05.8176046Z
+Context: ThreadMetadataStore.CollectSelectedBrowserNodes.SelectedNodeInventory
+depth=1; nativeType=System.__ComObject; isBrowserFolder=True; expanded=False; label=Резьба — S (ГОСТ 10177-82) · 20 x 2 · 1 заход · Правая (R) · Прямой профиль
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:50:05.8626695Z
+Context: ThreadMetadataStore.TryResolveSelectedThreadMetadata.SelectedFolderExpansionPreserved
+Primary thread BrowserFolder expansion state is preserved during COM-identity ownership resolution; folderName=Резьба — S (ГОСТ 10177-82) · 20 x 2 · 1 заход · Правая (R) · Прямой профиль; expandedBeforeResolution=False; expandedPropertyMutation=false
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:50:06.0358015Z
+Context: ThreadMetadataStore.TryResolveSelectedManagedThreadFolder.Resolved
+threadId=16a261dd6fbe4ece9cc8d4564c9caa37; rootFolderIdentityMatches=1; ownership=NativeBrowserNodeDefinition.AllReferencedNodes+parent-com-identity; nameOnly=false
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:50:06.0367699Z
+Context: ThreadMetadataStore.TryResolveSelectedThreadMetadata.SelectedFolderResolved
+threadId=16a261dd6fbe4ece9cc8d4564c9caa37; folderName=Резьба — S (ГОСТ 10177-82) · 20 x 2 · 1 заход · Правая (R) · Прямой профиль; ownership=NativeBrowserNodeDefinition.AllReferencedNodes+parent-com-identity; descendantNativeObjectTraversal=false
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:50:06.0408802Z
+Context: ThreadMetadataStore.TryResolveSelectedThreadMetadata.Resolved
+threadId=16a261dd6fbe4ece9cc8d4564c9caa37; selectSetCount=1; selectedBrowserNodeCount=1; candidateCount=2; distinctThreadIds=1; representativeType=System.__ComObject
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:50:08.3132321Z
+Context: ThreadBuilder.surface-boundary-ring-created
+feature=Резьба: приведение диаметра; operation=kJoinOperation; clipJoin=False; trimNotRequiredByExactDisjointness=True; trimSurfaceCount=0; startMm=-0; endMm=13; rLowMm=7; rHighMm=10.4
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:50:08.4164766Z
+Context: ThreadBuilder.coil-orientation
+selectionMode=CircularEdge; startFromMaxAxial=False; nativeDirectionReversed=True; reverseSurfaceStartHand=True; rightHand=False; clockwiseRotation=True; heightCm=0.6999999999999997; leadCm=0.4; revolutions=1.7499999999999993; profileSegments=8
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:50:08.4205405Z
+Context: ThreadBuilder.coil-add-input
+stage=main-thread-start=minimum;operation=kCutOperation;leadCm=0.4;revolutions=1.7499999999999993;heightCm=0.6999999999999997;clockwiseRotation=True;taperAngleRad=0;profileClrType=System.__ComObject;axisStart2d=(0,0);axisEnd2d=(0,0.6999999999999997);axisLengthCm=0.6999999999999997
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:50:12.6603491Z
+Context: ThreadBuilder.simple-cylinder-fast-path-proof
+selectionMode=CircularEdge; simpleCylindricalFastPath=True; proof=[proof=simple-axisymmetric-cylinder-with-two-axial-planar-caps;startStationCm=-0;endStationCm=4.5;targetLengthCm=4.5;start=[stationCm=-0;planeStationCm=0;axisAlignment=1;circleRadiusCm=1.5];end=[stationCm=4.5;planeStationCm=4.5;axisAlignment=1;circleRadiusCm=1.5];base=[selectionMode=CircularEdge; circularEdges=2; axialSeamEdges=0; unsupportedEdges=0; radiusToleranceCm=0.005; axialToleranceCm=0.002]]
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:50:12.6635942Z
+Context: ThreadBuilder.surface-boundary-trim-surfaces-assessed
+; surfaceType=kCylinderSurface; axialLengthMm=45; fullLength=False; materialAddRingExpected=False; simpleCylindricalFastPath=True; selectionMode=CircularEdge; startFromMaxAxial=False
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:50:12.7585284Z
+Context: ThreadBuilder.coil-orientation
+selectionMode=CircularEdge; startFromMaxAxial=False; nativeDirectionReversed=True; reverseSurfaceStartHand=True; rightHand=True; clockwiseRotation=False; heightCm=1; leadCm=0.4; revolutions=2.5; profileSegments=8
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:50:12.7614193Z
+Context: ThreadBuilder.coil-add-input
+stage=main-thread-start=minimum;operation=kCutOperation;leadCm=0.4;revolutions=2.5;heightCm=1;clockwiseRotation=False;taperAngleRad=0;profileClrType=System.__ComObject;axisStart2d=(0,0);axisEnd2d=(0,1);axisLengthCm=1
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:50:12.8859605Z
+Context: ThreadBuilder.coil-orientation
+selectionMode=CircularEdge; startFromMaxAxial=False; nativeDirectionReversed=True; reverseSurfaceStartHand=True; rightHand=True; clockwiseRotation=False; heightCm=0.7999999999999999; leadCm=0.4; revolutions=1.9999999999999998; profileSegments=8
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:50:12.8888508Z
+Context: ThreadBuilder.coil-add-input
+stage=main-thread-start=minimum;operation=kCutOperation;leadCm=0.4;revolutions=1.9999999999999998;heightCm=0.7999999999999999;clockwiseRotation=False;taperAngleRad=0;profileClrType=System.__ComObject;axisStart2d=(0,0);axisEnd2d=(0,0.7999999999999998);axisLengthCm=0.7999999999999998
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:50:15.1178724Z
+Context: ThreadBuilder.Metadata.SourceTargetPreserved
+selectionMode=CircularEdge; sourceRadiusCm=1.5; workingRadiusCm=1.5; sourceLengthCm=4.5; sourceFramePreserved=true
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:50:18.9881068Z
+Context: ThreadBuilder.coil-orientation
+selectionMode=CircularEdge; startFromMaxAxial=False; nativeDirectionReversed=True; reverseSurfaceStartHand=True; rightHand=True; clockwiseRotation=False; heightCm=0.8999999999999999; leadCm=0.6; revolutions=1.5; profileSegments=8
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:50:18.9912014Z
+Context: ThreadBuilder.coil-add-input
+stage=main-thread-start=minimum;operation=kCutOperation;leadCm=0.6;revolutions=1.5;heightCm=0.8999999999999999;clockwiseRotation=False;taperAngleRad=0;profileClrType=System.__ComObject;axisStart2d=(0,0);axisEnd2d=(0,0.8999999999999999);axisLengthCm=0.8999999999999999
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:50:19.2351584Z
+Context: ThreadBuilder.coil-orientation
+selectionMode=CircularEdge; startFromMaxAxial=False; nativeDirectionReversed=True; reverseSurfaceStartHand=True; rightHand=True; clockwiseRotation=False; heightCm=0.5999999999999999; leadCm=0.6; revolutions=0.9999999999999998; profileSegments=8
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:50:19.2381886Z
+Context: ThreadBuilder.coil-add-input
+stage=main-thread-start=minimum;operation=kCutOperation;leadCm=0.6;revolutions=0.9999999999999998;heightCm=0.5999999999999999;clockwiseRotation=False;taperAngleRad=0;profileClrType=System.__ComObject;axisStart2d=(0,0);axisEnd2d=(0,0.5999999999999996);axisLengthCm=0.5999999999999996
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:50:19.3161402Z
+Context: ThreadBuilder.coil-health-after-update
+stage=main-thread-start=minimum;healthStatus=kUpToDateHealth;axisReversedFallbackAllowed=False;radialFrameReversed=True;coilFeatureCount=4
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:50:28.3571558Z
+Context: ThreadEditService.TryGetFirstThreadHistoryAnchor.Resolved
+Insertion anchor resolved from validated metadata order; memberIndex=0; memberType=System.__ComObject; memberCount=42; browserNativeObjectTraversal=False.
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:50:29.6263112Z
+Context: ThreadEditService.ResolveOriginalTarget.EdgeInventory
+bodies=2;faces=6;cylinderFaces=2;radiusFaces=2;edges=4;circularEdges=4;selectedEdgeCenterMatches=1;analyzed=1;externalMatches=1;radiusMatches=1;lengthMatches=1;analyzedCenterMatches=1;axisMatches=1;acceptedUniqueIdentities=1;snapshotRadiusCm=1.5;snapshotLengthCm=4.5;snapshotCenter=0,0,4,5;snapshotAxis=-0,-0,-1;snapshotExternal=True;snapshotStartShoulder=False;snapshotEndShoulder=False
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:50:30.5505422Z
+Context: ThreadBuilder.coil-orientation
+selectionMode=CircularEdge; startFromMaxAxial=False; nativeDirectionReversed=True; reverseSurfaceStartHand=True; rightHand=False; clockwiseRotation=True; heightCm=1.05; leadCm=0.3; revolutions=3.5000000000000004; profileSegments=8
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:50:30.5539137Z
+Context: ThreadBuilder.coil-add-input
+stage=main-thread-start=minimum;operation=kCutOperation;leadCm=0.3;revolutions=3.5000000000000004;heightCm=1.05;clockwiseRotation=True;taperAngleRad=0;profileClrType=System.__ComObject;axisStart2d=(0,0);axisEnd2d=(0,1.0499999999999998);axisLengthCm=1.0499999999999998
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:50:30.8085049Z
+Context: ThreadBuilder.coil-orientation
+selectionMode=CircularEdge; startFromMaxAxial=False; nativeDirectionReversed=True; reverseSurfaceStartHand=True; rightHand=False; clockwiseRotation=True; heightCm=0.9; leadCm=0.3; revolutions=3; profileSegments=8
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:50:30.8116058Z
+Context: ThreadBuilder.coil-add-input
+stage=main-thread-start=minimum;operation=kCutOperation;leadCm=0.3;revolutions=3;heightCm=0.9;clockwiseRotation=True;taperAngleRad=0;profileClrType=System.__ComObject;axisStart2d=(0,0);axisEnd2d=(0,0.8999999999999999);axisLengthCm=0.8999999999999999
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:50:42.1704224Z
+Context: ThreadEditService.ResolveOriginalTarget.EdgeInventory
+bodies=2;faces=101;cylinderFaces=5;radiusFaces=2;edges=173;circularEdges=4;selectedEdgeCenterMatches=1;analyzed=1;externalMatches=1;radiusMatches=1;lengthMatches=1;analyzedCenterMatches=1;axisMatches=1;acceptedUniqueIdentities=1;snapshotRadiusCm=1.5;snapshotLengthCm=4.5;snapshotCenter=5,0,4,5;snapshotAxis=-0,-0,-1;snapshotExternal=True;snapshotStartShoulder=False;snapshotEndShoulder=False
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:50:43.1296879Z
+Context: ThreadBuilder.coil-orientation
+selectionMode=CircularEdge; startFromMaxAxial=False; nativeDirectionReversed=True; reverseSurfaceStartHand=True; rightHand=False; clockwiseRotation=True; heightCm=1; leadCm=0.4; revolutions=2.5; profileSegments=8
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:50:43.1331760Z
+Context: ThreadBuilder.coil-add-input
+stage=main-thread-start=minimum;operation=kCutOperation;leadCm=0.4;revolutions=2.5;heightCm=1;clockwiseRotation=True;taperAngleRad=0;profileClrType=System.__ComObject;axisStart2d=(0,0);axisEnd2d=(0,1);axisLengthCm=1
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:50:43.3764845Z
+Context: ThreadBuilder.coil-orientation
+selectionMode=CircularEdge; startFromMaxAxial=False; nativeDirectionReversed=True; reverseSurfaceStartHand=True; rightHand=False; clockwiseRotation=True; heightCm=0.7999999999999999; leadCm=0.4; revolutions=1.9999999999999998; profileSegments=8
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:50:43.3795777Z
+Context: ThreadBuilder.coil-add-input
+stage=main-thread-start=minimum;operation=kCutOperation;leadCm=0.4;revolutions=1.9999999999999998;heightCm=0.7999999999999999;clockwiseRotation=True;taperAngleRad=0;profileClrType=System.__ComObject;axisStart2d=(0,0);axisEnd2d=(0,0.7999999999999998);axisLengthCm=0.7999999999999998
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:50:53.5707071Z
+Context: ThreadBuilder.simple-cylinder-fast-path-proof
+selectionMode=CircularEdge; simpleCylindricalFastPath=True; proof=[proof=simple-axisymmetric-cylinder-with-two-axial-planar-caps;startStationCm=0;endStationCm=4.5;targetLengthCm=4.5;start=[stationCm=0;planeStationCm=0;axisAlignment=1;circleRadiusCm=1];end=[stationCm=4.5;planeStationCm=4.5;axisAlignment=1;circleRadiusCm=1];base=[selectionMode=CircularEdge; circularEdges=2; axialSeamEdges=0; unsupportedEdges=0; radiusToleranceCm=0.005; axialToleranceCm=0.002]]
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:50:53.5738828Z
+Context: ThreadBuilder.surface-boundary-trim-surfaces-assessed
+simple-axisymmetric-axial-plane-fast-path;proof=simple-axisymmetric-cylinder-with-two-axial-planar-caps;startStationCm=0;endStationCm=4.5;targetLengthCm=4.5;start=[stationCm=0;planeStationCm=0;axisAlignment=1;circleRadiusCm=1];end=[stationCm=4.5;planeStationCm=4.5;axisAlignment=1;circleRadiusCm=1];base=[selectionMode=CircularEdge; circularEdges=2; axialSeamEdges=0; unsupportedEdges=0; radiusToleranceCm=0.005; axialToleranceCm=0.002]; surfaceType=kCylinderSurface; axialLengthMm=45; fullLength=False; materialAddRingExpected=True; simpleCylindricalFastPath=True; selectionMode=CircularEdge; startFromMaxAxial=False; simpleAxialRingClip=[0,4.5]cm; trimSolidSkipped=True; planeGridSkipped=True
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:50:53.6436395Z
+Context: ThreadBuilder.surface-boundary-ring-created
+feature=Резьба: приведение диаметра; operation=kJoinOperation; clipJoin=False; trimNotRequiredByExactDisjointness=True; trimSurfaceCount=0; startMm=6.957; endMm=21; rLowMm=8.917; rHighMm=10.2
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:50:53.6899798Z
+Context: ThreadBuilder.chamfer-terminal-boundaries-resolved
+mode=edge-selection; radiusCm=1; zoneRetry=True; surfaceBoundary=False; startEdges=1; endEdges=1; chamferMode=3
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:50:53.7910918Z
+Context: ThreadBuilder.coil-orientation
+selectionMode=CircularEdge; startFromMaxAxial=False; nativeDirectionReversed=False; reverseSurfaceStartHand=False; rightHand=True; clockwiseRotation=False; heightCm=1.0999999999999996; leadCm=0.2; revolutions=5.499999999999998; profileSegments=8
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:50:53.7939015Z
+Context: ThreadBuilder.coil-add-input
+stage=main-thread-start=minimum;operation=kCutOperation;leadCm=0.2;revolutions=5.499999999999998;heightCm=1.0999999999999996;clockwiseRotation=False;taperAngleRad=0;profileClrType=System.__ComObject;axisStart2d=(0,0);axisEnd2d=(0,1.0999999999999996);axisLengthCm=1.0999999999999996
+---
+[Helivanta.UIException] 2026-12-12T07:51:15.0408902Z
+Context: ThreadDialog.TryBeginEdit
+ThreadPro.RuntimeAuditInjectedThreadDialogEditParameterLoadException: Runtime Audit injected a one-shot failure after the selected thread's parameters had partially populated the edit form.
+   at ThreadPro.ThreadDialog.LoadEditParameters(ThreadParametersSnapshot p, String auditTargetThreadId)
+   at ThreadPro.ThreadDialog.TryBeginEditFromLoadedGroup(PartDocument doc, ThreadMetadataGroup group, String& error)
+---
+[Helivanta.UIException] 2026-12-12T07:51:32.0764141Z
+Context: PackagingThreadDialog.BeginEditFromMetadata
+ThreadPro.RuntimeAuditInjectedThreadDialogEditParameterLoadException: Runtime Audit injected a one-shot failure after the selected thread's parameters had partially populated the edit form.
+   at ThreadPro.PackagingThreadDialog.BeginEditFromMetadata(ThreadMetadataGroup group, String& error)
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:52:13.9386777Z
+Context: ThreadEditService.TryGetFirstThreadHistoryAnchor.Resolved
+Insertion anchor resolved from validated metadata order; memberIndex=0; memberType=System.__ComObject; memberCount=29; browserNativeObjectTraversal=False.
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:52:14.3548980Z
+Context: ThreadEditService.ResolveOriginalTarget.EdgeInventory
+bodies=1;faces=3;cylinderFaces=1;radiusFaces=1;edges=2;circularEdges=2;selectedEdgeCenterMatches=1;analyzed=1;externalMatches=1;radiusMatches=1;lengthMatches=1;analyzedCenterMatches=1;axisMatches=1;acceptedUniqueIdentities=1;snapshotRadiusCm=2;snapshotLengthCm=4.8;snapshotCenter=0,0,4,8;snapshotAxis=-0,-0,-1;snapshotExternal=True;snapshotStartShoulder=False;snapshotEndShoulder=False
+---
+[Helivanta.UIException] 2026-12-12T07:52:15.8144644Z
+Context: Suppressed/ThreadBuilder.CreateNamedBrowserFolder.BrowserPaneRefresh
+System.Runtime.InteropServices.COMException (0x80004005): Неопознанная ошибка (0x80004005 (E_FAIL))
+   at System.RuntimeType.InvokeMember(String name, BindingFlags bindingFlags, Binder binder, Object target, Object[] providedArgs, ParameterModifier[] modifiers, CultureInfo culture, String[] namedParams)
+   at System.RuntimeType.ForwardCallToInvokeMember(String memberName, BindingFlags flags, Object target, Object[] aArgs, Boolean[] aArgsIsByRef, Int32[] aArgsWrapperTypes, Type[] aArgsTypes, Type retType)
+   at Inventor.BrowserPaneObject.Refresh()
+   at ThreadPro.ThreadBuilder.CreateNamedBrowserFolder(Application app, PartDocument doc, BrowserPane pane, BrowserNode anchorBeforeFolder, IList`1 created, String baseName, Boolean exposeHistoryForMapping, Boolean allowExistingThreadFolderRepair, Boolean packagingThreadFolder, Boolean bestEffortExistingFolderRepairFailure)
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:52:17.8537747Z
+Context: ThreadEditService.TryGetFirstThreadHistoryAnchor.Resolved
+Insertion anchor resolved from validated metadata order; memberIndex=0; memberType=System.__ComObject; memberCount=26; browserNativeObjectTraversal=False.
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:52:47.0701564Z
+Context: ThreadEditService.TryGetFirstThreadHistoryAnchor.Resolved
+Insertion anchor resolved from validated metadata order; memberIndex=0; memberType=System.__ComObject; memberCount=13; browserNativeObjectTraversal=False.
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:52:47.3249329Z
+Context: ThreadEditService.ResolveOriginalTarget.EdgeInventory
+bodies=1;faces=4;cylinderFaces=2;radiusFaces=1;edges=2;circularEdges=2;selectedEdgeCenterMatches=1;analyzed=1;externalMatches=1;radiusMatches=1;lengthMatches=1;analyzedCenterMatches=1;axisMatches=1;acceptedUniqueIdentities=1;snapshotRadiusCm=0.6;snapshotLengthCm=5;snapshotCenter=0,0,5;snapshotAxis=-0,-0,-1;snapshotExternal=False;snapshotStartShoulder=False;snapshotEndShoulder=False
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:53:47.4048722Z
+Context: ThreadEditService.TryGetFirstThreadHistoryAnchor.Resolved
+Insertion anchor resolved from validated metadata order; memberIndex=0; memberType=System.__ComObject; memberCount=73; browserNativeObjectTraversal=False.
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:53:50.2633100Z
+Context: ThreadEditService.ResolveOriginalTarget.EdgeInventory
+bodies=1;faces=3;cylinderFaces=1;radiusFaces=1;edges=2;circularEdges=2;selectedEdgeCenterMatches=1;analyzed=1;externalMatches=1;radiusMatches=1;lengthMatches=1;analyzedCenterMatches=1;axisMatches=1;acceptedUniqueIdentities=1;snapshotRadiusCm=1.1;snapshotLengthCm=5;snapshotCenter=0,0,5;snapshotAxis=-0,-0,-1;snapshotExternal=True;snapshotStartShoulder=False;snapshotEndShoulder=False
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:54:58.4804081Z
+Context: NativeTaperedThreadBuilder.InternalMinorDiameterFromWrenchMakeup
+designation=Rc 1/2; metric=True; Derived minor=17.469 mm from WrenchMakeupDiameter=18.631 mm minus ThreadHeight=1.162 mm; ExternalPitchDiameter-WrenchMakeupDiameter check=1.162 mm; TapDrillDiameter was not used.
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:55:14.0165479Z
+Context: ThreadEditService.ResolveOriginalTarget.EdgeInventory
+bodies=1;faces=4;cylinderFaces=2;radiusFaces=1;edges=2;circularEdges=2;selectedEdgeCenterMatches=1;analyzed=1;externalMatches=1;radiusMatches=1;lengthMatches=1;analyzedCenterMatches=1;axisMatches=1;acceptedUniqueIdentities=1;snapshotRadiusCm=0.98;snapshotLengthCm=5;snapshotCenter=0,0,5;snapshotAxis=-0,-0,-1;snapshotExternal=False;snapshotStartShoulder=False;snapshotEndShoulder=False
+---
+[Helivanta.UIException] 2026-12-12T07:55:50.2807465Z
+Context: NativeThreadConversionService.StartEdgeAnalyze
+System.InvalidOperationException: Не удалось определить радиус выбранного торца конуса.
+   at ThreadPro.ThreadBuilder.Analyze(Application app, Edge edge)
+   at ThreadPro.NativeThreadConversionService.TryResolveStartEdge(Application app, ThreadFeature feature, Boolean expectedExternal, Edge& chosenEdge, ThreadTarget& chosenTarget, String& error, Boolean preferFreeEnd)
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:55:50.2818924Z
+Context: NativeThreadConversionService.StartEdgeInspectionIncomplete
+Неполная проверка ThreadFeature.StartEdge: прочитано элементов 1 из 1, круговых рёбер проверено 1. Причина: Не удалось проверить одну из круговых границ..
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:55:50.2853466Z
+Context: NativeThreadConversionService.StartEdgeResolutionFailed
+StartEdge failure=Неполная проверка ThreadFeature.StartEdge: прочитано элементов 1 из 1, круговых рёбер проверено 1. Причина: Не удалось проверить одну из круговых границ..; ThreadedFace fallback failure=ThreadedFace не содержит распознаваемой цилиндрической грани (граней: 1).
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:55:50.2861609Z
+Context: NativeThreadOverlapGuard.Enumerate.Interval
+Не удалось безопасно определить начальное ребро штатной резьбы по данным StartEdge и ThreadedFace Inventor. Преобразование не начато. Подробности записаны в журнал диагностики.
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:55:51.6531923Z
+Context: ThreadEditService.TryGetFirstThreadHistoryAnchor.Resolved
+Insertion anchor resolved from validated metadata order; memberIndex=0; memberType=System.__ComObject; memberCount=85; browserNativeObjectTraversal=False.
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:55:55.0768265Z
+Context: ThreadEditService.ResolveOriginalTarget.EdgeInventory
+bodies=1;faces=3;cylinderFaces=1;radiusFaces=1;edges=2;circularEdges=2;selectedEdgeCenterMatches=1;analyzed=1;externalMatches=1;radiusMatches=1;lengthMatches=1;analyzedCenterMatches=1;axisMatches=1;acceptedUniqueIdentities=1;snapshotRadiusCm=1.2;snapshotLengthCm=3;snapshotCenter=0,0,3;snapshotAxis=-0,-0,-1;snapshotExternal=True;snapshotStartShoulder=False;snapshotEndShoulder=False
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:56:44.1521068Z
+Context: NativeThreadConversionService.StartEdgeResolutionFailed
+StartEdge failure=Коллекция ThreadFeature.StartEdge пуста; ThreadedFace fallback failure=ThreadedFace не содержит распознаваемой цилиндрической грани (граней: 1).
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:56:45.5700356Z
+Context: ThreadEditService.TryGetFirstThreadHistoryAnchor.Resolved
+Insertion anchor resolved from validated metadata order; memberIndex=0; memberType=System.__ComObject; memberCount=91; browserNativeObjectTraversal=False.
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T07:57:43.4081951Z
+Context: ThreadEditService.ResolveOriginalTarget.EdgeInventory
+bodies=1;faces=3;cylinderFaces=1;radiusFaces=1;edges=2;circularEdges=2;selectedEdgeCenterMatches=1;analyzed=1;externalMatches=1;radiusMatches=1;lengthMatches=1;analyzedCenterMatches=1;axisMatches=1;acceptedUniqueIdentities=1;snapshotRadiusCm=1.1;snapshotLengthCm=3;snapshotCenter=0,0,3;snapshotAxis=-0,-0,-1;snapshotExternal=True;snapshotStartShoulder=False;snapshotEndShoulder=False
+---
+[Helivanta.UIException] 2026-12-12T07:57:44.9547910Z
+Context: ThreadEditService.TryReplace; stage=построение новой геометрии с шагом 1.814 мм; transactionOpened=True; rollbackVerified=True; modelSnapshotVerified=True; modelSnapshotFailure=abortSucceeded=True; updateSucceeded=True; activeDocumentMatches=True; restoredSnapshotCaptured=True; original=document={C4621C3F-4B37-7DFA-AE86-2FB1486A47E7}; bodies=1; faces=264; edges=600; workPlanes=31; sketches=29; revolve=1; chamfer=0; coil=27; sweep=0; loft=0; areaCm2=32.75450743321975; volumeCm3=10.791859011162192; centerOfMassCm=0.00015857884091797537,-0.0004240436026338275,1.4483304167299804; restored=document={C4621C3F-4B37-7DFA-AE86-2FB1486A47E7}; bodies=1; faces=264; edges=600; workPlanes=31; sketches=29; revolve=1; chamfer=0; coil=27; sweep=0; loft=0; areaCm2=32.75450743321975; volumeCm3=10.791859011162192; centerOfMassCm=0.00015857884091797537,-0.0004240436026338275,1.4483304167299804; recovery=Транзакция отменена; исходная группа проверена по метаданным и восстановлена.
+System.InvalidOperationException: Коническая резьба изменяет твёрдую геометрию: подготовит конус и вырежет физические витки. Сначала покажите предупреждение и получите явное подтверждение пользователя. Деталь не изменена.
+   at ThreadPro.NativeTaperedThreadBuilder.Build(Application app, ThreadTarget source, ThreadParams p)
+   at ThreadPro.ThreadBuilder.BuildAfterWallThicknessValidation(Application app, ThreadTarget t, ThreadParams p, Boolean ownTransaction, String threadIdOverride)
+   at ThreadPro.ThreadBuilder.Build(Application app, ThreadTarget t, ThreadParams p, Boolean ownTransaction, String threadIdOverride)
+   at ThreadPro.ThreadEditService.TryReplace(Application app, String threadId, ThreadParams replacement, ThreadTarget& rebuiltTarget, String& warning, String& error)
+---
+[Helivanta.DiagnosticMessage] 2026-12-12T08:00:33.2321043Z
+Context: ThreadEditService.ResolveOriginalTarget.EdgeInventory
+bodies=1;faces=4;cylinderFaces=2;radiusFaces=1;edges=2;circularEdges=2;selectedEdgeCenterMatches=1;analyzed=1;externalMatches=1;radiusMatches=1;lengthMatches=1;analyzedCenterMatches=1;axisMatches=1;acceptedUniqueIdentities=1;snapshotRadiusCm=0.9;snapshotLengthCm=3;snapshotCenter=0,0,3;snapshotAxis=-0,-0,-1;snapshotExternal=False;snapshotStartShoulder=False;snapshotEndShoulder=False
+---
