@@ -1,0 +1,36 @@
+[Helivanta.UIException] 2026-12-13T06:04:42.9718511Z
+Context: ThreadEditService.TryReplace; stage=построение новой геометрии с шагом 1.814 мм; transactionOpened=True; rollbackVerified=True; modelSnapshotVerified=True; modelSnapshotFailure=abortSucceeded=True; updateSucceeded=True; activeDocumentMatches=True; restoredSnapshotCaptured=True; original=document={E6A976A6-406E-9F90-A296-0D83640F3A8B}; bodies=1; faces=264; edges=600; workPlanes=31; sketches=29; revolve=1; chamfer=0; coil=27; sweep=0; loft=0; areaCm2=32.75450743321975; volumeCm3=10.791859011162192; centerOfMassCm=0.00015857884091797537,-0.0004240436026338275,1.4483304167299804; restored=document={E6A976A6-406E-9F90-A296-0D83640F3A8B}; bodies=1; faces=264; edges=600; workPlanes=31; sketches=29; revolve=1; chamfer=0; coil=27; sweep=0; loft=0; areaCm2=32.75450743321975; volumeCm3=10.791859011162192; centerOfMassCm=0.00015857884091797537,-0.0004240436026338275,1.4483304167299804; recovery=Транзакция отменена; исходная группа проверена по метаданным и восстановлена.
+System.InvalidOperationException: Коническая резьба изменяет твёрдую геометрию: подготовит конус и вырежет физические витки. Сначала покажите предупреждение и получите явное подтверждение пользователя. Деталь не изменена.
+   at ThreadPro.NativeTaperedThreadBuilder.Build(Application app, ThreadTarget source, ThreadParams p)
+   at ThreadPro.ThreadBuilder.BuildAfterWallThicknessValidation(Application app, ThreadTarget t, ThreadParams p, Boolean ownTransaction, String threadIdOverride)
+   at ThreadPro.ThreadBuilder.Build(Application app, ThreadTarget t, ThreadParams p, Boolean ownTransaction, String threadIdOverride)
+   at ThreadPro.ThreadEditService.TryReplace(Application app, String threadId, ThreadParams replacement, ThreadTarget& rebuiltTarget, String& warning, String& error)
+---
+[Helivanta.DiagnosticMessage] 2026-12-13T06:08:19.1453083Z
+Context: ThreadEditService.ResolveOriginalTarget.EdgeInventory
+bodies=1;faces=4;cylinderFaces=2;radiusFaces=1;edges=2;circularEdges=2;selectedEdgeCenterMatches=1;analyzed=1;externalMatches=1;radiusMatches=1;lengthMatches=1;analyzedCenterMatches=1;axisMatches=1;acceptedUniqueIdentities=1;snapshotRadiusCm=0.9;snapshotLengthCm=3;snapshotCenter=0,0,3;snapshotAxis=-0,-0,-1;snapshotExternal=False;snapshotStartShoulder=False;snapshotEndShoulder=False
+---
+[Helivanta.DiagnosticMessage] 2026-12-13T06:08:56.1113176Z
+Context: ThreadBuilder.simple-cylinder-fast-path-proof
+selectionMode=CylindricalSurface; simpleCylindricalFastPath=True; proof=[proof=simple-axisymmetric-cylinder-with-two-axial-planar-caps;startStationCm=0;endStationCm=5;targetLengthCm=5;start=[stationCm=0;planeStationCm=0;axisAlignment=1;circleRadiusCm=1.2];end=[stationCm=5;planeStationCm=5;axisAlignment=1;circleRadiusCm=1.2];base=[selectionMode=CylindricalSurface; circularEdges=2; axialSeamEdges=0; unsupportedEdges=0; radiusToleranceCm=0.005; axialToleranceCm=0.002]]
+---
+[Helivanta.DiagnosticMessage] 2026-12-13T06:08:56.1144335Z
+Context: ThreadBuilder.surface-boundary-trim-surfaces-assessed
+; surfaceType=kCylinderSurface; axialLengthMm=50; fullLength=False; materialAddRingExpected=False; simpleCylindricalFastPath=True; selectionMode=CylindricalSurface; startFromMaxAxial=False
+---
+[Helivanta.DiagnosticMessage] 2026-12-13T06:08:56.5262869Z
+Context: ThreadBuilder.coil-orientation
+selectionMode=CylindricalSurface; startFromMaxAxial=False; nativeDirectionReversed=False; reverseSurfaceStartHand=False; rightHand=True; clockwiseRotation=False; heightCm=0.7999999999999999; leadCm=0.2; revolutions=3.9999999999999996; profileSegments=8
+---
+[Helivanta.DiagnosticMessage] 2026-12-13T06:08:56.5336231Z
+Context: ThreadBuilder.coil-add-input
+stage=main-thread-start=minimum;operation=kCutOperation;leadCm=0.2;revolutions=3.9999999999999996;heightCm=0.7999999999999999;clockwiseRotation=False;taperAngleRad=0;profileClrType=System.__ComObject;axisStart2d=(0,0);axisEnd2d=(0,0.7999999999999999);axisLengthCm=0.7999999999999999
+---
+[Helivanta.DiagnosticMessage] 2026-12-13T06:08:57.5748911Z
+Context: ThreadBuilder.Metadata.SourceTargetPreserved
+selectionMode=CylindricalSurface; sourceRadiusCm=1.2; workingRadiusCm=1.2; sourceLengthCm=5; sourceFramePreserved=true
+---
+[Helivanta.DiagnosticMessage] 2026-12-13T06:08:59.0243294Z
+Context: NativeTaperedThreadBuilder.surface-target-accepted
+surface=selected-cylinder-face; startTerminalEdges=1; endTerminalEdges=1; endpointAngularCoverage=verified; startFromMaxAxial=True; startSideResolved=maximum
+---
