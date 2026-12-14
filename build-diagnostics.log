@@ -1,0 +1,397 @@
+[Helivanta.DiagnosticMessage] 2026-12-14T07:37:46.7862431Z
+Context: EdgeSelector.surface-start-side-resolved
+source=click-nearest-boundary; selected=maximum-axial; minimumBoundaryDistanceMm=75.928; maximumBoundaryDistanceMm=4.072; minimumBoundaryEdges=1; maximumBoundaryEdges=1; modelPositionAvailable=True; detail=candidateEdges=2; minimumGroup=1; maximumGroup=1; largestAxialGapMm=80; ambiguityToleranceMm=0.25; graphicsPick=True
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T07:37:51.2046527Z
+Context: ThreadBuilder.surface-boundary-side-orientation-resolved
+face={27AC7A4F-B617-025E-20E0-3E6D09122F7E}; surfaceType=kPlaneSurface; boundarySamples=15; tangentProjectionSamples=15; acceptedOrientationSamples=15; positiveVotes=0; negativeVotes=15; selectedSide=negative; maxSelectedProjectionErrorMm=0; signedDistanceRangeMm=[-0.01992,-0.01739]; liveRetry=False
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T07:37:51.2756133Z
+Context: ThreadBuilder.surface-boundary-side-orientation-resolved
+face={6B8FC091-E2BB-AF9C-9FD7-42236BF09220}; surfaceType=kPlaneSurface; boundarySamples=15; tangentProjectionSamples=15; acceptedOrientationSamples=15; positiveVotes=15; negativeVotes=0; selectedSide=positive; maxSelectedProjectionErrorMm=0; signedDistanceRangeMm=[0.01739,0.01992]; liveRetry=False
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T07:37:51.2800477Z
+Context: ThreadBuilder.surface-boundary-trim-surfaces-assessed
+edges=2; sampledEdges=2; boundaryLoops=2; adjacentFaceReferences=2; uniqueTrimSurfaces=2; provenNonIntersectingSurfaces=0; sameCylinderNeighbours=0; axiallyOutsideWindowFaces=0; axiallySkippedEdges=0; surfaceTypes=[kPlaneSurface]; sourceFaceLoops=[{27AC7A4F-B617-025E-20E0-3E6D09122F7E}:loops=1;{6B8FC091-E2BB-AF9C-9FD7-42236BF09220}:loops=2]; boundaryLoops=2; startLoop=1; oppositeLoop=2; startFromMaximumAxial=True; radiusCm=2.3; axial=[-0.07822,7.85]cm; surfaceType=kCylinderSurface; axialLengthMm=80; fullLength=True; materialAddRingExpected=True; selectionMode=CylindricalSurface; startFromMaxAxial=True; boundaryLoops=2; startLoop=1; oppositeLoop=2; startFromMaximumAxial=True; radiusCm=2.3; axial=[-0.07822,7.85]cm
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T07:37:51.4520781Z
+Context: ThreadBuilder.surface-boundary-ring-created
+feature=Резьба: приведение диаметра; operation=kJoinOperation; clipJoin=True; trimNotRequiredByExactDisjointness=False; trimSurfaceCount=2; startMm=-0.782; endMm=78.5; rLowMm=22.188; rHighMm=23.15
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T07:37:51.5689609Z
+Context: ThreadBuilder.surface-boundary-trim-surface-created
+face={27AC7A4F-B617-025E-20E0-3E6D09122F7E};surfaceType=kPlaneSurface;splitTool=exact-analytic-plane-construction-workplane;normalAlignment=1;planeDeviationMm=0;sourceBoundedFaceRetained=True;construction=True;removePositiveSide=True
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T07:37:51.5994143Z
+Context: ThreadBuilder.surface-boundary-trim-surface-created
+face={6B8FC091-E2BB-AF9C-9FD7-42236BF09220};surfaceType=kPlaneSurface;splitTool=exact-analytic-plane-construction-workplane;normalAlignment=-1;planeDeviationMm=0;sourceBoundedFaceRetained=True;construction=True;removePositiveSide=True
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T07:37:51.6412568Z
+Context: ThreadBuilder.surface-boundary-current-body-probe-filter
+currentBodyWitnessFilter=True;keep=150->150;remove=150->150;previousBoundaryRemovalExcluded=True
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T07:37:54.2819512Z
+Context: ThreadBuilder.surface-boundary-plane-ring-grid-witnesses
+method=planar-support-extension-with-local-bounded-face-anchor;axisPlaneDot=-1;boundedPlaneFace=True;planeIntersections=1920;eligibleAngularSectors=120;axialRejected=0;offPatchSamplesIgnored=1680;angularSectors=120;radialBands=16;keepAdded=240;removeAdded=240;keepAnchorSectors=120/120;removeAnchorSectors=120/120;sharedAnchorSectors=120/120;minimumAnchorSectors=96;keepAnchorRadialBands=2/16;removeAnchorRadialBands=2/16;minimumAnchorRadialBands=2;pointContainmentQueries=480;keepSign=-1;coverageSufficient=True
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T07:37:54.3091832Z
+Context: ThreadBuilder.surface-boundary-planar-exact-partition
+stage=Резьба: приведение диаметра;surface={27AC7A4F-B617-025E-20E0-3E6D09122F7E};known=False;inputVolumeCm3=10.862212209495766;keepSign=-1;predictedKeepCm3=NaN;predictedRemoveCm3=NaN;partitionMismatchCm3=NaN;allowedMismatchCm3=1.0862212209495766E-05;removeResult=transient-volume-read-failed;COMException;hresult=0x80004005;message=Неопознанная ошибка (0x80004005 (E_FAIL));keepResult=transient-volume-read-failed;COMException;hresult=0x80004005;message=Неопознанная ошибка (0x80004005 (E_FAIL));partition-identity-failed
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T07:37:54.3103174Z
+Context: ThreadBuilder.surface-boundary-surface-trim-executing
+stage=Резьба: приведение диаметра; surface={27AC7A4F-B617-025E-20E0-3E6D09122F7E}; surfaceType=kPlaneSurface; removePositiveSide=True; sourceIsParamReversed=False; probeDirection=oriented-splitter-normal; curvedProbeMethod=plane-grid-witnesses; volumeBeforeCm3=10.862212209495766; keepProbeCount=390; keepSeedCoverage=15/15; keepRadialBands=10/10; oppositeProbeCount=390; oppositeSampleCoverage=15/15; oppositeRadialBands=10/10; keepSampleCoverage=15/15; keepSampleRadialBands=10/10; boundaryLoops=1; retryInputPreserved=True; currentBodyFilter=currentBodyWitnessFilter=True;keep=150->150;remove=150->150;previousBoundaryRemovalExcluded=True; planeGridProofRequired=True; planeGridWitnessCoverageSufficient=True; planeRingGridWitnesses=method=planar-support-extension-with-local-bounded-face-anchor;axisPlaneDot=-1;boundedPlaneFace=True;planeIntersections=1920;eligibleAngularSectors=120;axialRejected=0;offPatchSamplesIgnored=1680;angularSectors=120;radialBands=16;keepAdded=240;removeAdded=240;keepAnchorSectors=120/120;removeAnchorSectors=120/120;sharedAnchorSectors=120/120;minimumAnchorSectors=96;keepAnchorRadialBands=2/16;removeAnchorRadialBands=2/16;minimumAnchorRadialBands=2;pointContainmentQueries=480;keepSign=-1;coverageSufficient=True; keepProbe=method=local-tangent-fallback;witnessPolicy=maximum-valid-interior-offset;searchOrder=largest-to-smallest;minimumOffsetCm=0.000001;maximumOffsetCm=0.4;pointContainmentQueries=150;exactSurfaceIntersections=0;noRealIntersections=0;axialRangeRejections=0;boundedPatchRejections=0;sampledSeeds=15/15;sampledRadialBands=10/10;lastIntersection=not-tested; removeProbe=method=local-tangent-fallback;witnessPolicy=maximum-valid-interior-offset;searchOrder=largest-to-smallest;minimumOffsetCm=0.000001;maximumOffsetCm=0.4;pointContainmentQueries=600;exactSurfaceIntersections=0;noRealIntersections=0;axialRangeRejections=0;boundedPatchRejections=0;sampledSeeds=15/15;sampledRadialBands=10/10;lastIntersection=not-tested
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T07:37:54.3585113Z
+Context: ThreadBuilder.surface-boundary-first-trim-arbitrated
+stage=Резьба: приведение диаметра;surface={27AC7A4F-B617-025E-20E0-3E6D09122F7E};removePositiveSide=True;firstResultKind=prediction-unavailable; firstResultVolumeCm3=0.10716683429909746; inputVolumeCm3=10.862212209495766; predictedKeepCm3=NaN; predictedRemoveCm3=NaN; partition=keepSign=-1;predictedKeepCm3=NaN;predictedRemoveCm3=NaN;partitionMismatchCm3=NaN;allowedMismatchCm3=1.0862212209495766E-05;removeResult=transient-volume-read-failed;COMException;hresult=0x80004005;message=Неопознанная ошибка (0x80004005 (E_FAIL));keepResult=transient-volume-read-failed;COMException;hresult=0x80004005;message=Неопознанная ошибка (0x80004005 (E_FAIL));partition-identity-failed
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T07:37:54.3978093Z
+Context: ThreadBuilder.surface-boundary-split-anchor-workpoint-consumed-after-trim
+stage=Резьба: приведение диаметра/consumed-original-workplane-before-retry;consumedAnchorType=System.__ComObject;removedStaleMetadataOwners=1;workpoint-inventory;collection=WorkPoints;inspected=3;identityMatches=0;access=Count+Item
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T07:37:54.4294858Z
+Context: ThreadBuilder.surface-boundary-retry-workplane-rebuilt
+workplane-rebuilt-after-trim-delete;pointDeviationCm=0;sourceNormalAlignment=1;originalNormalAlignment=1;planeDeviationCm=0;retryRemovePositiveSide=False
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T07:37:54.4386311Z
+Context: ThreadBuilder.surface-boundary-trim-retry-input-preserved
+surface={27AC7A4F-B617-025E-20E0-3E6D09122F7E}; retryUsesOriginalInput=True; initialOutputWasDeleted=True; originalToolConsumed=split-tool-inventory;collection=WorkPlanes;inspected=6;identityMatches=0;access=Count+Item; workplane-rebuilt-after-trim-delete;pointDeviationCm=0;sourceNormalAlignment=1;originalNormalAlignment=1;planeDeviationCm=0;retryRemovePositiveSide=False; split-tool-inventory;collection=WorkPlanes;inspected=7;identityMatches=1;access=Count+Item; reacquired-unique-body-signature;matches=1;faces=4;edges=4;volumeDeltaCm3=0
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T07:37:54.5070514Z
+Context: ThreadBuilder.surface-boundary-surface-trim-verified
+stage=Резьба: приведение диаметра; surface={27AC7A4F-B617-025E-20E0-3E6D09122F7E}; surfaceType=kPlaneSurface; volumeBeforeCm3=10.862212209495766; volumeAfterCm3=10.755045375196659; removedVolumeCm3=0.10716683429910745; volumeToleranceCm3=1.0862212209495767E-08; resultingFaces=4; matchingSurfaceTypeFaces=2; removePositiveSide=False; sideProbeCorrected=True; keepProbes=390; keepProbesRetained=True; keptFinal=390; oppositeProbes=390; oppositeProbesRemoved=True; oppositeRetainedFinal=0; oppositeSampleCoverage=15/15; oppositeRadialBands=10/10; boundaryLoops=1; exactPlanarDifferenceVerified=False; exactPlanarDifferenceDetail=transient-removed-difference-is-not-a-closed-solid
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T07:37:54.5101096Z
+Context: ThreadBuilder.surface-boundary-split-anchor-workpoint-retained
+stage=Резьба: приведение диаметра/surface-1/anchor-workpoint-inventory;workpoint-inventory;collection=WorkPoints;inspected=4;identityMatches=1;access=Count+Item
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T07:37:54.5114553Z
+Context: ThreadBuilder.surface-boundary-split-tool-owner-retained
+stage=Резьба: приведение диаметра/surface-1;surface={27AC7A4F-B617-025E-20E0-3E6D09122F7E};split-tool-inventory;collection=WorkPlanes;inspected=7;identityMatches=1;access=Count+Item
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T07:37:54.5151368Z
+Context: ThreadBuilder.surface-boundary-plane-disjoint-from-ring
+stage=Резьба: приведение диаметра; surface={6B8FC091-E2BB-AF9C-9FD7-42236BF09220}; surfaceType=kPlaneSurface; proof=analytic-infinite-plane-vs-finite-annular-ring; ringAxial=[-0.07822,7.85]cm; ringMaximumRadiusCm=2.315; signedDistanceEnvelope=[0.15000000000000036,8.07822]cm; radialReachCm=0; toleranceCm=1E-05; provenDisjoint=True
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T07:37:54.5170769Z
+Context: ThreadBuilder.surface-boundary-domain-trim-completed
+stage=Резьба: приведение диаметра; originalVolumeCm3=10.862212209495766; appliedTrimSurfaces=1; provenNoOpSurfaces=0; provenDisjointSurfaces=1; domain=boundaryLoops=2; startLoop=1; oppositeLoop=2; startFromMaximumAxial=True; radiusCm=2.3; axial=[-0.07822,7.85]cm
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T07:37:54.5485668Z
+Context: ThreadBuilder.surface-boundary-ring-joined
+stage=Резьба: приведение диаметра; boundarySurfaceCount=2; hostBody=Твердое тело1; ringWasTrimmedByActualBRepSurfacesAndVerified=True
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T07:37:54.5648520Z
+Context: ThreadBuilder.chamfer-terminal-boundaries-resolved
+surfaceType=kCylinderSurface; targetRadiusCm=2.2188101183952087; targetLengthCm=8; scannedCylinderFaces=1; validLoops=2; selectedStartLoop=1; selectedEndLoop=2; startEdges=1; endEdges=1; startAxial=[-0,0]cm; startMean=0cm; endAxial=[7.85,7.85]cm; endMean=7.849999999999997cm; startMeanFraction=0; endMeanFraction=0.9999999999999997; radialToleranceCm=0.005; surfaceBoundary=True; startEdges=1; endEdges=1; chamferMode=1
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T07:37:54.8043083Z
+Context: ThreadBuilder.coil-orientation
+selectionMode=CylindricalSurface; startFromMaxAxial=True; nativeDirectionReversed=True; reverseSurfaceStartHand=True; rightHand=True; clockwiseRotation=False; heightCm=7.699999999999999; leadCm=0.15; revolutions=51.33333333333333; profileSegments=10
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T07:37:54.8095768Z
+Context: ThreadBuilder.coil-add-input
+stage=main-thread-start=maximum;operation=kCutOperation;leadCm=0.15;revolutions=51.33333333333333;heightCm=7.699999999999999;clockwiseRotation=False;taperAngleRad=0;profileClrType=System.__ComObject;axisStart2d=(0,0);axisEnd2d=(0,7.699999999999999);axisLengthCm=7.699999999999999
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T07:37:56.3275925Z
+Context: ThreadBuilder.coil-health-after-update
+stage=main-thread-start=maximum;healthStatus=kUpToDateHealth;axisReversedFallbackAllowed=False;radialFrameReversed=True;coilFeatureCount=1
+---
+[Helivanta.UIException] 2026-12-14T07:38:06.0328661Z
+Context: Suppressed/ThreadBuilder.CollectCreatedTopLevelBrowserNodes.GetBrowserNodeFromObject
+System.Runtime.InteropServices.COMException (0x80004005): Неопознанная ошибка (0x80004005 (E_FAIL))
+   at System.RuntimeType.InvokeMember(String name, BindingFlags bindingFlags, Binder binder, Object target, Object[] providedArgs, ParameterModifier[] modifiers, CultureInfo culture, String[] namedParams)
+   at System.RuntimeType.ForwardCallToInvokeMember(String memberName, BindingFlags flags, Object target, Object[] aArgs, Boolean[] aArgsIsByRef, Int32[] aArgsWrapperTypes, Type[] aArgsTypes, Type retType)
+   at Inventor.BrowserPaneObject.GetBrowserNodeFromObject(Object NativeObject)
+   at ThreadPro.ThreadBuilder.CollectCreatedTopLevelBrowserNodes(Application app, PartDocument doc, BrowserPane pane, IList`1 created, Int64& snapshotMs, Int64& fallbackLookupMs)
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T07:38:06.1220384Z
+Context: ThreadBuilder.Metadata.SourceTargetPreserved
+selectionMode=CylindricalSurface; sourceRadiusCm=2.3; workingRadiusCm=2.2188101183952087; sourceLengthCm=8; sourceFramePreserved=true
+---
+[2026-12-14 09:38:16] Построение успешно
+Резьб: 1; заходов всего: 1
+Параметры: внутренняя; стандарт: ISO; размер: M46 x 1.5; режим размера: по данным пользователя (нет в таблице стандарта); направление: правая; число заходов: 1; сбег: Плавный (авто-резервный Coil при отказе Loft); длина: вся поверхность; зазор: 0 мм; фаски: 1 / 1 мм
+Общее время: 25.3 с.
+Сбег Loft (плавный): длина 1,5 мм; 1 шага, 1 об.; 13 сеч., 13 вершин; подготовка профиля 0 мс, создание WorkPlane/Sketch/Profile 3260 мс, Loft.Add 347 мс, всего этапа 3962 мс.
+Сбег Loft (плавный): длина 1,5 мм; 1 шага, 1 об.; 12 сеч., 13 вершин; подготовка профиля 0 мс, создание WorkPlane/Sketch/Profile 4914 мс, Loft.Add 379 мс, всего этапа 5687 мс.
+Основная резьба: фаски/проточки/подготовка 3302 мс; WorkPlane/Sketch/Profile 198 мс; Coil.Add 777 мс; прочее этапа 747 мс; всего этапа 1722 мс. Подготовка группировки 136 мс; папки дерева 137 мс.
+Папка «Резьба — ISO · M46 x 1.5 · 1 заход · Правая (R)»: объектов 65, узлов сгруппировано 57; TopNode 0 мс, поиск имени 1 мс, снимок дерева 9 мс, резервный поиск узлов 2 мс, создание + группировка 26 мс (batch BrowserNodes), резервные folder.Add 0 мс, BrowserNode папки 0 мс, SetEndOfPart 38 мс, Reorder 0 мс, всего 125 мс.
+Фиксация транзакции/обновление документа: 411 мс.
+Метаданные редактирования: ID dc661fc5d90844c79fc156512684fc84; объектов 65
+Предупреждение: Подготовка внутренней резьбы Ø46 × 1,5 мм: исходное отверстие Ø46 мм будет предварительно заполнено материалом кольцом до малого диаметра внутреннего профиля Ø44,376 мм (изменение диаметра 1,624 мм). Затем винтовой профиль сформирует резьбу до номинального Ø46 мм. Номинальный диаметр в параметрах не меняется. Проверьте, что добавление материала допустимо.
+------------------------------------------------------------------------
+[Helivanta.DiagnosticMessage] 2026-12-14T07:38:42.8355479Z
+Context: EdgeSelector.surface-start-side-resolved
+source=click-nearest-boundary; selected=maximum-axial; minimumBoundaryDistanceMm=76.194; maximumBoundaryDistanceMm=3.81; minimumBoundaryEdges=1; maximumBoundaryEdges=1; modelPositionAvailable=True; detail=candidateEdges=2; minimumGroup=1; maximumGroup=1; largestAxialGapMm=80; ambiguityToleranceMm=0.25; graphicsPick=True
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T07:38:49.5683784Z
+Context: NativeTaperedThreadBuilder.surface-target-accepted
+surface=selected-cylinder-face; startEdgeType=kCircleCurve; endEdgeType=kCircleCurve; startFromMaxAxial=True; startSideResolved=maximum
+---
+[Helivanta.UIException] 2026-12-14T07:39:18.7181007Z
+Context: ThreadBuilder.GetUserFacingError:TaperedPhysicalGrooveCreationFailed; Physical tapered-thread groove creation failed; exception=System.InvalidOperationException: Не удалось создать физическую спиральную канавку на конической поверхности: Не удалось создать коническую фаску «Фаска конической резьбы у начала». Вся транзакция будет отменена. Причина: Фаска конической резьбы у начала не удалил измеримый объём материала.
+ ---> System.InvalidOperationException: Не удалось создать коническую фаску «Фаска конической резьбы у начала». Вся транзакция будет отменена. Причина: Фаска конической резьбы у начала не удалил измеримый объём материала.
+ ---> System.InvalidOperationException: Фаска конической резьбы у начала не удалил измеримый объём материала.
+   at ThreadPro.NativeTaperedThreadBuilder.<>c__DisplayClass19_0.<CreatePhysicalThreadGroove>g__AddTaperedChamferCut|8(String featureName, Boolean atStart)
+   --- End of inner exception stack trace ---
+   at ThreadPro.NativeTaperedThreadBuilder.<>c__DisplayClass19_0.<CreatePhysicalThreadGroove>g__AddTaperedChamferCut|8(String featureName, Boolean atStart)
+   at ThreadPro.NativeTaperedThreadBuilder.CreatePhysicalThreadGroove(Application app, PartDocument doc, ThreadTarget source, ThreadParams p, PreparedHost host, Double desiredStartRadiusCm, Double hostLengthCm, Double diameterRatio, Double threadAngleDegrees, Double topWidthMm, Double rootWidthMm, Double threadDepthMm)
+   --- End of inner exception stack trace ---
+   at ThreadPro.NativeTaperedThreadBuilder.CreatePhysicalThreadGroove(Application app, PartDocument doc, ThreadTarget source, ThreadParams p, PreparedHost host, Double desiredStartRadiusCm, Double hostLengthCm, Double diameterRatio, Double threadAngleDegrees, Double topWidthMm, Double rootWidthMm, Double threadDepthMm)
+   at ThreadPro.NativeTaperedThreadBuilder.Build(Application app, ThreadTarget source, ThreadParams p)
+ThreadPro.HelivantaOperationException: Inventor не смог завершить физическую канавку конической резьбы: профиль, виток или участок сбега не удалось пересчитать. Проверьте, что резьба расположена на непрерывной конической поверхности и не упирается в уступы или соседние элементы. Попробуйте укоротить резьбу, выбрать более длинный конус и изменить параметры начала/конца сбега; проверяйте по одному изменению. Операция прервана, чтобы не оставить только косметическое обозначение; перед сохранением проверьте состояние детали.
+ ---> System.InvalidOperationException: Не удалось создать физическую спиральную канавку на конической поверхности: Не удалось создать коническую фаску «Фаска конической резьбы у начала». Вся транзакция будет отменена. Причина: Фаска конической резьбы у начала не удалил измеримый объём материала.
+ ---> System.InvalidOperationException: Не удалось создать коническую фаску «Фаска конической резьбы у начала». Вся транзакция будет отменена. Причина: Фаска конической резьбы у начала не удалил измеримый объём материала.
+ ---> System.InvalidOperationException: Фаска конической резьбы у начала не удалил измеримый объём материала.
+   at ThreadPro.NativeTaperedThreadBuilder.<>c__DisplayClass19_0.<CreatePhysicalThreadGroove>g__AddTaperedChamferCut|8(String featureName, Boolean atStart)
+   --- End of inner exception stack trace ---
+   at ThreadPro.NativeTaperedThreadBuilder.<>c__DisplayClass19_0.<CreatePhysicalThreadGroove>g__AddTaperedChamferCut|8(String featureName, Boolean atStart)
+   at ThreadPro.NativeTaperedThreadBuilder.CreatePhysicalThreadGroove(Application app, PartDocument doc, ThreadTarget source, ThreadParams p, PreparedHost host, Double desiredStartRadiusCm, Double hostLengthCm, Double diameterRatio, Double threadAngleDegrees, Double topWidthMm, Double rootWidthMm, Double threadDepthMm)
+   --- End of inner exception stack trace ---
+   at ThreadPro.NativeTaperedThreadBuilder.CreatePhysicalThreadGroove(Application app, PartDocument doc, ThreadTarget source, ThreadParams p, PreparedHost host, Double desiredStartRadiusCm, Double hostLengthCm, Double diameterRatio, Double threadAngleDegrees, Double topWidthMm, Double rootWidthMm, Double threadDepthMm)
+   at ThreadPro.NativeTaperedThreadBuilder.Build(Application app, ThreadTarget source, ThreadParams p)
+   --- End of inner exception stack trace ---
+   at ThreadPro.NativeTaperedThreadBuilder.Build(Application app, ThreadTarget source, ThreadParams p)
+   at ThreadPro.ThreadBuilder.BuildAfterWallThicknessValidation(Application app, ThreadTarget t, ThreadParams p, Boolean ownTransaction, String threadIdOverride)
+   at ThreadPro.ThreadBuilder.BuildAll(Application app, IList`1 targets, ThreadParams p)
+---
+[2026-12-14 09:39:19] Построение НЕ ВЫПОЛНЕНО
+Выбранных рёбер: 1
+Параметры: наружная; стандарт: NPT (таблица Inventor); размер: 2; режим размера: по таблице стандарта; направление: правая; число заходов: 1; номинальный Ø: 46 мм; шаг: 2.209 мм; ход: 2.209 мм; зазор: 0 мм; сбег: Плавный (авто-резервный Coil при отказе Loft); длина: 20 мм; выход инструмента: выключен; скруглять: нет; фаски: 1 / 1 мм
+Время до отказа: 25.8 с.
+Подсказка пользователю: Inventor не смог завершить физическую канавку конической резьбы: профиль, виток или участок сбега не удалось пересчитать. Проверьте, что резьба расположена на непрерывной конической поверхности и не упирается в уступы или соседние элементы. Попробуйте укоротить резьбу, выбрать более длинный конус и изменить параметры начала/конца сбега; проверяйте по одному изменению. Операция прервана, чтобы не оставить только косметическое обозначение; перед сохранением проверьте состояние детали.
+Частичные тайминги отсутствуют.
+Полная техническая ошибка и стек:
+ThreadPro.HelivantaOperationException: Inventor не смог завершить физическую канавку конической резьбы: профиль, виток или участок сбега не удалось пересчитать. Проверьте, что резьба расположена на непрерывной конической поверхности и не упирается в уступы или соседние элементы. Попробуйте укоротить резьбу, выбрать более длинный конус и изменить параметры начала/конца сбега; проверяйте по одному изменению. Операция прервана, чтобы не оставить только косметическое обозначение; перед сохранением проверьте состояние детали.
+ ---> System.InvalidOperationException: Не удалось создать физическую спиральную канавку на конической поверхности: Не удалось создать коническую фаску «Фаска конической резьбы у начала». Вся транзакция будет отменена. Причина: Фаска конической резьбы у начала не удалил измеримый объём материала.
+ ---> System.InvalidOperationException: Не удалось создать коническую фаску «Фаска конической резьбы у начала». Вся транзакция будет отменена. Причина: Фаска конической резьбы у начала не удалил измеримый объём материала.
+ ---> System.InvalidOperationException: Фаска конической резьбы у начала не удалил измеримый объём материала.
+   at ThreadPro.NativeTaperedThreadBuilder.<>c__DisplayClass19_0.<CreatePhysicalThreadGroove>g__AddTaperedChamferCut|8(String featureName, Boolean atStart)
+   --- End of inner exception stack trace ---
+   at ThreadPro.NativeTaperedThreadBuilder.<>c__DisplayClass19_0.<CreatePhysicalThreadGroove>g__AddTaperedChamferCut|8(String featureName, Boolean atStart)
+   at ThreadPro.NativeTaperedThreadBuilder.CreatePhysicalThreadGroove(Application app, PartDocument doc, ThreadTarget source, ThreadParams p, PreparedHost host, Double desiredStartRadiusCm, Double hostLengthCm, Double diameterRatio, Double threadAngleDegrees, Double topWidthMm, Double rootWidthMm, Double threadDepthMm)
+   --- End of inner exception stack trace ---
+   at ThreadPro.NativeTaperedThreadBuilder.CreatePhysicalThreadGroove(Application app, PartDocument doc, ThreadTarget source, ThreadParams p, PreparedHost host, Double desiredStartRadiusCm, Double hostLengthCm, Double diameterRatio, Double threadAngleDegrees, Double topWidthMm, Double rootWidthMm, Double threadDepthMm)
+   at ThreadPro.NativeTaperedThreadBuilder.Build(Application app, ThreadTarget source, ThreadParams p)
+   --- End of inner exception stack trace ---
+   at ThreadPro.NativeTaperedThreadBuilder.Build(Application app, ThreadTarget source, ThreadParams p)
+   at ThreadPro.ThreadBuilder.BuildAfterWallThicknessValidation(Application app, ThreadTarget t, ThreadParams p, Boolean ownTransaction, String threadIdOverride)
+   at ThreadPro.ThreadBuilder.BuildAll(Application app, IList`1 targets, ThreadParams p)
+------------------------------------------------------------------------
+[Helivanta.DiagnosticMessage] 2026-12-14T07:58:52.3282198Z
+Context: EdgeSelector.surface-start-side-resolved
+source=click-nearest-boundary; selected=maximum-axial; minimumBoundaryDistanceMm=69.587; maximumBoundaryDistanceMm=10.414; minimumBoundaryEdges=1; maximumBoundaryEdges=1; modelPositionAvailable=True; detail=candidateEdges=2; minimumGroup=1; maximumGroup=1; largestAxialGapMm=80; ambiguityToleranceMm=0.25; graphicsPick=True
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T07:58:56.1729869Z
+Context: ThreadBuilder.simple-cylinder-fast-path-proof
+selectionMode=CylindricalSurface; simpleCylindricalFastPath=True; proof=[proof=simple-axisymmetric-cylinder-with-two-axial-planar-caps;startStationCm=-0;endStationCm=8;targetLengthCm=8;start=[stationCm=-0;planeStationCm=-0;axisAlignment=1;circleRadiusCm=2.3];end=[stationCm=8;planeStationCm=8;axisAlignment=1;circleRadiusCm=2.3];base=[selectionMode=CylindricalSurface; circularEdges=2; axialSeamEdges=0; unsupportedEdges=0; radiusToleranceCm=0.005; axialToleranceCm=0.002]]
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T07:58:56.1753844Z
+Context: ThreadBuilder.surface-boundary-trim-surfaces-assessed
+simple-axisymmetric-axial-plane-fast-path;proof=simple-axisymmetric-cylinder-with-two-axial-planar-caps;startStationCm=-0;endStationCm=8;targetLengthCm=8;start=[stationCm=-0;planeStationCm=-0;axisAlignment=1;circleRadiusCm=2.3];end=[stationCm=8;planeStationCm=8;axisAlignment=1;circleRadiusCm=2.3];base=[selectionMode=CylindricalSurface; circularEdges=2; axialSeamEdges=0; unsupportedEdges=0; radiusToleranceCm=0.005; axialToleranceCm=0.002]; surfaceType=kCylinderSurface; axialLengthMm=80; fullLength=True; materialAddRingExpected=True; simpleCylindricalFastPath=True; selectionMode=CylindricalSurface; startFromMaxAxial=True; simpleAxialRingClip=[-0,8]cm; trimSolidSkipped=True; planeGridSkipped=True
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T07:58:56.3081795Z
+Context: ThreadBuilder.surface-boundary-ring-created
+feature=Резьба: приведение диаметра; operation=kJoinOperation; clipJoin=False; trimNotRequiredByExactDisjointness=True; trimSurfaceCount=0; startMm=-0; endMm=78.5; rLowMm=22.188; rHighMm=23.15
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T07:58:56.3782230Z
+Context: ThreadBuilder.chamfer-terminal-boundaries-resolved
+surfaceType=kCylinderSurface; targetRadiusCm=2.2188101183952087; targetLengthCm=8; scannedCylinderFaces=1; validLoops=2; selectedStartLoop=2; selectedEndLoop=1; startEdges=1; endEdges=1; startAxial=[-0,0]cm; startMean=0cm; endAxial=[7.85,7.85]cm; endMean=7.849999999999997cm; startMeanFraction=0; endMeanFraction=0.9999999999999997; radialToleranceCm=0.005; surfaceBoundary=True; startEdges=1; endEdges=1; chamferMode=1
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T07:58:56.5696445Z
+Context: ThreadBuilder.coil-orientation
+selectionMode=CylindricalSurface; startFromMaxAxial=True; nativeDirectionReversed=True; reverseSurfaceStartHand=True; rightHand=True; clockwiseRotation=False; heightCm=7.699999999999999; leadCm=0.15; revolutions=51.33333333333333; profileSegments=10
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T07:58:56.5743520Z
+Context: ThreadBuilder.coil-add-input
+stage=main-thread-start=maximum;operation=kCutOperation;leadCm=0.15;revolutions=51.33333333333333;heightCm=7.699999999999999;clockwiseRotation=False;taperAngleRad=0;profileClrType=System.__ComObject;axisStart2d=(0,0);axisEnd2d=(0,7.699999999999999);axisLengthCm=7.699999999999999
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T07:58:58.1533077Z
+Context: ThreadBuilder.coil-health-after-update
+stage=main-thread-start=maximum;healthStatus=kUpToDateHealth;axisReversedFallbackAllowed=False;radialFrameReversed=True;coilFeatureCount=1
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T07:59:07.3632861Z
+Context: ThreadBuilder.Metadata.SourceTargetPreserved
+selectionMode=CylindricalSurface; sourceRadiusCm=2.3; workingRadiusCm=2.3; sourceLengthCm=8; sourceFramePreserved=true
+---
+[2026-12-14 09:59:15] Построение успешно
+Резьб: 1; заходов всего: 1
+Параметры: внутренняя; стандарт: ISO; размер: M46 x 1.5; режим размера: по данным пользователя (нет в таблице стандарта); направление: правая; число заходов: 1; сбег: Плавный (авто-резервный Coil при отказе Loft); длина: вся поверхность; зазор: 0 мм; фаски: 1 / 1 мм
+Общее время: 19.5 с.
+Сбег Loft (плавный): длина 1,5 мм; 1 шага, 1 об.; 13 сеч., 13 вершин; подготовка профиля 0 мс, создание WorkPlane/Sketch/Profile 3018 мс, Loft.Add 347 мс, всего этапа 3713 мс.
+Сбег Loft (плавный): длина 1,5 мм; 1 шага, 1 об.; 12 сеч., 13 вершин; подготовка профиля 0 мс, создание WorkPlane/Sketch/Profile 4597 мс, Loft.Add 361 мс, всего этапа 5351 мс.
+Основная резьба: фаски/проточки/подготовка 224 мс; WorkPlane/Sketch/Profile 157 мс; Coil.Add 813 мс; прочее этапа 772 мс; всего этапа 1742 мс. Подготовка группировки 137 мс; папки дерева 138 мс.
+Папка «Резьба — ISO · M46 x 1.5 · 1 заход · Правая (R)»: объектов 59, узлов сгруппировано 55; TopNode 0 мс, поиск имени 1 мс, снимок дерева 10 мс, резервный поиск узлов 0 мс, создание + группировка 25 мс (batch BrowserNodes), резервные folder.Add 0 мс, BrowserNode папки 0 мс, SetEndOfPart 45 мс, Reorder 0 мс, всего 126 мс.
+Фиксация транзакции/обновление документа: 363 мс.
+Метаданные редактирования: ID 8b3fcae006464d0b8b288130660ce61f; объектов 59
+Предупреждение: Подготовка внутренней резьбы Ø46 × 1,5 мм: исходное отверстие Ø46 мм будет предварительно заполнено материалом кольцом до малого диаметра внутреннего профиля Ø44,376 мм (изменение диаметра 1,624 мм). Затем винтовой профиль сформирует резьбу до номинального Ø46 мм. Номинальный диаметр в параметрах не меняется. Проверьте, что добавление материала допустимо.
+------------------------------------------------------------------------
+[Helivanta.DiagnosticMessage] 2026-12-14T07:59:53.1754062Z
+Context: ThreadBuilder.surface-boundary-trim-surfaces-assessed
+simple-axisymmetric-axial-plane-fast-path;proof=simple-axisymmetric-cylinder-with-two-axial-planar-caps;startStationCm=-0;endStationCm=8;targetLengthCm=8;start=[stationCm=-0;planeStationCm=-0;axisAlignment=1;circleRadiusCm=2.3];end=[stationCm=8;planeStationCm=8;axisAlignment=1;circleRadiusCm=2.3];base=[selectionMode=CylindricalSurface; circularEdges=2; axialSeamEdges=0; unsupportedEdges=0; radiusToleranceCm=0.005; axialToleranceCm=0.002]; surfaceType=kCylinderSurface; axialLengthMm=80; fullLength=False; materialAddRingExpected=True; simpleCylindricalFastPath=True; selectionMode=CylindricalSurface; startFromMaxAxial=True; simpleAxialRingClip=[-0,8]cm; trimSolidSkipped=True; planeGridSkipped=True
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T07:59:53.2668405Z
+Context: ThreadBuilder.surface-boundary-ring-created
+feature=Резьба: приведение диаметра; operation=kJoinOperation; clipJoin=False; trimNotRequiredByExactDisjointness=True; trimSurfaceCount=0; startMm=-0; endMm=18.5; rLowMm=22.188; rHighMm=23.15
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T07:59:53.3223885Z
+Context: ThreadBuilder.chamfer-terminal-boundaries-resolved
+surfaceType=kCylinderSurface; targetRadiusCm=2.2188101183952087; targetLengthCm=8; scannedCylinderFaces=1; validLoops=2; selectedStartLoop=2; selectedEndLoop=1; startEdges=1; endEdges=1; startAxial=[-0,0]cm; startMean=0cm; endAxial=[1.8499999999999996,1.8499999999999996]cm; endMean=1.850000000000001cm; startMeanFraction=0; endMeanFraction=1.0000000000000007; radialToleranceCm=0.005; surfaceBoundary=True; startEdges=1; endEdges=1; chamferMode=1
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T07:59:53.5104385Z
+Context: ThreadBuilder.coil-orientation
+selectionMode=CylindricalSurface; startFromMaxAxial=True; nativeDirectionReversed=True; reverseSurfaceStartHand=True; rightHand=True; clockwiseRotation=False; heightCm=2; leadCm=0.44999999999999996; revolutions=4.444444444444445; profileSegments=10
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T07:59:53.5123400Z
+Context: ThreadBuilder.coil-add-input
+stage=main-thread-start=maximum;operation=kCutOperation;leadCm=0.44999999999999996;revolutions=4.444444444444445;heightCm=2;clockwiseRotation=False;taperAngleRad=0;profileClrType=System.__ComObject;axisStart2d=(0,0);axisEnd2d=(0,2);axisLengthCm=2
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T07:59:53.9307721Z
+Context: ThreadBuilder.coil-orientation
+selectionMode=CylindricalSurface; startFromMaxAxial=True; nativeDirectionReversed=True; reverseSurfaceStartHand=True; rightHand=True; clockwiseRotation=False; heightCm=1.85; leadCm=0.44999999999999996; revolutions=4.111111111111112; profileSegments=10
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T07:59:53.9325804Z
+Context: ThreadBuilder.coil-add-input
+stage=main-thread-start=maximum;operation=kCutOperation;leadCm=0.44999999999999996;revolutions=4.111111111111112;heightCm=1.85;clockwiseRotation=False;taperAngleRad=0;profileClrType=System.__ComObject;axisStart2d=(0,0);axisEnd2d=(0,1.8499999999999996);axisLengthCm=1.8499999999999996
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T07:59:54.2036687Z
+Context: ThreadBuilder.coil-health-after-update
+stage=main-thread-start=maximum;healthStatus=kUpToDateHealth;axisReversedFallbackAllowed=False;radialFrameReversed=True;coilFeatureCount=2
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T07:59:54.3887785Z
+Context: ThreadBuilder.coil-orientation
+selectionMode=CylindricalSurface; startFromMaxAxial=True; nativeDirectionReversed=True; reverseSurfaceStartHand=True; rightHand=True; clockwiseRotation=False; heightCm=1.7000000000000002; leadCm=0.44999999999999996; revolutions=3.7777777777777786; profileSegments=10
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T07:59:54.3904891Z
+Context: ThreadBuilder.coil-add-input
+stage=main-thread-start=maximum;operation=kCutOperation;leadCm=0.44999999999999996;revolutions=3.7777777777777786;heightCm=1.7000000000000002;clockwiseRotation=False;taperAngleRad=0;profileClrType=System.__ComObject;axisStart2d=(0,0);axisEnd2d=(0,1.7000000000000002);axisLengthCm=1.7000000000000002
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T07:59:54.6979508Z
+Context: ThreadBuilder.coil-health-after-update
+stage=main-thread-start=maximum;healthStatus=kUpToDateHealth;axisReversedFallbackAllowed=False;radialFrameReversed=True;coilFeatureCount=3
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T07:59:58.4592944Z
+Context: ThreadBuilder.runout-segment-unhealthy-removed
+feature=Резьба: плавный сбег в начале 1/3; segment=1/4; healthStatus=kDriverLostHealth; factor=0.125; segHeightCm=0.0375; revs=0.08333333333333334
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T07:59:58.9058589Z
+Context: ThreadBuilder.runout-segment-unhealthy-removed
+feature=Резьба: плавный сбег в начале 1/3; segment=2/4; healthStatus=kDriverLostHealth; factor=0.375; segHeightCm=0.0375; revs=0.08333333333333334
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T07:59:59.3344143Z
+Context: ThreadBuilder.runout-segment-unhealthy-removed
+feature=Резьба: плавный сбег в начале 1/3; segment=3/4; healthStatus=kDriverLostHealth; factor=0.625; segHeightCm=0.03749999999999999; revs=0.08333333333333333
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T07:59:59.7678937Z
+Context: ThreadBuilder.runout-segment-unhealthy-removed
+feature=Резьба: плавный сбег в начале 1/3; segment=4/4; healthStatus=kDriverLostHealth; factor=0.875; segHeightCm=0.037500000000000006; revs=0.08333333333333336
+---
+[Helivanta.UIException] 2026-12-14T07:59:59.8301296Z
+Context: ThreadBuilder.GetUserFacingError.UnclassifiedException
+System.InvalidOperationException: Не удалось построить полный резервный сбег: здоровых сегментов 0 из 4 (запланировано 4). Основная операция должна быть отменена, чтобы не оставить резьбу без сбега.
+   at ThreadPro.ThreadBuilder.<>c__DisplayClass124_0.<BuildAfterWallThicknessValidation>g__AddSegmentedRunoutCoil|55(String featureName, Double zFrom, Double zTo, Double phaseOrigin, Boolean shallowerAtEnd)
+   at ThreadPro.ThreadBuilder.<>c__DisplayClass124_0.<BuildAfterWallThicknessValidation>g__AddRunout|56(String featureName, Double zFrom, Double zTo, Double phaseOrigin, Boolean shallowerAtEnd)
+   at ThreadPro.ThreadBuilder.BuildAfterWallThicknessValidation(Application app, ThreadTarget t, ThreadParams p, Boolean ownTransaction, String threadIdOverride)
+   at ThreadPro.ThreadBuilder.BuildAll(Application app, IList`1 targets, ThreadParams p)
+---
+[2026-12-14 10:00:00] Построение НЕ ВЫПОЛНЕНО
+Выбранных рёбер: 1
+Параметры: внутренняя; стандарт: GOST; размер: M46 x 1.5; режим размера: по данным пользователя (нет в таблице стандарта); направление: правая; число заходов: 3; номинальный Ø: 46 мм; шаг: 1.5 мм; ход: 4.5 мм; зазор: 0 мм; сбег: Плавный (авто-резервный Coil при отказе Loft); длина: 20 мм; выход инструмента: включён; скруглять: да; фаски: 1 / 3 мм
+Время до отказа: 7.6 с.
+Подсказка пользователю: Inventor не завершил один из этапов построения резьбы. Проверьте, что выбрано круговое ребро нужной цилиндрической поверхности, длины хватает для профиля и сбегов, а диаметр, шаг, ход, зазор и фаски согласованы с деталью. Если отказ возникает при создании геометрии, повторите попытку сначала без «Фаски», затем без «Скруглять» и «Выход инструмента за деталь», меняя по одному параметру. Если отказ связан с группировкой, не меняйте геометрию наугад: это отдельная проблема дерева построений. Модель не следует сохранять, пока не подтверждено её состояние.
+
+Меняйте по одному параметру и повторяйте построение после каждого шага: 1) отключите «Фаски»; 2) отключите «Скруглять»; 3) отключите «Выход инструмента за деталь» или выберите сбег «Упрощённый». Для конической резьбы дополнительно проверьте, что выбрана коническая поверхность и размер стандарта соответствует её диаметру. Если эти шаги не помогают, не перезаписывайте исходный файл: сначала убедитесь, что модель восстановлена, затем сохраните отдельную копию для дальнейшего разбора.
+Сбег Loft (плавный): длина 1,5 мм; 1 шага, 0,33 об.; 5 сеч., 13 вершин; подготовка профиля 0 мс, создание WorkPlane/Sketch/Profile 1060 мс, Loft.Add 134 мс, всего этапа 1335 мс.
+Полная техническая ошибка и стек:
+System.InvalidOperationException: Не удалось построить полный резервный сбег: здоровых сегментов 0 из 4 (запланировано 4). Основная операция должна быть отменена, чтобы не оставить резьбу без сбега.
+   at ThreadPro.ThreadBuilder.<>c__DisplayClass124_0.<BuildAfterWallThicknessValidation>g__AddSegmentedRunoutCoil|55(String featureName, Double zFrom, Double zTo, Double phaseOrigin, Boolean shallowerAtEnd)
+   at ThreadPro.ThreadBuilder.<>c__DisplayClass124_0.<BuildAfterWallThicknessValidation>g__AddRunout|56(String featureName, Double zFrom, Double zTo, Double phaseOrigin, Boolean shallowerAtEnd)
+   at ThreadPro.ThreadBuilder.BuildAfterWallThicknessValidation(Application app, ThreadTarget t, ThreadParams p, Boolean ownTransaction, String threadIdOverride)
+   at ThreadPro.ThreadBuilder.BuildAll(Application app, IList`1 targets, ThreadParams p)
+------------------------------------------------------------------------
+[Helivanta.DiagnosticMessage] 2026-12-14T08:00:29.8005008Z
+Context: EdgeSelector.surface-start-side-resolved
+source=click-nearest-boundary; selected=maximum-axial; minimumBoundaryDistanceMm=77.665; maximumBoundaryDistanceMm=2.335; minimumBoundaryEdges=1; maximumBoundaryEdges=1; modelPositionAvailable=True; detail=candidateEdges=2; minimumGroup=1; maximumGroup=1; largestAxialGapMm=80; ambiguityToleranceMm=0.25; graphicsPick=True
+---
+[2026-12-14 10:01:02] Построение успешно
+Резьб: 1; заходов всего: 1
+Параметры: внутренняя; стандарт: GOST; размер: M46 x 1.5; режим размера: по данным пользователя (нет в таблице стандарта); направление: правая; число заходов: 1; сбег: Плавный (авто-резервный Coil при отказе Loft); длина: вся поверхность; зазор: 0 мм; фаски: 1 / 1 мм
+Общее время: 21.2 с.
+Сбег Loft (плавный): длина 1,5 мм; 1 шага, 1 об.; 13 сеч., 13 вершин; подготовка профиля 0 мс, создание WorkPlane/Sketch/Profile 3227 мс, Loft.Add 369 мс, всего этапа 3980 мс.
+Сбег Loft (плавный): длина 1,5 мм; 1 шага, 1 об.; 12 сеч., 13 вершин; подготовка профиля 0 мс, создание WorkPlane/Sketch/Profile 5035 мс, Loft.Add 401 мс, всего этапа 5860 мс.
+Основная резьба: фаски/проточки/подготовка 179 мс; WorkPlane/Sketch/Profile 165 мс; Coil.Add 820 мс; прочее этапа 818 мс; всего этапа 1803 мс. Подготовка группировки 447 мс; папки дерева 448 мс.
+Папка «Резьба — ГОСТ 9150/8724 · M46 x 1.5 · 1 заход · Правая (R)»: объектов 59, узлов сгруппировано 55; TopNode 0 мс, поиск имени 0 мс, снимок дерева 9 мс, резервный поиск узлов 313 мс, создание + группировка 29 мс (batch BrowserNodes), резервные folder.Add 0 мс, BrowserNode папки 0 мс, SetEndOfPart 48 мс, Reorder 0 мс, всего 447 мс.
+Фиксация транзакции/обновление документа: 579 мс.
+Метаданные редактирования: ID e44639285521438a97b2f7022c6e1f38; объектов 59
+Предупреждение: Подготовка внутренней резьбы Ø46 × 1,5 мм: исходное отверстие Ø46 мм будет предварительно заполнено материалом кольцом до малого диаметра внутреннего профиля Ø44,376 мм (изменение диаметра 1,624 мм). Затем винтовой профиль сформирует резьбу до номинального Ø46 мм. Номинальный диаметр в параметрах не меняется. Проверьте, что добавление материала допустимо.
+------------------------------------------------------------------------
+[Helivanta.DiagnosticMessage] 2026-12-14T08:01:16.7885358Z
+Context: ThreadBuilder.coil-orientation
+selectionMode=CylindricalSurface; startFromMaxAxial=True; nativeDirectionReversed=True; reverseSurfaceStartHand=True; rightHand=True; clockwiseRotation=False; heightCm=1.7000000000000002; leadCm=0.15; revolutions=11.333333333333336; profileSegments=10
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T08:01:16.7903561Z
+Context: ThreadBuilder.coil-add-input
+stage=main-thread-start=maximum;operation=kCutOperation;leadCm=0.15;revolutions=11.333333333333336;heightCm=1.7000000000000002;clockwiseRotation=False;taperAngleRad=0;profileClrType=System.__ComObject;axisStart2d=(0,0);axisEnd2d=(0,1.7000000000000002);axisLengthCm=1.7000000000000002
+---
+[2026-12-14 10:01:34] Построение успешно
+Резьб: 1; заходов всего: 1
+Параметры: внутренняя; стандарт: GOST; размер: M46 x 1.5; режим размера: по данным пользователя (нет в таблице стандарта); направление: правая; число заходов: 1; сбег: Плавный (авто-резервный Coil при отказе Loft); длина: 20 мм; зазор: 0 мм; фаски: 1 / 1 мм
+Общее время: 17.7 с.
+Сбег Loft (плавный): длина 1,5 мм; 1 шага, 1 об.; 12 сеч., 13 вершин; подготовка профиля 0 мс, создание WorkPlane/Sketch/Profile 2921 мс, Loft.Add 223 мс, всего этапа 3376 мс.
+Сбег Loft (плавный): длина 1,5 мм; 1 шага, 1 об.; 12 сеч., 13 вершин; подготовка профиля 0 мс, создание WorkPlane/Sketch/Profile 4671 мс, Loft.Add 288 мс, всего этапа 5261 мс.
+Основная резьба: фаски/проточки/подготовка 168 мс; WorkPlane/Sketch/Profile 166 мс; Coil.Add 192 мс; прочее этапа 198 мс; всего этапа 556 мс. Подготовка группировки 115 мс; папки дерева 116 мс.
+Папка «Резьба — ГОСТ 9150/8724 · M46 x 1.5 · 1 заход · Правая (R)»: объектов 57, узлов сгруппировано 53; TopNode 0 мс, поиск имени 0 мс, снимок дерева 8 мс, резервный поиск узлов 0 мс, создание + группировка 26 мс (batch BrowserNodes), резервные folder.Add 0 мс, BrowserNode папки 0 мс, SetEndOfPart 37 мс, Reorder 0 мс, всего 115 мс.
+Фиксация транзакции/обновление документа: 263 мс.
+Метаданные редактирования: ID a58d690f8d0a4e39bc91db6ac0bdcba6; объектов 57
+Предупреждение: Подготовка внутренней резьбы Ø46 × 1,5 мм: исходное отверстие Ø46 мм будет предварительно заполнено материалом кольцом до малого диаметра внутреннего профиля Ø44,376 мм (изменение диаметра 1,624 мм). Затем винтовой профиль сформирует резьбу до номинального Ø46 мм. Номинальный диаметр в параметрах не меняется. Проверьте, что добавление материала допустимо.
+------------------------------------------------------------------------
+[Helivanta.DiagnosticMessage] 2026-12-14T08:02:02.3844823Z
+Context: EdgeSelector.surface-start-side-resolved
+source=click-nearest-boundary; selected=minimum-axial; minimumBoundaryDistanceMm=8.022; maximumBoundaryDistanceMm=53.478; minimumBoundaryEdges=1; maximumBoundaryEdges=1; modelPositionAvailable=True; detail=candidateEdges=2; minimumGroup=1; maximumGroup=1; largestAxialGapMm=61.5; ambiguityToleranceMm=0.25; graphicsPick=True
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T08:02:06.9634539Z
+Context: ThreadBuilder.simple-cylinder-fast-path-proof
+selectionMode=CylindricalSurface; simpleCylindricalFastPath=True; proof=[proof=simple-axisymmetric-cylinder-with-two-axial-planar-caps;startStationCm=0;endStationCm=6.15;targetLengthCm=6.15;start=[stationCm=0;planeStationCm=0;axisAlignment=1;circleRadiusCm=2.3];end=[stationCm=6.15;planeStationCm=6.15;axisAlignment=1;circleRadiusCm=2.3];base=[selectionMode=CylindricalSurface; circularEdges=2; axialSeamEdges=0; unsupportedEdges=0; radiusToleranceCm=0.005; axialToleranceCm=0.002]]
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T08:02:06.9656750Z
+Context: ThreadBuilder.surface-boundary-trim-surfaces-assessed
+simple-axisymmetric-axial-plane-fast-path;proof=simple-axisymmetric-cylinder-with-two-axial-planar-caps;startStationCm=0;endStationCm=6.15;targetLengthCm=6.15;start=[stationCm=0;planeStationCm=0;axisAlignment=1;circleRadiusCm=2.3];end=[stationCm=6.15;planeStationCm=6.15;axisAlignment=1;circleRadiusCm=2.3];base=[selectionMode=CylindricalSurface; circularEdges=2; axialSeamEdges=0; unsupportedEdges=0; radiusToleranceCm=0.005; axialToleranceCm=0.002]; surfaceType=kCylinderSurface; axialLengthMm=61.5; fullLength=False; materialAddRingExpected=True; simpleCylindricalFastPath=True; selectionMode=CylindricalSurface; startFromMaxAxial=False; simpleAxialRingClip=[0,6.15]cm; trimSolidSkipped=True; planeGridSkipped=True
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T08:02:07.2540288Z
+Context: ThreadBuilder.surface-boundary-ring-created
+feature=Резьба: приведение диаметра; operation=kJoinOperation; clipJoin=False; trimNotRequiredByExactDisjointness=True; trimSurfaceCount=0; startMm=0; endMm=18.5; rLowMm=22.188; rHighMm=23.15
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T08:02:07.4127511Z
+Context: ThreadBuilder.chamfer-terminal-boundaries-resolved
+surfaceType=kCylinderSurface; targetRadiusCm=2.2188101183952087; targetLengthCm=6.15; scannedCylinderFaces=2; validLoops=2; selectedStartLoop=2; selectedEndLoop=1; startEdges=1; endEdges=1; startAxial=[0,0]cm; startMean=0cm; endAxial=[1.85,1.85]cm; endMean=1.850000000000001cm; startMeanFraction=0; endMeanFraction=1.0000000000000004; radialToleranceCm=0.005; surfaceBoundary=True; startEdges=1; endEdges=1; chamferMode=1
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T08:02:07.9930627Z
+Context: ThreadBuilder.coil-orientation
+selectionMode=CylindricalSurface; startFromMaxAxial=False; nativeDirectionReversed=False; reverseSurfaceStartHand=False; rightHand=True; clockwiseRotation=False; heightCm=1.7000000000000002; leadCm=0.15; revolutions=11.333333333333336; profileSegments=10
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T08:02:07.9948401Z
+Context: ThreadBuilder.coil-add-input
+stage=main-thread-start=minimum;operation=kCutOperation;leadCm=0.15;revolutions=11.333333333333336;heightCm=1.7000000000000002;clockwiseRotation=False;taperAngleRad=0;profileClrType=System.__ComObject;axisStart2d=(0,0);axisEnd2d=(0,1.7000000000000002);axisLengthCm=1.7000000000000002
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T08:02:08.4739422Z
+Context: ThreadBuilder.coil-health-after-update
+stage=main-thread-start=minimum;healthStatus=kUpToDateHealth;axisReversedFallbackAllowed=True;radialFrameReversed=False;coilFeatureCount=2
+---
+[Helivanta.DiagnosticMessage] 2026-12-14T08:02:28.0718069Z
+Context: ThreadBuilder.Metadata.SourceTargetPreserved
+selectionMode=CylindricalSurface; sourceRadiusCm=2.3; workingRadiusCm=2.3; sourceLengthCm=6.15; sourceFramePreserved=true
+---
+[2026-12-14 10:02:45] Построение успешно
+Резьб: 1; заходов всего: 1
+Параметры: внутренняя; стандарт: GOST; размер: M46 x 1.5; режим размера: по данным пользователя (нет в таблице стандарта); направление: правая; число заходов: 1; сбег: Плавный (авто-резервный Coil при отказе Loft); длина: 20 мм; зазор: 0 мм; фаски: 1 / 1 мм
+Общее время: 38.8 с.
+Сбег Loft (плавный): длина 1,5 мм; 1 шага, 1 об.; 12 сеч., 13 вершин; подготовка профиля 0 мс, создание WorkPlane/Sketch/Profile 7495 мс, Loft.Add 275 мс, всего этапа 8054 мс.
+Сбег Loft (плавный): длина 1,5 мм; 1 шага, 1 об.; 12 сеч., 13 вершин; подготовка профиля 0 мс, создание WorkPlane/Sketch/Profile 10652 мс, Loft.Add 342 мс, всего этапа 11333 мс.
+Основная резьба: фаски/проточки/подготовка 526 мс; WorkPlane/Sketch/Profile 495 мс; Coil.Add 238 мс; прочее этапа 244 мс; всего этапа 977 мс. Подготовка группировки 207 мс; папки дерева 208 мс.
+Папка «Резьба — ГОСТ 9150/8724 · M46 x 1.5 · 1 заход · Правая (R) #2»: объектов 57, узлов сгруппировано 53; TopNode 0 мс, поиск имени 0 мс, снимок дерева 9 мс, резервный поиск узлов 0 мс, создание + группировка 53 мс (batch BrowserNodes), резервные folder.Add 0 мс, BrowserNode папки 0 мс, SetEndOfPart 74 мс, Reorder 0 мс, всего 207 мс.
+Фиксация транзакции/обновление документа: 714 мс.
+Метаданные редактирования: ID f41ae77da172406480b1a17904ba9492; объектов 57
+Предупреждение: Подготовка внутренней резьбы Ø46 × 1,5 мм: исходное отверстие Ø46 мм будет предварительно заполнено материалом кольцом до малого диаметра внутреннего профиля Ø44,376 мм (изменение диаметра 1,624 мм). Затем винтовой профиль сформирует резьбу до номинального Ø46 мм. Номинальный диаметр в параметрах не меняется. Проверьте, что добавление материала допустимо.
+------------------------------------------------------------------------
