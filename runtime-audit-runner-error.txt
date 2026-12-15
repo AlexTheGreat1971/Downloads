@@ -1,0 +1,3 @@
+﻿Runtime Audit Runner FAILED
+Time: 2026-12-15 21:17:12.908
+System.Management.Automation.RuntimeException: Runtime Audit COM worker failed: Исключение при вызове "InvokeMethod" с "3" аргументами: "Сбой при удаленном вызове процедуры. (Исключение из HRESULT: 0x800706BE)"
