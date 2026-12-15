@@ -1,0 +1,14 @@
+{
+    "SchemaVersion":  1,
+    "FinitePlaneWorkSurfaceProbe":  false,
+    "FinitePlaneWorkPlaneProbe":  false,
+    "Sb03KnifeEdgeProbe":  false,
+    "CaseNames":  [
+                      "STANDARD-INTERNAL-GOST-TRAPEZOIDAL-BUILD-EDIT-UNDO",
+                      "STANDARD-INTERNAL-GOST-TRAPEZOIDAL-P2Z2-RUNOUT-DIAGNOSTIC",
+                      "STANDARD-INTERNAL-GOST-TRAPEZOIDAL-P2Z3-RUNOUT-DIAGNOSTIC",
+                      "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+                      "CAPNECK-OPPOSITE-ENDS-SAME-SURFACE-INTERNAL-RIB",
+                      "TAPERED-SURFACE-PICK-AFTER-PRIOR-THREAD-PARTITION"
+                  ]
+}
