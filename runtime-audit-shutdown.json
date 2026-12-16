@@ -1,0 +1,22 @@
+{
+    "SchemaVersion":  1,
+    "Attempted":  true,
+    "Status":  "PASS",
+    "Ownership":  "RUNNER_CREATED",
+    "InventorWasAlreadyRunning":  false,
+    "InitialDocumentCount":  0,
+    "ProcessId":  13860,
+    "ProcessStartUtcTicks":  639330345154332169,
+    "MainFrameHWND":  7799120,
+    "QuitExistingInventorRequested":  {
+                                          "IsPresent":  false
+                                      },
+    "OpenDocumentsBeforeQuit":  0,
+    "QuitCall":  "RETURNED",
+    "QuitError":  null,
+    "CloseMainWindowRequested":  false,
+    "ForceTerminated":  false,
+    "DurationSeconds":  1.536,
+    "CompletedAt":  "2026-12-16 18:16:19.393",
+    "Detail":  "Inventor process exited; no Inventor.exe process remains for the captured PID."
+}
