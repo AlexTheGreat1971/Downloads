@@ -1,0 +1,3146 @@
+{
+  "Timestamp": "2026-12-16 08:43:51.014",
+  "Event": "STEP",
+  "CaseNumber": 1,
+  "CaseName": "STANDARD-INTERNAL-GOST-TRAPEZOIDAL-BUILD-EDIT-UNDO",
+  "ElapsedMs": -1,
+  "Stage": "CASE_ACTION_START",
+  "CompletedUnits": -1,
+  "TotalUnits": -1,
+  "Sequence": 1,
+  "LastStepAt": "2026-12-16 08:43:51.013",
+  "Detail": ""
+}
+{
+  "Timestamp": "2026-12-16 08:44:06.035",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 1,
+  "CaseName": "STANDARD-INTERNAL-GOST-TRAPEZOIDAL-BUILD-EDIT-UNDO",
+  "ElapsedMs": 15009,
+  "Stage": "CASE_ACTION_START",
+  "CompletedUnits": -1,
+  "TotalUnits": -1,
+  "Sequence": 1,
+  "LastStepAt": "2026-12-16 08:43:51.013",
+  "Detail": ""
+}
+{
+  "Timestamp": "2026-12-16 08:44:21.025",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 1,
+  "CaseName": "STANDARD-INTERNAL-GOST-TRAPEZOIDAL-BUILD-EDIT-UNDO",
+  "ElapsedMs": 29999,
+  "Stage": "CASE_ACTION_START",
+  "CompletedUnits": -1,
+  "TotalUnits": -1,
+  "Sequence": 1,
+  "LastStepAt": "2026-12-16 08:43:51.013",
+  "Detail": ""
+}
+{
+  "Timestamp": "2026-12-16 08:44:24.800",
+  "Event": "STEP",
+  "CaseNumber": 1,
+  "CaseName": "STANDARD-INTERNAL-GOST-TRAPEZOIDAL-BUILD-EDIT-UNDO",
+  "ElapsedMs": -1,
+  "Stage": "CASE_ACTION_FINISHED",
+  "CompletedUnits": -1,
+  "TotalUnits": -1,
+  "Sequence": 2,
+  "LastStepAt": "2026-12-16 08:44:24.800",
+  "Detail": "FAIL; System.InvalidOperationException: \u041D\u0435 \u0443\u0434\u0430\u043B\u043E\u0441\u044C \u043F\u043E\u0441\u0442\u0440\u043E\u0438\u0442\u044C \u043F\u043E\u043B\u043D\u044B\u0439 \u0440\u0435\u0437\u0435\u0440\u0432\u043D\u044B\u0439 \u0441\u0431\u0435\u0433: \u0437\u0434\u043E\u0440\u043E\u0432\u044B\u0445 \u0441\u0435\u0433\u043C\u0435\u043D\u0442\u043E\u0432 0 \u0438\u0437 2 (\u0437\u0430\u043F\u043B\u0430\u043D\u0438\u0440\u043E\u0432\u0430\u043D\u043E 2). \u041E\u0441\u043D\u043E\u0432\u043D\u0430\u044F \u043E\u043F\u0435\u0440\u0430\u0446\u0438\u044F \u0434\u043E\u043B\u0436\u043D\u0430 \u0431\u044B\u0442\u044C \u043E\u0442\u043C\u0435\u043D\u0435\u043D\u0430, \u0447\u0442\u043E\u0431\u044B \u043D\u0435 \u043E\u0441\u0442\u0430\u0432\u0438\u0442\u044C \u0440\u0435\u0437\u044C\u0431\u0443 \u0431\u0435\u0437 \u0441\u0431\u0435\u0433\u0430. \u041A\u043E\u043D\u0442\u0435\u043A\u0441\u0442: feature=\u0420\u0435\u0437\u044C\u0431\u0430: \u043F\u043B\u0430\u0432\u043D\u044B\u0439 \u0441\u0431\u0435\u0433 \u0432 \u043D\u0430\u0447\u0430\u043B\u0435 1/2; zFromCm=0.2; zToCm=0.4; heightCm=0.2; pitchCm=0.2; starts=2; leadCm=0.4; runoutRevolutions=0.5; depthCm=0.125; segmentsPlanned=2; attempted=2; healthy=0; unhealthy=2; profilePieces=8. \u0421\u0435\u0433\u043C\u0435\u043D\u0442\u044B: segment=1/2; zFromCm=0.2; zToCm=0.30000000000000004; factor=0.25; depthCm=0.125; leadCm=0.4; revs=0.25000000000000006; profilePieces=8; coilAddMs=87; updateMs=9; healthBeforeUpdate=kDriverLostHealth; healthAfterUpdate=kDriverLostHealth; healthReadFailure=\u003Cnone\u003E || segment=2/2; zFromCm=0.30000000000000004; zToCm=0.4; factor=0.75; depthCm=0.125; leadCm=0.4; revs=0.24999999999999994; profilePieces=8; coilAddMs=67; updateMs=16; healthBeforeUpdate=kDriverLostHealth; healthAfterUpdate=kDriverLostHealth; healthReadFailure=\u003Cnone\u003E\r\n   at ThreadPro.ThreadBuilder.\u003C\u003Ec__DisplayClass127_0.\u003CBuildAfterWallThicknessValidation\u003Eg__AddSegmentedRunoutCoil|56(String featureName, Double zFrom, Double zTo, Double phaseOrigin, Boolean shallowerAtEnd)\r\n   at ThreadPro.ThreadBuilder.\u003C\u003Ec__DisplayClass127_0.\u003CBuildAfterWallThicknessValidation\u003Eg__AddRunout|57(String featureName, Double zFrom, Double zTo, Double phaseOrigin, Boolean shallowerAtEnd)\r\n   at ThreadPro.ThreadBuilder.BuildAfterWallThicknessValidation(Application app, ThreadTarget t, ThreadParams p, Boolean ownTransaction, String threadIdOverride)\r\n   at ThreadPro.ThreadBuilder.BuildAll(Application app, IList\u00601 targets, ThreadParams p)\r\n   at ThreadPro.HelivantaRuntimeAuditAutomation.RunGostInternalStandardEditUndoCase(String root, String runId, ThreadStandard standard, RuntimeAuditCase result)\r\n   at ThreadPro.HelivantaRuntimeAuditAutomation.\u003C\u003Ec__DisplayClass10_1.\u003CRunInternal\u003Eb__53(RuntimeAuditCase result)\r\n   at ThreadPro.HelivantaRuntimeAuditAutomation.RunCase(RuntimeAuditReport report, String name, Action\u00601 action)"
+}
+{
+  "Timestamp": "2026-12-16 08:44:24.808",
+  "Event": "CASE_FINAL",
+  "CaseNumber": 1,
+  "CaseName": "STANDARD-INTERNAL-GOST-TRAPEZOIDAL-BUILD-EDIT-UNDO",
+  "ElapsedMs": 33775,
+  "Stage": "CASE_ACTION_FINISHED",
+  "CompletedUnits": -1,
+  "TotalUnits": -1,
+  "Sequence": 2,
+  "LastStepAt": "2026-12-16 08:44:24.800",
+  "Detail": "FAIL; System.InvalidOperationException: \u041D\u0435 \u0443\u0434\u0430\u043B\u043E\u0441\u044C \u043F\u043E\u0441\u0442\u0440\u043E\u0438\u0442\u044C \u043F\u043E\u043B\u043D\u044B\u0439 \u0440\u0435\u0437\u0435\u0440\u0432\u043D\u044B\u0439 \u0441\u0431\u0435\u0433: \u0437\u0434\u043E\u0440\u043E\u0432\u044B\u0445 \u0441\u0435\u0433\u043C\u0435\u043D\u0442\u043E\u0432 0 \u0438\u0437 2 (\u0437\u0430\u043F\u043B\u0430\u043D\u0438\u0440\u043E\u0432\u0430\u043D\u043E 2). \u041E\u0441\u043D\u043E\u0432\u043D\u0430\u044F \u043E\u043F\u0435\u0440\u0430\u0446\u0438\u044F \u0434\u043E\u043B\u0436\u043D\u0430 \u0431\u044B\u0442\u044C \u043E\u0442\u043C\u0435\u043D\u0435\u043D\u0430, \u0447\u0442\u043E\u0431\u044B \u043D\u0435 \u043E\u0441\u0442\u0430\u0432\u0438\u0442\u044C \u0440\u0435\u0437\u044C\u0431\u0443 \u0431\u0435\u0437 \u0441\u0431\u0435\u0433\u0430. \u041A\u043E\u043D\u0442\u0435\u043A\u0441\u0442: feature=\u0420\u0435\u0437\u044C\u0431\u0430: \u043F\u043B\u0430\u0432\u043D\u044B\u0439 \u0441\u0431\u0435\u0433 \u0432 \u043D\u0430\u0447\u0430\u043B\u0435 1/2; zFromCm=0.2; zToCm=0.4; heightCm=0.2; pitchCm=0.2; starts=2; leadCm=0.4; runoutRevolutions=0.5; depthCm=0.125; segmentsPlanned=2; attempted=2; healthy=0; unhealthy=2; profilePieces=8. \u0421\u0435\u0433\u043C\u0435\u043D\u0442\u044B: segment=1/2; zFromCm=0.2; zToCm=0.30000000000000004; factor=0.25; depthCm=0.125; leadCm=0.4; revs=0.25000000000000006; profilePieces=8; coilAddMs=87; updateMs=9; healthBeforeUpdate=kDriverLostHealth; healthAfterUpdate=kDriverLostHealth; healthReadFailure=\u003Cnone\u003E || segment=2/2; zFromCm=0.30000000000000004; zToCm=0.4; factor=0.75; depthCm=0.125; leadCm=0.4; revs=0.24999999999999994; profilePieces=8; coilAddMs=67; updateMs=16; healthBeforeUpdate=kDriverLostHealth; healthAfterUpdate=kDriverLostHealth; healthReadFailure=\u003Cnone\u003E\r\n   at ThreadPro.ThreadBuilder.\u003C\u003Ec__DisplayClass127_0.\u003CBuildAfterWallThicknessValidation\u003Eg__AddSegmentedRunoutCoil|56(String featureName, Double zFrom, Double zTo, Double phaseOrigin, Boolean shallowerAtEnd)\r\n   at ThreadPro.ThreadBuilder.\u003C\u003Ec__DisplayClass127_0.\u003CBuildAfterWallThicknessValidation\u003Eg__AddRunout|57(String featureName, Double zFrom, Double zTo, Double phaseOrigin, Boolean shallowerAtEnd)\r\n   at ThreadPro.ThreadBuilder.BuildAfterWallThicknessValidation(Application app, ThreadTarget t, ThreadParams p, Boolean ownTransaction, String threadIdOverride)\r\n   at ThreadPro.ThreadBuilder.BuildAll(Application app, IList\u00601 targets, ThreadParams p)\r\n   at ThreadPro.HelivantaRuntimeAuditAutomation.RunGostInternalStandardEditUndoCase(String root, String runId, ThreadStandard standard, RuntimeAuditCase result)\r\n   at ThreadPro.HelivantaRuntimeAuditAutomation.\u003C\u003Ec__DisplayClass10_1.\u003CRunInternal\u003Eb__53(RuntimeAuditCase result)\r\n   at ThreadPro.HelivantaRuntimeAuditAutomation.RunCase(RuntimeAuditReport report, String name, Action\u00601 action)"
+}
+{
+  "Timestamp": "2026-12-16 08:44:24.832",
+  "Event": "STEP",
+  "CaseNumber": 2,
+  "CaseName": "STANDARD-INTERNAL-GOST-TRAPEZOIDAL-P2Z2-RUNOUT-DIAGNOSTIC",
+  "ElapsedMs": -1,
+  "Stage": "CASE_ACTION_START",
+  "CompletedUnits": -1,
+  "TotalUnits": -1,
+  "Sequence": 1,
+  "LastStepAt": "2026-12-16 08:44:24.832",
+  "Detail": ""
+}
+{
+  "Timestamp": "2026-12-16 08:44:33.942",
+  "Event": "STEP",
+  "CaseNumber": 2,
+  "CaseName": "STANDARD-INTERNAL-GOST-TRAPEZOIDAL-P2Z2-RUNOUT-DIAGNOSTIC",
+  "ElapsedMs": -1,
+  "Stage": "CASE_ACTION_FINISHED",
+  "CompletedUnits": -1,
+  "TotalUnits": -1,
+  "Sequence": 2,
+  "LastStepAt": "2026-12-16 08:44:33.942",
+  "Detail": "FAIL; System.InvalidOperationException: \u041D\u0435 \u0443\u0434\u0430\u043B\u043E\u0441\u044C \u043F\u043E\u0441\u0442\u0440\u043E\u0438\u0442\u044C \u043F\u043E\u043B\u043D\u044B\u0439 \u0440\u0435\u0437\u0435\u0440\u0432\u043D\u044B\u0439 \u0441\u0431\u0435\u0433: \u0437\u0434\u043E\u0440\u043E\u0432\u044B\u0445 \u0441\u0435\u0433\u043C\u0435\u043D\u0442\u043E\u0432 0 \u0438\u0437 2 (\u0437\u0430\u043F\u043B\u0430\u043D\u0438\u0440\u043E\u0432\u0430\u043D\u043E 2). \u041E\u0441\u043D\u043E\u0432\u043D\u0430\u044F \u043E\u043F\u0435\u0440\u0430\u0446\u0438\u044F \u0434\u043E\u043B\u0436\u043D\u0430 \u0431\u044B\u0442\u044C \u043E\u0442\u043C\u0435\u043D\u0435\u043D\u0430, \u0447\u0442\u043E\u0431\u044B \u043D\u0435 \u043E\u0441\u0442\u0430\u0432\u0438\u0442\u044C \u0440\u0435\u0437\u044C\u0431\u0443 \u0431\u0435\u0437 \u0441\u0431\u0435\u0433\u0430. \u041A\u043E\u043D\u0442\u0435\u043A\u0441\u0442: feature=\u0420\u0435\u0437\u044C\u0431\u0430: \u043F\u043B\u0430\u0432\u043D\u044B\u0439 \u0441\u0431\u0435\u0433 \u0432 \u043D\u0430\u0447\u0430\u043B\u0435 1/2; zFromCm=0.2; zToCm=0.4; heightCm=0.2; pitchCm=0.2; starts=2; leadCm=0.4; runoutRevolutions=0.5; depthCm=0.125; segmentsPlanned=2; attempted=2; healthy=0; unhealthy=2; profilePieces=8. \u0421\u0435\u0433\u043C\u0435\u043D\u0442\u044B: segment=1/2; zFromCm=0.2; zToCm=0.30000000000000004; factor=0.25; depthCm=0.125; leadCm=0.4; revs=0.25000000000000006; profilePieces=8; coilAddMs=62; updateMs=9; healthBeforeUpdate=kDriverLostHealth; healthAfterUpdate=kDriverLostHealth; healthReadFailure=\u003Cnone\u003E || segment=2/2; zFromCm=0.30000000000000004; zToCm=0.4; factor=0.75; depthCm=0.125; leadCm=0.4; revs=0.24999999999999994; profilePieces=8; coilAddMs=48; updateMs=10; healthBeforeUpdate=kDriverLostHealth; healthAfterUpdate=kDriverLostHealth; healthReadFailure=\u003Cnone\u003E\r\n   at ThreadPro.ThreadBuilder.\u003C\u003Ec__DisplayClass127_0.\u003CBuildAfterWallThicknessValidation\u003Eg__AddSegmentedRunoutCoil|56(String featureName, Double zFrom, Double zTo, Double phaseOrigin, Boolean shallowerAtEnd)\r\n   at ThreadPro.ThreadBuilder.\u003C\u003Ec__DisplayClass127_0.\u003CBuildAfterWallThicknessValidation\u003Eg__AddRunout|57(String featureName, Double zFrom, Double zTo, Double phaseOrigin, Boolean shallowerAtEnd)\r\n   at ThreadPro.ThreadBuilder.BuildAfterWallThicknessValidation(Application app, ThreadTarget t, ThreadParams p, Boolean ownTransaction, String threadIdOverride)\r\n   at ThreadPro.ThreadBuilder.BuildAll(Application app, IList\u00601 targets, ThreadParams p)\r\n   at ThreadPro.HelivantaRuntimeAuditAutomation.RunGostTrapezoidalInternalLeadDiagnosticCase(String root, String runId, Int32 starts, RuntimeAuditCase result)\r\n   at ThreadPro.HelivantaRuntimeAuditAutomation.\u003C\u003Ec__DisplayClass10_1.\u003CRunInternal\u003Eb__54(RuntimeAuditCase result)\r\n   at ThreadPro.HelivantaRuntimeAuditAutomation.RunCase(RuntimeAuditReport report, String name, Action\u00601 action)"
+}
+{
+  "Timestamp": "2026-12-16 08:44:33.946",
+  "Event": "CASE_FINAL",
+  "CaseNumber": 2,
+  "CaseName": "STANDARD-INTERNAL-GOST-TRAPEZOIDAL-P2Z2-RUNOUT-DIAGNOSTIC",
+  "ElapsedMs": 9106,
+  "Stage": "CASE_ACTION_FINISHED",
+  "CompletedUnits": -1,
+  "TotalUnits": -1,
+  "Sequence": 2,
+  "LastStepAt": "2026-12-16 08:44:33.942",
+  "Detail": "FAIL; System.InvalidOperationException: \u041D\u0435 \u0443\u0434\u0430\u043B\u043E\u0441\u044C \u043F\u043E\u0441\u0442\u0440\u043E\u0438\u0442\u044C \u043F\u043E\u043B\u043D\u044B\u0439 \u0440\u0435\u0437\u0435\u0440\u0432\u043D\u044B\u0439 \u0441\u0431\u0435\u0433: \u0437\u0434\u043E\u0440\u043E\u0432\u044B\u0445 \u0441\u0435\u0433\u043C\u0435\u043D\u0442\u043E\u0432 0 \u0438\u0437 2 (\u0437\u0430\u043F\u043B\u0430\u043D\u0438\u0440\u043E\u0432\u0430\u043D\u043E 2). \u041E\u0441\u043D\u043E\u0432\u043D\u0430\u044F \u043E\u043F\u0435\u0440\u0430\u0446\u0438\u044F \u0434\u043E\u043B\u0436\u043D\u0430 \u0431\u044B\u0442\u044C \u043E\u0442\u043C\u0435\u043D\u0435\u043D\u0430, \u0447\u0442\u043E\u0431\u044B \u043D\u0435 \u043E\u0441\u0442\u0430\u0432\u0438\u0442\u044C \u0440\u0435\u0437\u044C\u0431\u0443 \u0431\u0435\u0437 \u0441\u0431\u0435\u0433\u0430. \u041A\u043E\u043D\u0442\u0435\u043A\u0441\u0442: feature=\u0420\u0435\u0437\u044C\u0431\u0430: \u043F\u043B\u0430\u0432\u043D\u044B\u0439 \u0441\u0431\u0435\u0433 \u0432 \u043D\u0430\u0447\u0430\u043B\u0435 1/2; zFromCm=0.2; zToCm=0.4; heightCm=0.2; pitchCm=0.2; starts=2; leadCm=0.4; runoutRevolutions=0.5; depthCm=0.125; segmentsPlanned=2; attempted=2; healthy=0; unhealthy=2; profilePieces=8. \u0421\u0435\u0433\u043C\u0435\u043D\u0442\u044B: segment=1/2; zFromCm=0.2; zToCm=0.30000000000000004; factor=0.25; depthCm=0.125; leadCm=0.4; revs=0.25000000000000006; profilePieces=8; coilAddMs=62; updateMs=9; healthBeforeUpdate=kDriverLostHealth; healthAfterUpdate=kDriverLostHealth; healthReadFailure=\u003Cnone\u003E || segment=2/2; zFromCm=0.30000000000000004; zToCm=0.4; factor=0.75; depthCm=0.125; leadCm=0.4; revs=0.24999999999999994; profilePieces=8; coilAddMs=48; updateMs=10; healthBeforeUpdate=kDriverLostHealth; healthAfterUpdate=kDriverLostHealth; healthReadFailure=\u003Cnone\u003E\r\n   at ThreadPro.ThreadBuilder.\u003C\u003Ec__DisplayClass127_0.\u003CBuildAfterWallThicknessValidation\u003Eg__AddSegmentedRunoutCoil|56(String featureName, Double zFrom, Double zTo, Double phaseOrigin, Boolean shallowerAtEnd)\r\n   at ThreadPro.ThreadBuilder.\u003C\u003Ec__DisplayClass127_0.\u003CBuildAfterWallThicknessValidation\u003Eg__AddRunout|57(String featureName, Double zFrom, Double zTo, Double phaseOrigin, Boolean shallowerAtEnd)\r\n   at ThreadPro.ThreadBuilder.BuildAfterWallThicknessValidation(Application app, ThreadTarget t, ThreadParams p, Boolean ownTransaction, String threadIdOverride)\r\n   at ThreadPro.ThreadBuilder.BuildAll(Application app, IList\u00601 targets, ThreadParams p)\r\n   at ThreadPro.HelivantaRuntimeAuditAutomation.RunGostTrapezoidalInternalLeadDiagnosticCase(String root, String runId, Int32 starts, RuntimeAuditCase result)\r\n   at ThreadPro.HelivantaRuntimeAuditAutomation.\u003C\u003Ec__DisplayClass10_1.\u003CRunInternal\u003Eb__54(RuntimeAuditCase result)\r\n   at ThreadPro.HelivantaRuntimeAuditAutomation.RunCase(RuntimeAuditReport report, String name, Action\u00601 action)"
+}
+{
+  "Timestamp": "2026-12-16 08:44:33.950",
+  "Event": "STEP",
+  "CaseNumber": 3,
+  "CaseName": "STANDARD-INTERNAL-GOST-TRAPEZOIDAL-P2Z3-RUNOUT-DIAGNOSTIC",
+  "ElapsedMs": -1,
+  "Stage": "CASE_ACTION_START",
+  "CompletedUnits": -1,
+  "TotalUnits": -1,
+  "Sequence": 1,
+  "LastStepAt": "2026-12-16 08:44:33.950",
+  "Detail": ""
+}
+{
+  "Timestamp": "2026-12-16 08:44:48.954",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 3,
+  "CaseName": "STANDARD-INTERNAL-GOST-TRAPEZOIDAL-P2Z3-RUNOUT-DIAGNOSTIC",
+  "ElapsedMs": 15000,
+  "Stage": "CASE_ACTION_START",
+  "CompletedUnits": -1,
+  "TotalUnits": -1,
+  "Sequence": 1,
+  "LastStepAt": "2026-12-16 08:44:33.950",
+  "Detail": ""
+}
+{
+  "Timestamp": "2026-12-16 08:45:03.096",
+  "Event": "STEP",
+  "CaseNumber": 3,
+  "CaseName": "STANDARD-INTERNAL-GOST-TRAPEZOIDAL-P2Z3-RUNOUT-DIAGNOSTIC",
+  "ElapsedMs": -1,
+  "Stage": "CASE_ACTION_FINISHED",
+  "CompletedUnits": -1,
+  "TotalUnits": -1,
+  "Sequence": 2,
+  "LastStepAt": "2026-12-16 08:45:03.096",
+  "Detail": "PASS; Independent live Inventor internal \u0413\u041E\u0421\u0422 Tr P2/Z3 build on a fresh \u00D820 bore; B-rep and metadata verified. No edit/Undo is performed here: this control isolates the initial multi-start run-out build from the subsequent lifecycle edit."
+}
+{
+  "Timestamp": "2026-12-16 08:45:03.101",
+  "Event": "CASE_FINAL",
+  "CaseNumber": 3,
+  "CaseName": "STANDARD-INTERNAL-GOST-TRAPEZOIDAL-P2Z3-RUNOUT-DIAGNOSTIC",
+  "ElapsedMs": 29142,
+  "Stage": "CASE_ACTION_FINISHED",
+  "CompletedUnits": -1,
+  "TotalUnits": -1,
+  "Sequence": 2,
+  "LastStepAt": "2026-12-16 08:45:03.096",
+  "Detail": "PASS; Independent live Inventor internal \u0413\u041E\u0421\u0422 Tr P2/Z3 build on a fresh \u00D820 bore; B-rep and metadata verified. No edit/Undo is performed here: this control isolates the initial multi-start run-out build from the subsequent lifecycle edit."
+}
+{
+  "Timestamp": "2026-12-16 08:45:03.106",
+  "Event": "STEP",
+  "CaseNumber": 4,
+  "CaseName": "CAPNECK-OPPOSITE-ENDS-SAME-SURFACE-INTERNAL-RIB",
+  "ElapsedMs": -1,
+  "Stage": "CASE_ACTION_START",
+  "CompletedUnits": -1,
+  "TotalUnits": -1,
+  "Sequence": 1,
+  "LastStepAt": "2026-12-16 08:45:03.106",
+  "Detail": ""
+}
+{
+  "Timestamp": "2026-12-16 08:45:18.110",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 4,
+  "CaseName": "CAPNECK-OPPOSITE-ENDS-SAME-SURFACE-INTERNAL-RIB",
+  "ElapsedMs": 15000,
+  "Stage": "CASE_ACTION_START",
+  "CompletedUnits": -1,
+  "TotalUnits": -1,
+  "Sequence": 1,
+  "LastStepAt": "2026-12-16 08:45:03.106",
+  "Detail": ""
+}
+{
+  "Timestamp": "2026-12-16 08:45:28.210",
+  "Event": "STEP",
+  "CaseNumber": 4,
+  "CaseName": "CAPNECK-OPPOSITE-ENDS-SAME-SURFACE-INTERNAL-RIB",
+  "ElapsedMs": -1,
+  "Stage": "CASE_ACTION_FINISHED",
+  "CompletedUnits": -1,
+  "TotalUnits": -1,
+  "Sequence": 2,
+  "LastStepAt": "2026-12-16 08:45:28.210",
+  "Detail": "PASS; \u0414\u0432\u0435 \u0440\u0435\u0430\u043B\u044C\u043D\u044B\u0435 \u0432\u043D\u0443\u0442\u0440\u0435\u043D\u043D\u0438\u0435 Cap/Neck-\u0440\u0435\u0437\u044C\u0431\u044B D46/P3.45/L20 \u043F\u043E\u0441\u0442\u0440\u043E\u0435\u043D\u044B \u0441 \u043F\u0440\u043E\u0442\u0438\u0432\u043E\u043F\u043E\u043B\u043E\u0436\u043D\u044B\u0445 \u043A\u043E\u043D\u0446\u043E\u0432 \u043E\u0434\u043D\u043E\u0439 \u0446\u0438\u043B\u0438\u043D\u0434\u0440\u0438\u0447\u0435\u0441\u043A\u043E\u0439 \u043F\u043E\u0432\u0435\u0440\u0445\u043D\u043E\u0441\u0442\u0438; \u043F\u043E \u043A\u0430\u0436\u0434\u043E\u0439 \u043F\u0440\u043E\u0432\u0435\u0440\u0435\u043D\u044B \u043E\u0431\u0430 Loft-\u0441\u0431\u0435\u0433\u0430, \u043E\u0434\u043D\u0430 \u0442\u0432\u0451\u0440\u0434\u0430\u044F \u043E\u0431\u043E\u043B\u043E\u0447\u043A\u0430 \u0438 \u043E\u0442\u0434\u0435\u043B\u044C\u043D\u0430\u044F \u0433\u0440\u0443\u043F\u043F\u0430 \u043C\u0435\u0442\u0430\u0434\u0430\u043D\u043D\u044B\u0445. \u0412\u044B\u0431\u043E\u0440 \u0446\u0438\u043B\u0438\u043D\u0434\u0440\u0438\u0447\u0435\u0441\u043A\u043E\u0439 \u0433\u0440\u0430\u043D\u0438 \u043F\u0440\u043E\u0432\u0435\u0440\u0435\u043D \u0447\u0435\u0440\u0435\u0437 \u0444\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0439 TryResolvePackagingSelection; edge-fallback=False."
+}
+{
+  "Timestamp": "2026-12-16 08:45:28.214",
+  "Event": "CASE_FINAL",
+  "CaseNumber": 4,
+  "CaseName": "CAPNECK-OPPOSITE-ENDS-SAME-SURFACE-INTERNAL-RIB",
+  "ElapsedMs": 25100,
+  "Stage": "CASE_ACTION_FINISHED",
+  "CompletedUnits": -1,
+  "TotalUnits": -1,
+  "Sequence": 2,
+  "LastStepAt": "2026-12-16 08:45:28.210",
+  "Detail": "PASS; \u0414\u0432\u0435 \u0440\u0435\u0430\u043B\u044C\u043D\u044B\u0435 \u0432\u043D\u0443\u0442\u0440\u0435\u043D\u043D\u0438\u0435 Cap/Neck-\u0440\u0435\u0437\u044C\u0431\u044B D46/P3.45/L20 \u043F\u043E\u0441\u0442\u0440\u043E\u0435\u043D\u044B \u0441 \u043F\u0440\u043E\u0442\u0438\u0432\u043E\u043F\u043E\u043B\u043E\u0436\u043D\u044B\u0445 \u043A\u043E\u043D\u0446\u043E\u0432 \u043E\u0434\u043D\u043E\u0439 \u0446\u0438\u043B\u0438\u043D\u0434\u0440\u0438\u0447\u0435\u0441\u043A\u043E\u0439 \u043F\u043E\u0432\u0435\u0440\u0445\u043D\u043E\u0441\u0442\u0438; \u043F\u043E \u043A\u0430\u0436\u0434\u043E\u0439 \u043F\u0440\u043E\u0432\u0435\u0440\u0435\u043D\u044B \u043E\u0431\u0430 Loft-\u0441\u0431\u0435\u0433\u0430, \u043E\u0434\u043D\u0430 \u0442\u0432\u0451\u0440\u0434\u0430\u044F \u043E\u0431\u043E\u043B\u043E\u0447\u043A\u0430 \u0438 \u043E\u0442\u0434\u0435\u043B\u044C\u043D\u0430\u044F \u0433\u0440\u0443\u043F\u043F\u0430 \u043C\u0435\u0442\u0430\u0434\u0430\u043D\u043D\u044B\u0445. \u0412\u044B\u0431\u043E\u0440 \u0446\u0438\u043B\u0438\u043D\u0434\u0440\u0438\u0447\u0435\u0441\u043A\u043E\u0439 \u0433\u0440\u0430\u043D\u0438 \u043F\u0440\u043E\u0432\u0435\u0440\u0435\u043D \u0447\u0435\u0440\u0435\u0437 \u0444\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0439 TryResolvePackagingSelection; edge-fallback=False."
+}
+{
+  "Timestamp": "2026-12-16 08:45:28.218",
+  "Event": "STEP",
+  "CaseNumber": 5,
+  "CaseName": "TAPERED-SURFACE-PICK-AFTER-PRIOR-THREAD-PARTITION",
+  "ElapsedMs": -1,
+  "Stage": "CASE_ACTION_START",
+  "CompletedUnits": -1,
+  "TotalUnits": -1,
+  "Sequence": 1,
+  "LastStepAt": "2026-12-16 08:45:28.218",
+  "Detail": ""
+}
+{
+  "Timestamp": "2026-12-16 08:45:43.222",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 5,
+  "CaseName": "TAPERED-SURFACE-PICK-AFTER-PRIOR-THREAD-PARTITION",
+  "ElapsedMs": 15000,
+  "Stage": "CASE_ACTION_START",
+  "CompletedUnits": -1,
+  "TotalUnits": -1,
+  "Sequence": 1,
+  "LastStepAt": "2026-12-16 08:45:28.218",
+  "Detail": ""
+}
+{
+  "Timestamp": "2026-12-16 08:45:58.221",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 5,
+  "CaseName": "TAPERED-SURFACE-PICK-AFTER-PRIOR-THREAD-PARTITION",
+  "ElapsedMs": 29999,
+  "Stage": "CASE_ACTION_START",
+  "CompletedUnits": -1,
+  "TotalUnits": -1,
+  "Sequence": 1,
+  "LastStepAt": "2026-12-16 08:45:28.218",
+  "Detail": ""
+}
+{
+  "Timestamp": "2026-12-16 08:46:13.222",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 5,
+  "CaseName": "TAPERED-SURFACE-PICK-AFTER-PRIOR-THREAD-PARTITION",
+  "ElapsedMs": 45000,
+  "Stage": "CASE_ACTION_START",
+  "CompletedUnits": -1,
+  "TotalUnits": -1,
+  "Sequence": 1,
+  "LastStepAt": "2026-12-16 08:45:28.218",
+  "Detail": ""
+}
+{
+  "Timestamp": "2026-12-16 08:46:28.221",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 5,
+  "CaseName": "TAPERED-SURFACE-PICK-AFTER-PRIOR-THREAD-PARTITION",
+  "ElapsedMs": 59999,
+  "Stage": "CASE_ACTION_START",
+  "CompletedUnits": -1,
+  "TotalUnits": -1,
+  "Sequence": 1,
+  "LastStepAt": "2026-12-16 08:45:28.218",
+  "Detail": ""
+}
+{
+  "Timestamp": "2026-12-16 08:46:43.221",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 5,
+  "CaseName": "TAPERED-SURFACE-PICK-AFTER-PRIOR-THREAD-PARTITION",
+  "ElapsedMs": 74999,
+  "Stage": "CASE_ACTION_START",
+  "CompletedUnits": -1,
+  "TotalUnits": -1,
+  "Sequence": 1,
+  "LastStepAt": "2026-12-16 08:45:28.218",
+  "Detail": ""
+}
+{
+  "Timestamp": "2026-12-16 08:46:58.222",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 5,
+  "CaseName": "TAPERED-SURFACE-PICK-AFTER-PRIOR-THREAD-PARTITION",
+  "ElapsedMs": 90000,
+  "Stage": "CASE_ACTION_START",
+  "CompletedUnits": -1,
+  "TotalUnits": -1,
+  "Sequence": 1,
+  "LastStepAt": "2026-12-16 08:45:28.218",
+  "Detail": ""
+}
+{
+  "Timestamp": "2026-12-16 08:47:13.222",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 5,
+  "CaseName": "TAPERED-SURFACE-PICK-AFTER-PRIOR-THREAD-PARTITION",
+  "ElapsedMs": 105000,
+  "Stage": "CASE_ACTION_START",
+  "CompletedUnits": -1,
+  "TotalUnits": -1,
+  "Sequence": 1,
+  "LastStepAt": "2026-12-16 08:45:28.218",
+  "Detail": ""
+}
+{
+  "Timestamp": "2026-12-16 08:47:28.221",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 5,
+  "CaseName": "TAPERED-SURFACE-PICK-AFTER-PRIOR-THREAD-PARTITION",
+  "ElapsedMs": 119999,
+  "Stage": "CASE_ACTION_START",
+  "CompletedUnits": -1,
+  "TotalUnits": -1,
+  "Sequence": 1,
+  "LastStepAt": "2026-12-16 08:45:28.218",
+  "Detail": ""
+}
+{
+  "Timestamp": "2026-12-16 08:47:28.801",
+  "Event": "STEP",
+  "CaseNumber": 5,
+  "CaseName": "TAPERED-SURFACE-PICK-AFTER-PRIOR-THREAD-PARTITION",
+  "ElapsedMs": -1,
+  "Stage": "CASE_ACTION_FINISHED",
+  "CompletedUnits": -1,
+  "TotalUnits": -1,
+  "Sequence": 2,
+  "LastStepAt": "2026-12-16 08:47:28.801",
+  "Detail": "PASS; A standard external thread was selected and built from the near-end cylindrical face; a GOST 6211-81 R tapered thread was then built from the opposite end by cylindrical-face selection after the prior helix had partitioned the cylinder B-rep. Terminal-loop coverage is aggregated across all same-support coaxial cylindrical face patches on the owning solid, using sampled endpoints from helical/partition edges; every edge remains radius/axial validated and no edge-selection fallback is used. Post-partition face diagnostics: cylindricalFaces=2; analysisFailures=0; selectedPatchEdges=1/1."
+}
+{
+  "Timestamp": "2026-12-16 08:47:28.825",
+  "Event": "CASE_FINAL",
+  "CaseNumber": 5,
+  "CaseName": "TAPERED-SURFACE-PICK-AFTER-PRIOR-THREAD-PARTITION",
+  "ElapsedMs": 120579,
+  "Stage": "CASE_ACTION_FINISHED",
+  "CompletedUnits": -1,
+  "TotalUnits": -1,
+  "Sequence": 2,
+  "LastStepAt": "2026-12-16 08:47:28.801",
+  "Detail": "PASS; A standard external thread was selected and built from the near-end cylindrical face; a GOST 6211-81 R tapered thread was then built from the opposite end by cylindrical-face selection after the prior helix had partitioned the cylinder B-rep. Terminal-loop coverage is aggregated across all same-support coaxial cylindrical face patches on the owning solid, using sampled endpoints from helical/partition edges; every edge remains radius/axial validated and no edge-selection fallback is used. Post-partition face diagnostics: cylindricalFaces=2; analysisFailures=0; selectedPatchEdges=1/1."
+}
+{
+  "Timestamp": "2026-12-16 08:47:28.829",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "CASE_ACTION_START",
+  "CompletedUnits": -1,
+  "TotalUnits": -1,
+  "Sequence": 1,
+  "LastStepAt": "2026-12-16 08:47:28.829",
+  "Detail": ""
+}
+{
+  "Timestamp": "2026-12-16 08:47:28.836",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "FIXTURE_CREATE_RUNNING",
+  "CompletedUnits": 0,
+  "TotalUnits": 10,
+  "Sequence": 2,
+  "LastStepAt": "2026-12-16 08:47:28.836",
+  "Detail": "Creating 14-cylinder bounded performance fixture."
+}
+{
+  "Timestamp": "2026-12-16 08:47:30.440",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "FIXTURE_CREATED",
+  "CompletedUnits": 0,
+  "TotalUnits": 10,
+  "Sequence": 3,
+  "LastStepAt": "2026-12-16 08:47:30.440",
+  "Detail": "bodies=14;faces=42;edges=28;coils=0;lofts=0;sweeps=0;volumeCm3=445.3207586463341"
+}
+{
+  "Timestamp": "2026-12-16 08:47:30.683",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "SAMPLE_0_START",
+  "CompletedUnits": 0,
+  "TotalUnits": 10,
+  "Sequence": 4,
+  "LastStepAt": "2026-12-16 08:47:30.682",
+  "Detail": ""
+}
+{
+  "Timestamp": "2026-12-16 08:47:30.709",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "MEASURE_PREPARE",
+  "CompletedUnits": 0,
+  "TotalUnits": 10,
+  "Sequence": 5,
+  "LastStepAt": "2026-12-16 08:47:30.709",
+  "Detail": "Sample0; repetition=1"
+}
+{
+  "Timestamp": "2026-12-16 08:47:32.118",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "MEASURE_BUILD_ALL_RUNNING",
+  "CompletedUnits": 0,
+  "TotalUnits": 10,
+  "Sequence": 6,
+  "LastStepAt": "2026-12-16 08:47:32.118",
+  "Detail": "Sample0; repetition=1"
+}
+{
+  "Timestamp": "2026-12-16 08:47:43.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 15001,
+  "Stage": "MEASURE_BUILD_ALL_RUNNING",
+  "CompletedUnits": 0,
+  "TotalUnits": 10,
+  "Sequence": 6,
+  "LastStepAt": "2026-12-16 08:47:32.118",
+  "Detail": "Sample0; repetition=1"
+}
+{
+  "Timestamp": "2026-12-16 08:47:50.252",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "MEASURE_UNDO_RUNNING",
+  "CompletedUnits": 0,
+  "TotalUnits": 10,
+  "Sequence": 7,
+  "LastStepAt": "2026-12-16 08:47:50.252",
+  "Detail": "Sample0; repetition=1; BuildAllMs=17062"
+}
+{
+  "Timestamp": "2026-12-16 08:47:50.840",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "MEASURE_BUILD_UNDO_DONE",
+  "CompletedUnits": 1,
+  "TotalUnits": 4,
+  "Sequence": 8,
+  "LastStepAt": "2026-12-16 08:47:50.840",
+  "Detail": "Sample0; repetition=1; BuildAllMs=17062; UndoMs=331"
+}
+{
+  "Timestamp": "2026-12-16 08:47:50.844",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "MEASURE_PREPARE",
+  "CompletedUnits": 0,
+  "TotalUnits": 10,
+  "Sequence": 9,
+  "LastStepAt": "2026-12-16 08:47:50.844",
+  "Detail": "Sample0; repetition=2"
+}
+{
+  "Timestamp": "2026-12-16 08:47:51.178",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "MEASURE_BUILD_ALL_RUNNING",
+  "CompletedUnits": 0,
+  "TotalUnits": 10,
+  "Sequence": 10,
+  "LastStepAt": "2026-12-16 08:47:51.178",
+  "Detail": "Sample0; repetition=2"
+}
+{
+  "Timestamp": "2026-12-16 08:47:58.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 30000,
+  "Stage": "MEASURE_BUILD_ALL_RUNNING",
+  "CompletedUnits": 0,
+  "TotalUnits": 10,
+  "Sequence": 10,
+  "LastStepAt": "2026-12-16 08:47:51.178",
+  "Detail": "Sample0; repetition=2"
+}
+{
+  "Timestamp": "2026-12-16 08:48:07.668",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "MEASURE_UNDO_RUNNING",
+  "CompletedUnits": 0,
+  "TotalUnits": 10,
+  "Sequence": 11,
+  "LastStepAt": "2026-12-16 08:48:07.668",
+  "Detail": "Sample0; repetition=2; BuildAllMs=15773"
+}
+{
+  "Timestamp": "2026-12-16 08:48:08.252",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "MEASURE_BUILD_UNDO_DONE",
+  "CompletedUnits": 2,
+  "TotalUnits": 4,
+  "Sequence": 12,
+  "LastStepAt": "2026-12-16 08:48:08.252",
+  "Detail": "Sample0; repetition=2; BuildAllMs=15773; UndoMs=295"
+}
+{
+  "Timestamp": "2026-12-16 08:48:08.291",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "MEASURE_PREPARE",
+  "CompletedUnits": 0,
+  "TotalUnits": 10,
+  "Sequence": 13,
+  "LastStepAt": "2026-12-16 08:48:08.291",
+  "Detail": "Sample0; repetition=3"
+}
+{
+  "Timestamp": "2026-12-16 08:48:08.628",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "MEASURE_BUILD_ALL_RUNNING",
+  "CompletedUnits": 0,
+  "TotalUnits": 10,
+  "Sequence": 14,
+  "LastStepAt": "2026-12-16 08:48:08.628",
+  "Detail": "Sample0; repetition=3"
+}
+{
+  "Timestamp": "2026-12-16 08:48:13.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 45001,
+  "Stage": "MEASURE_BUILD_ALL_RUNNING",
+  "CompletedUnits": 0,
+  "TotalUnits": 10,
+  "Sequence": 14,
+  "LastStepAt": "2026-12-16 08:48:08.628",
+  "Detail": "Sample0; repetition=3"
+}
+{
+  "Timestamp": "2026-12-16 08:48:25.891",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "MEASURE_UNDO_RUNNING",
+  "CompletedUnits": 0,
+  "TotalUnits": 10,
+  "Sequence": 15,
+  "LastStepAt": "2026-12-16 08:48:25.891",
+  "Detail": "Sample0; repetition=3; BuildAllMs=16497"
+}
+{
+  "Timestamp": "2026-12-16 08:48:26.487",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "MEASURE_BUILD_UNDO_DONE",
+  "CompletedUnits": 3,
+  "TotalUnits": 4,
+  "Sequence": 16,
+  "LastStepAt": "2026-12-16 08:48:26.487",
+  "Detail": "Sample0; repetition=3; BuildAllMs=16497; UndoMs=291"
+}
+{
+  "Timestamp": "2026-12-16 08:48:26.505",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "SEED_BATCH_0_TO_10_START",
+  "CompletedUnits": 0,
+  "TotalUnits": 10,
+  "Sequence": 17,
+  "LastStepAt": "2026-12-16 08:48:26.505",
+  "Detail": ""
+}
+{
+  "Timestamp": "2026-12-16 08:48:26.510",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "SEED_PREPARE",
+  "CompletedUnits": 0,
+  "TotalUnits": 10,
+  "Sequence": 18,
+  "LastStepAt": "2026-12-16 08:48:26.510",
+  "Detail": "Seed04; expectedExistingGroups=0"
+}
+{
+  "Timestamp": "2026-12-16 08:48:26.782",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 0,
+  "TotalUnits": 10,
+  "Sequence": 19,
+  "LastStepAt": "2026-12-16 08:48:26.782",
+  "Detail": "Seed04; bodyIndex=3"
+}
+{
+  "Timestamp": "2026-12-16 08:48:28.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 60001,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 0,
+  "TotalUnits": 10,
+  "Sequence": 19,
+  "LastStepAt": "2026-12-16 08:48:26.782",
+  "Detail": "Seed04; bodyIndex=3"
+}
+{
+  "Timestamp": "2026-12-16 08:48:43.540",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "SEED_BUILD_DONE",
+  "CompletedUnits": 1,
+  "TotalUnits": 10,
+  "Sequence": 20,
+  "LastStepAt": "2026-12-16 08:48:43.540",
+  "Detail": "Seed04; BuildAllMs=16055; coils=1; lofts=2; LastWarning=; Runout=\u0421\u0431\u0435\u0433 Loft (\u043F\u043B\u0430\u0432\u043D\u044B\u0439): \u0434\u043B\u0438\u043D\u0430 2 \u043C\u043C; 1 \u0448\u0430\u0433\u0430, 1 \u043E\u0431.; 12 \u0441\u0435\u0447., 8 \u0432\u0435\u0440\u0448\u0438\u043D; \u043F\u043E\u0434\u0433\u043E\u0442\u043E\u0432\u043A\u0430 \u043F\u0440\u043E\u0444\u0438\u043B\u044F 0 \u043C\u0441, \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 WorkPlane/Sketch/Profile 2089 \u043C\u0441, Loft.Add 155 \u043C\u0441, \u0432\u0441\u0435\u0433\u043E \u044D\u0442\u0430\u043F\u0430 2553 \u043C\u0441.\n\u0421\u0431\u0435\u0433 Loft (\u043F\u043B\u0430\u0432\u043D\u044B\u0439): \u0434\u043B\u0438\u043D\u0430 2 \u043C\u043C; 1 \u0448\u0430\u0433\u0430, 1 \u043E\u0431.; 12 \u0441\u0435\u0447., 8 \u0432\u0435\u0440\u0448\u0438\u043D; \u043F\u043E\u0434\u0433\u043E\u0442\u043E\u0432\u043A\u0430 \u043F\u0440\u043E\u0444\u0438\u043B\u044F 0 \u043C\u0441, \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 WorkPlane/Sketch/Profile 3273 \u043C\u0441, Loft.Add 182 \u043C\u0441, \u0432\u0441\u0435\u0433\u043E \u044D\u0442\u0430\u043F\u0430 3813 \u043C\u0441.\n\u041E\u0441\u043D\u043E\u0432\u043D\u0430\u044F \u0440\u0435\u0437\u044C\u0431\u0430: \u0444\u0430\u0441\u043A\u0438/\u043F\u0440\u043E\u0442\u043E\u0447\u043A\u0438/\u043F\u043E\u0434\u0433\u043E\u0442\u043E\u0432\u043A\u0430 0 \u043C\u0441 (\u043A\u043E\u043B\u044C\u0446\u0430 Revolve 0 \u0448\u0442. / 0 \u043C\u0441; \u0444\u0430\u0437\u0430 \u0444\u0430\u0441\u043E\u043A 0 \u043C\u0441); WorkPlane/Sketch/Profile 292 \u043C\u0441; Coil.Add 87 \u043C\u0441; \u043F\u0440\u043E\u0447\u0435\u0435 \u044D\u0442\u0430\u043F\u0430 129 \u043C\u0441; \u0432\u0441\u0435\u0433\u043E \u044D\u0442\u0430\u043F\u0430 508 \u043C\u0441. \u041F\u043E\u0434\u0433\u043E\u0442\u043E\u0432\u043A\u0430 \u0433\u0440\u0443\u043F\u043F\u0438\u0440\u043E\u0432\u043A\u0438 280 \u043C\u0441; \u043F\u0430\u043F\u043A\u0438 \u0434\u0435\u0440\u0435\u0432\u0430 281 \u043C\u0441.\n\u041F\u0430\u043F\u043A\u0430 \u00AB\u0420\u0435\u0437\u044C\u0431\u0430 \u2014 ISO \u00B7 D30x2 \u00B7 1 \u0437\u0430\u0445\u043E\u0434 \u00B7 \u041F\u0440\u0430\u0432\u0430\u044F (R)\u00BB: \u043E\u0431\u044A\u0435\u043A\u0442\u043E\u0432 53, \u0443\u0437\u043B\u043E\u0432 \u0441\u0433\u0440\u0443\u043F\u043F\u0438\u0440\u043E\u0432\u0430\u043D\u043E 50; TopNode 0 \u043C\u0441, \u043F\u043E\u0438\u0441\u043A \u0438\u043C\u0435\u043D\u0438 3 \u043C\u0441, \u0441\u043D\u0438\u043C\u043E\u043A \u0434\u0435\u0440\u0435\u0432\u0430 58 \u043C\u0441, \u0440\u0435\u0437\u0435\u0440\u0432\u043D\u044B\u0439 \u043F\u043E\u0438\u0441\u043A \u0443\u0437\u043B\u043E\u0432 6 \u043C\u0441, \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u002B \u0433\u0440\u0443\u043F\u043F\u0438\u0440\u043E\u0432\u043A\u0430 36 \u043C\u0441 (batch BrowserNodes), \u0440\u0435\u0437\u0435\u0440\u0432\u043D\u044B\u0435 folder.Add 0 \u043C\u0441, BrowserNode \u043F\u0430\u043F\u043A\u0438 22 \u043C\u0441, SetEndOfPart 35 \u043C\u0441, Reorder 2 \u043C\u0441, \u0432\u0441\u0435\u0433\u043E 280 \u043C\u0441.\n\u0424\u0438\u043A\u0441\u0430\u0446\u0438\u044F \u0442\u0440\u0430\u043D\u0437\u0430\u043A\u0446\u0438\u0438/\u043E\u0431\u043D\u043E\u0432\u043B\u0435\u043D\u0438\u0435 \u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0430: 102 \u043C\u0441.; Browser=\u041F\u0430\u043F\u043A\u0430 \u00AB\u0420\u0435\u0437\u044C\u0431\u0430 \u2014 ISO \u00B7 D30x2 \u00B7 1 \u0437\u0430\u0445\u043E\u0434 \u00B7 \u041F\u0440\u0430\u0432\u0430\u044F (R)\u00BB: \u043E\u0431\u044A\u0435\u043A\u0442\u043E\u0432 53, \u0443\u0437\u043B\u043E\u0432 \u0441\u0433\u0440\u0443\u043F\u043F\u0438\u0440\u043E\u0432\u0430\u043D\u043E 50; TopNode 0 \u043C\u0441, \u043F\u043E\u0438\u0441\u043A \u0438\u043C\u0435\u043D\u0438 3 \u043C\u0441, \u0441\u043D\u0438\u043C\u043E\u043A \u0434\u0435\u0440\u0435\u0432\u0430 58 \u043C\u0441, \u0440\u0435\u0437\u0435\u0440\u0432\u043D\u044B\u0439 \u043F\u043E\u0438\u0441\u043A \u0443\u0437\u043B\u043E\u0432 6 \u043C\u0441, \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u002B \u0433\u0440\u0443\u043F\u043F\u0438\u0440\u043E\u0432\u043A\u0430 36 \u043C\u0441 (batch BrowserNodes), \u0440\u0435\u0437\u0435\u0440\u0432\u043D\u044B\u0435 folder.Add 0 \u043C\u0441, BrowserNode \u043F\u0430\u043F\u043A\u0438 22 \u043C\u0441, SetEndOfPart 35 \u043C\u0441, Reorder 2 \u043C\u0441, \u0432\u0441\u0435\u0433\u043E 280 \u043C\u0441."
+}
+{
+  "Timestamp": "2026-12-16 08:48:43.543",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "SEED_PREPARE",
+  "CompletedUnits": 1,
+  "TotalUnits": 10,
+  "Sequence": 21,
+  "LastStepAt": "2026-12-16 08:48:43.543",
+  "Detail": "Seed05; expectedExistingGroups=1"
+}
+{
+  "Timestamp": "2026-12-16 08:48:43.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 75001,
+  "Stage": "SEED_PREPARE",
+  "CompletedUnits": 1,
+  "TotalUnits": 10,
+  "Sequence": 21,
+  "LastStepAt": "2026-12-16 08:48:43.543",
+  "Detail": "Seed05; expectedExistingGroups=1"
+}
+{
+  "Timestamp": "2026-12-16 08:48:44.270",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 1,
+  "TotalUnits": 10,
+  "Sequence": 22,
+  "LastStepAt": "2026-12-16 08:48:44.270",
+  "Detail": "Seed05; bodyIndex=4"
+}
+{
+  "Timestamp": "2026-12-16 08:48:58.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 90000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 1,
+  "TotalUnits": 10,
+  "Sequence": 22,
+  "LastStepAt": "2026-12-16 08:48:44.270",
+  "Detail": "Seed05; bodyIndex=4"
+}
+{
+  "Timestamp": "2026-12-16 08:49:13.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 105001,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 1,
+  "TotalUnits": 10,
+  "Sequence": 22,
+  "LastStepAt": "2026-12-16 08:48:44.270",
+  "Detail": "Seed05; bodyIndex=4"
+}
+{
+  "Timestamp": "2026-12-16 08:49:17.000",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "SEED_BUILD_DONE",
+  "CompletedUnits": 2,
+  "TotalUnits": 10,
+  "Sequence": 23,
+  "LastStepAt": "2026-12-16 08:49:17.000",
+  "Detail": "Seed05; BuildAllMs=31508; coils=2; lofts=4; LastWarning=; Runout=\u0421\u0431\u0435\u0433 Loft (\u043F\u043B\u0430\u0432\u043D\u044B\u0439): \u0434\u043B\u0438\u043D\u0430 2 \u043C\u043C; 1 \u0448\u0430\u0433\u0430, 1 \u043E\u0431.; 12 \u0441\u0435\u0447., 8 \u0432\u0435\u0440\u0448\u0438\u043D; \u043F\u043E\u0434\u0433\u043E\u0442\u043E\u0432\u043A\u0430 \u043F\u0440\u043E\u0444\u0438\u043B\u044F 0 \u043C\u0441, \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 WorkPlane/Sketch/Profile 5526 \u043C\u0441, Loft.Add 155 \u043C\u0441, \u0432\u0441\u0435\u0433\u043E \u044D\u0442\u0430\u043F\u0430 6065 \u043C\u0441.\n\u0421\u0431\u0435\u0433 Loft (\u043F\u043B\u0430\u0432\u043D\u044B\u0439): \u0434\u043B\u0438\u043D\u0430 2 \u043C\u043C; 1 \u0448\u0430\u0433\u0430, 1 \u043E\u0431.; 12 \u0441\u0435\u0447., 8 \u0432\u0435\u0440\u0448\u0438\u043D; \u043F\u043E\u0434\u0433\u043E\u0442\u043E\u0432\u043A\u0430 \u043F\u0440\u043E\u0444\u0438\u043B\u044F 0 \u043C\u0441, \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 WorkPlane/Sketch/Profile 6966 \u043C\u0441, Loft.Add 216 \u043C\u0441, \u0432\u0441\u0435\u0433\u043E \u044D\u0442\u0430\u043F\u0430 7600 \u043C\u0441.\n\u041E\u0441\u043D\u043E\u0432\u043D\u0430\u044F \u0440\u0435\u0437\u044C\u0431\u0430: \u0444\u0430\u0441\u043A\u0438/\u043F\u0440\u043E\u0442\u043E\u0447\u043A\u0438/\u043F\u043E\u0434\u0433\u043E\u0442\u043E\u0432\u043A\u0430 0 \u043C\u0441 (\u043A\u043E\u043B\u044C\u0446\u0430 Revolve 0 \u0448\u0442. / 0 \u043C\u0441; \u0444\u0430\u0437\u0430 \u0444\u0430\u0441\u043E\u043A 0 \u043C\u0441); WorkPlane/Sketch/Profile 597 \u043C\u0441; Coil.Add 138 \u043C\u0441; \u043F\u0440\u043E\u0447\u0435\u0435 \u044D\u0442\u0430\u043F\u0430 171 \u043C\u0441; \u0432\u0441\u0435\u0433\u043E \u044D\u0442\u0430\u043F\u0430 906 \u043C\u0441. \u041F\u043E\u0434\u0433\u043E\u0442\u043E\u0432\u043A\u0430 \u0433\u0440\u0443\u043F\u043F\u0438\u0440\u043E\u0432\u043A\u0438 380 \u043C\u0441; \u043F\u0430\u043F\u043A\u0438 \u0434\u0435\u0440\u0435\u0432\u0430 381 \u043C\u0441.\n\u041F\u0430\u043F\u043A\u0430 \u00AB\u0420\u0435\u0437\u044C\u0431\u0430 \u2014 ISO \u00B7 D30x2 \u00B7 1 \u0437\u0430\u0445\u043E\u0434 \u00B7 \u041F\u0440\u0430\u0432\u0430\u044F (R) #2\u00BB: \u043E\u0431\u044A\u0435\u043A\u0442\u043E\u0432 53, \u0443\u0437\u043B\u043E\u0432 \u0441\u0433\u0440\u0443\u043F\u043F\u0438\u0440\u043E\u0432\u0430\u043D\u043E 50; TopNode 0 \u043C\u0441, \u043F\u043E\u0438\u0441\u043A \u0438\u043C\u0435\u043D\u0438 4 \u043C\u0441, \u0441\u043D\u0438\u043C\u043E\u043A \u0434\u0435\u0440\u0435\u0432\u0430 57 \u043C\u0441, \u0440\u0435\u0437\u0435\u0440\u0432\u043D\u044B\u0439 \u043F\u043E\u0438\u0441\u043A \u0443\u0437\u043B\u043E\u0432 6 \u043C\u0441, \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u002B \u0433\u0440\u0443\u043F\u043F\u0438\u0440\u043E\u0432\u043A\u0430 58 \u043C\u0441 (batch BrowserNodes), \u0440\u0435\u0437\u0435\u0440\u0432\u043D\u044B\u0435 folder.Add 0 \u043C\u0441, BrowserNode \u043F\u0430\u043F\u043A\u0438 31 \u043C\u0441, SetEndOfPart 66 \u043C\u0441, Reorder 6 \u043C\u0441, \u0432\u0441\u0435\u0433\u043E 380 \u043C\u0441.\n\u0424\u0438\u043A\u0441\u0430\u0446\u0438\u044F \u0442\u0440\u0430\u043D\u0437\u0430\u043A\u0446\u0438\u0438/\u043E\u0431\u043D\u043E\u0432\u043B\u0435\u043D\u0438\u0435 \u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0430: 174 \u043C\u0441.; Browser=\u041F\u0430\u043F\u043A\u0430 \u00AB\u0420\u0435\u0437\u044C\u0431\u0430 \u2014 ISO \u00B7 D30x2 \u00B7 1 \u0437\u0430\u0445\u043E\u0434 \u00B7 \u041F\u0440\u0430\u0432\u0430\u044F (R) #2\u00BB: \u043E\u0431\u044A\u0435\u043A\u0442\u043E\u0432 53, \u0443\u0437\u043B\u043E\u0432 \u0441\u0433\u0440\u0443\u043F\u043F\u0438\u0440\u043E\u0432\u0430\u043D\u043E 50; TopNode 0 \u043C\u0441, \u043F\u043E\u0438\u0441\u043A \u0438\u043C\u0435\u043D\u0438 4 \u043C\u0441, \u0441\u043D\u0438\u043C\u043E\u043A \u0434\u0435\u0440\u0435\u0432\u0430 57 \u043C\u0441, \u0440\u0435\u0437\u0435\u0440\u0432\u043D\u044B\u0439 \u043F\u043E\u0438\u0441\u043A \u0443\u0437\u043B\u043E\u0432 6 \u043C\u0441, \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u002B \u0433\u0440\u0443\u043F\u043F\u0438\u0440\u043E\u0432\u043A\u0430 58 \u043C\u0441 (batch BrowserNodes), \u0440\u0435\u0437\u0435\u0440\u0432\u043D\u044B\u0435 folder.Add 0 \u043C\u0441, BrowserNode \u043F\u0430\u043F\u043A\u0438 31 \u043C\u0441, SetEndOfPart 66 \u043C\u0441, Reorder 6 \u043C\u0441, \u0432\u0441\u0435\u0433\u043E 380 \u043C\u0441."
+}
+{
+  "Timestamp": "2026-12-16 08:49:17.016",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "SEED_PREPARE",
+  "CompletedUnits": 2,
+  "TotalUnits": 10,
+  "Sequence": 24,
+  "LastStepAt": "2026-12-16 08:49:17.016",
+  "Detail": "Seed06; expectedExistingGroups=2"
+}
+{
+  "Timestamp": "2026-12-16 08:49:18.295",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 2,
+  "TotalUnits": 10,
+  "Sequence": 25,
+  "LastStepAt": "2026-12-16 08:49:18.295",
+  "Detail": "Seed06; bodyIndex=5"
+}
+{
+  "Timestamp": "2026-12-16 08:49:28.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 120000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 2,
+  "TotalUnits": 10,
+  "Sequence": 25,
+  "LastStepAt": "2026-12-16 08:49:18.295",
+  "Detail": "Seed06; bodyIndex=5"
+}
+{
+  "Timestamp": "2026-12-16 08:49:43.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 135000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 2,
+  "TotalUnits": 10,
+  "Sequence": 25,
+  "LastStepAt": "2026-12-16 08:49:18.295",
+  "Detail": "Seed06; bodyIndex=5"
+}
+{
+  "Timestamp": "2026-12-16 08:49:58.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 150001,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 2,
+  "TotalUnits": 10,
+  "Sequence": 25,
+  "LastStepAt": "2026-12-16 08:49:18.295",
+  "Detail": "Seed06; bodyIndex=5"
+}
+{
+  "Timestamp": "2026-12-16 08:50:13.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 165000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 2,
+  "TotalUnits": 10,
+  "Sequence": 25,
+  "LastStepAt": "2026-12-16 08:49:18.295",
+  "Detail": "Seed06; bodyIndex=5"
+}
+{
+  "Timestamp": "2026-12-16 08:50:14.063",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "SEED_BUILD_DONE",
+  "CompletedUnits": 3,
+  "TotalUnits": 10,
+  "Sequence": 26,
+  "LastStepAt": "2026-12-16 08:50:14.063",
+  "Detail": "Seed06; BuildAllMs=53937; coils=3; lofts=6; LastWarning=; Runout=\u0421\u0431\u0435\u0433 Loft (\u043F\u043B\u0430\u0432\u043D\u044B\u0439): \u0434\u043B\u0438\u043D\u0430 2 \u043C\u043C; 1 \u0448\u0430\u0433\u0430, 1 \u043E\u0431.; 12 \u0441\u0435\u0447., 8 \u0432\u0435\u0440\u0448\u0438\u043D; \u043F\u043E\u0434\u0433\u043E\u0442\u043E\u0432\u043A\u0430 \u043F\u0440\u043E\u0444\u0438\u043B\u044F 0 \u043C\u0441, \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 WorkPlane/Sketch/Profile 9602 \u043C\u0441, Loft.Add 186 \u043C\u0441, \u0432\u0441\u0435\u0433\u043E \u044D\u0442\u0430\u043F\u0430 10171 \u043C\u0441.\n\u0421\u0431\u0435\u0433 Loft (\u043F\u043B\u0430\u0432\u043D\u044B\u0439): \u0434\u043B\u0438\u043D\u0430 2 \u043C\u043C; 1 \u0448\u0430\u0433\u0430, 1 \u043E\u0431.; 12 \u0441\u0435\u0447., 8 \u0432\u0435\u0440\u0448\u0438\u043D; \u043F\u043E\u0434\u0433\u043E\u0442\u043E\u0432\u043A\u0430 \u043F\u0440\u043E\u0444\u0438\u043B\u044F 0 \u043C\u0441, \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 WorkPlane/Sketch/Profile 12226 \u043C\u0441, Loft.Add 276 \u043C\u0441, \u0432\u0441\u0435\u0433\u043E \u044D\u0442\u0430\u043F\u0430 12946 \u043C\u0441.\n\u041E\u0441\u043D\u043E\u0432\u043D\u0430\u044F \u0440\u0435\u0437\u044C\u0431\u0430: \u0444\u0430\u0441\u043A\u0438/\u043F\u0440\u043E\u0442\u043E\u0447\u043A\u0438/\u043F\u043E\u0434\u0433\u043E\u0442\u043E\u0432\u043A\u0430 0 \u043C\u0441 (\u043A\u043E\u043B\u044C\u0446\u0430 Revolve 0 \u0448\u0442. / 0 \u043C\u0441; \u0444\u0430\u0437\u0430 \u0444\u0430\u0441\u043E\u043A 0 \u043C\u0441); WorkPlane/Sketch/Profile 970 \u043C\u0441; Coil.Add 149 \u043C\u0441; \u043F\u0440\u043E\u0447\u0435\u0435 \u044D\u0442\u0430\u043F\u0430 226 \u043C\u0441; \u0432\u0441\u0435\u0433\u043E \u044D\u0442\u0430\u043F\u0430 1345 \u043C\u0441. \u041F\u043E\u0434\u0433\u043E\u0442\u043E\u0432\u043A\u0430 \u0433\u0440\u0443\u043F\u043F\u0438\u0440\u043E\u0432\u043A\u0438 572 \u043C\u0441; \u043F\u0430\u043F\u043A\u0438 \u0434\u0435\u0440\u0435\u0432\u0430 573 \u043C\u0441.\n\u041F\u0430\u043F\u043A\u0430 \u00AB\u0420\u0435\u0437\u044C\u0431\u0430 \u2014 ISO \u00B7 D30x2 \u00B7 1 \u0437\u0430\u0445\u043E\u0434 \u00B7 \u041F\u0440\u0430\u0432\u0430\u044F (R) #3\u00BB: \u043E\u0431\u044A\u0435\u043A\u0442\u043E\u0432 53, \u0443\u0437\u043B\u043E\u0432 \u0441\u0433\u0440\u0443\u043F\u043F\u0438\u0440\u043E\u0432\u0430\u043D\u043E 50; TopNode 0 \u043C\u0441, \u043F\u043E\u0438\u0441\u043A \u0438\u043C\u0435\u043D\u0438 4 \u043C\u0441, \u0441\u043D\u0438\u043C\u043E\u043A \u0434\u0435\u0440\u0435\u0432\u0430 58 \u043C\u0441, \u0440\u0435\u0437\u0435\u0440\u0432\u043D\u044B\u0439 \u043F\u043E\u0438\u0441\u043A \u0443\u0437\u043B\u043E\u0432 5 \u043C\u0441, \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u002B \u0433\u0440\u0443\u043F\u043F\u0438\u0440\u043E\u0432\u043A\u0430 90 \u043C\u0441 (batch BrowserNodes), \u0440\u0435\u0437\u0435\u0440\u0432\u043D\u044B\u0435 folder.Add 0 \u043C\u0441, BrowserNode \u043F\u0430\u043F\u043A\u0438 37 \u043C\u0441, SetEndOfPart 104 \u043C\u0441, Reorder 2 \u043C\u0441, \u0432\u0441\u0435\u0433\u043E 572 \u043C\u0441.\n\u0424\u0438\u043A\u0441\u0430\u0446\u0438\u044F \u0442\u0440\u0430\u043D\u0437\u0430\u043A\u0446\u0438\u0438/\u043E\u0431\u043D\u043E\u0432\u043B\u0435\u043D\u0438\u0435 \u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0430: 209 \u043C\u0441.; Browser=\u041F\u0430\u043F\u043A\u0430 \u00AB\u0420\u0435\u0437\u044C\u0431\u0430 \u2014 ISO \u00B7 D30x2 \u00B7 1 \u0437\u0430\u0445\u043E\u0434 \u00B7 \u041F\u0440\u0430\u0432\u0430\u044F (R) #3\u00BB: \u043E\u0431\u044A\u0435\u043A\u0442\u043E\u0432 53, \u0443\u0437\u043B\u043E\u0432 \u0441\u0433\u0440\u0443\u043F\u043F\u0438\u0440\u043E\u0432\u0430\u043D\u043E 50; TopNode 0 \u043C\u0441, \u043F\u043E\u0438\u0441\u043A \u0438\u043C\u0435\u043D\u0438 4 \u043C\u0441, \u0441\u043D\u0438\u043C\u043E\u043A \u0434\u0435\u0440\u0435\u0432\u0430 58 \u043C\u0441, \u0440\u0435\u0437\u0435\u0440\u0432\u043D\u044B\u0439 \u043F\u043E\u0438\u0441\u043A \u0443\u0437\u043B\u043E\u0432 5 \u043C\u0441, \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u002B \u0433\u0440\u0443\u043F\u043F\u0438\u0440\u043E\u0432\u043A\u0430 90 \u043C\u0441 (batch BrowserNodes), \u0440\u0435\u0437\u0435\u0440\u0432\u043D\u044B\u0435 folder.Add 0 \u043C\u0441, BrowserNode \u043F\u0430\u043F\u043A\u0438 37 \u043C\u0441, SetEndOfPart 104 \u043C\u0441, Reorder 2 \u043C\u0441, \u0432\u0441\u0435\u0433\u043E 572 \u043C\u0441."
+}
+{
+  "Timestamp": "2026-12-16 08:50:14.066",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "SEED_PREPARE",
+  "CompletedUnits": 3,
+  "TotalUnits": 10,
+  "Sequence": 27,
+  "LastStepAt": "2026-12-16 08:50:14.066",
+  "Detail": "Seed07; expectedExistingGroups=3"
+}
+{
+  "Timestamp": "2026-12-16 08:50:15.643",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 3,
+  "TotalUnits": 10,
+  "Sequence": 28,
+  "LastStepAt": "2026-12-16 08:50:15.643",
+  "Detail": "Seed07; bodyIndex=6"
+}
+{
+  "Timestamp": "2026-12-16 08:50:28.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 180000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 3,
+  "TotalUnits": 10,
+  "Sequence": 28,
+  "LastStepAt": "2026-12-16 08:50:15.643",
+  "Detail": "Seed07; bodyIndex=6"
+}
+{
+  "Timestamp": "2026-12-16 08:50:43.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 195001,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 3,
+  "TotalUnits": 10,
+  "Sequence": 28,
+  "LastStepAt": "2026-12-16 08:50:15.643",
+  "Detail": "Seed07; bodyIndex=6"
+}
+{
+  "Timestamp": "2026-12-16 08:50:58.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 210001,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 3,
+  "TotalUnits": 10,
+  "Sequence": 28,
+  "LastStepAt": "2026-12-16 08:50:15.643",
+  "Detail": "Seed07; bodyIndex=6"
+}
+{
+  "Timestamp": "2026-12-16 08:51:13.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 225000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 3,
+  "TotalUnits": 10,
+  "Sequence": 28,
+  "LastStepAt": "2026-12-16 08:50:15.643",
+  "Detail": "Seed07; bodyIndex=6"
+}
+{
+  "Timestamp": "2026-12-16 08:51:28.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 240001,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 3,
+  "TotalUnits": 10,
+  "Sequence": 28,
+  "LastStepAt": "2026-12-16 08:50:15.643",
+  "Detail": "Seed07; bodyIndex=6"
+}
+{
+  "Timestamp": "2026-12-16 08:51:41.691",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "SEED_BUILD_DONE",
+  "CompletedUnits": 4,
+  "TotalUnits": 10,
+  "Sequence": 29,
+  "LastStepAt": "2026-12-16 08:51:41.691",
+  "Detail": "Seed07; BuildAllMs=83394; coils=4; lofts=8; LastWarning=; Runout=\u0421\u0431\u0435\u0433 Loft (\u043F\u043B\u0430\u0432\u043D\u044B\u0439): \u0434\u043B\u0438\u043D\u0430 2 \u043C\u043C; 1 \u0448\u0430\u0433\u0430, 1 \u043E\u0431.; 12 \u0441\u0435\u0447., 8 \u0432\u0435\u0440\u0448\u0438\u043D; \u043F\u043E\u0434\u0433\u043E\u0442\u043E\u0432\u043A\u0430 \u043F\u0440\u043E\u0444\u0438\u043B\u044F 0 \u043C\u0441, \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 WorkPlane/Sketch/Profile 14919 \u043C\u0441, Loft.Add 234 \u043C\u0441, \u0432\u0441\u0435\u0433\u043E \u044D\u0442\u0430\u043F\u0430 15646 \u043C\u0441.\n\u0421\u0431\u0435\u0433 Loft (\u043F\u043B\u0430\u0432\u043D\u044B\u0439): \u0434\u043B\u0438\u043D\u0430 2 \u043C\u043C; 1 \u0448\u0430\u0433\u0430, 1 \u043E\u0431.; 12 \u0441\u0435\u0447., 8 \u0432\u0435\u0440\u0448\u0438\u043D; \u043F\u043E\u0434\u0433\u043E\u0442\u043E\u0432\u043A\u0430 \u043F\u0440\u043E\u0444\u0438\u043B\u044F 0 \u043C\u0441, \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 WorkPlane/Sketch/Profile 19891 \u043C\u0441, Loft.Add 337 \u043C\u0441, \u0432\u0441\u0435\u0433\u043E \u044D\u0442\u0430\u043F\u0430 20733 \u043C\u0441.\n\u041E\u0441\u043D\u043E\u0432\u043D\u0430\u044F \u0440\u0435\u0437\u044C\u0431\u0430: \u0444\u0430\u0441\u043A\u0438/\u043F\u0440\u043E\u0442\u043E\u0447\u043A\u0438/\u043F\u043E\u0434\u0433\u043E\u0442\u043E\u0432\u043A\u0430 0 \u043C\u0441 (\u043A\u043E\u043B\u044C\u0446\u0430 Revolve 0 \u0448\u0442. / 0 \u043C\u0441; \u0444\u0430\u0437\u0430 \u0444\u0430\u0441\u043E\u043A 0 \u043C\u0441); WorkPlane/Sketch/Profile 1998 \u043C\u0441; Coil.Add 229 \u043C\u0441; \u043F\u0440\u043E\u0447\u0435\u0435 \u044D\u0442\u0430\u043F\u0430 270 \u043C\u0441; \u0432\u0441\u0435\u0433\u043E \u044D\u0442\u0430\u043F\u0430 2497 \u043C\u0441. \u041F\u043E\u0434\u0433\u043E\u0442\u043E\u0432\u043A\u0430 \u0433\u0440\u0443\u043F\u043F\u0438\u0440\u043E\u0432\u043A\u0438 617 \u043C\u0441; \u043F\u0430\u043F\u043A\u0438 \u0434\u0435\u0440\u0435\u0432\u0430 619 \u043C\u0441.\n\u041F\u0430\u043F\u043A\u0430 \u00AB\u0420\u0435\u0437\u044C\u0431\u0430 \u2014 ISO \u00B7 D30x2 \u00B7 1 \u0437\u0430\u0445\u043E\u0434 \u00B7 \u041F\u0440\u0430\u0432\u0430\u044F (R) #4\u00BB: \u043E\u0431\u044A\u0435\u043A\u0442\u043E\u0432 53, \u0443\u0437\u043B\u043E\u0432 \u0441\u0433\u0440\u0443\u043F\u043F\u0438\u0440\u043E\u0432\u0430\u043D\u043E 50; TopNode 0 \u043C\u0441, \u043F\u043E\u0438\u0441\u043A \u0438\u043C\u0435\u043D\u0438 6 \u043C\u0441, \u0441\u043D\u0438\u043C\u043E\u043A \u0434\u0435\u0440\u0435\u0432\u0430 71 \u043C\u0441, \u0440\u0435\u0437\u0435\u0440\u0432\u043D\u044B\u0439 \u043F\u043E\u0438\u0441\u043A \u0443\u0437\u043B\u043E\u0432 7 \u043C\u0441, \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u002B \u0433\u0440\u0443\u043F\u043F\u0438\u0440\u043E\u0432\u043A\u0430 127 \u043C\u0441 (batch BrowserNodes), \u0440\u0435\u0437\u0435\u0440\u0432\u043D\u044B\u0435 folder.Add 0 \u043C\u0441, BrowserNode \u043F\u0430\u043F\u043A\u0438 45 \u043C\u0441, SetEndOfPart 150 \u043C\u0441, Reorder 1 \u043C\u0441, \u0432\u0441\u0435\u0433\u043E 617 \u043C\u0441.\n\u0424\u0438\u043A\u0441\u0430\u0446\u0438\u044F \u0442\u0440\u0430\u043D\u0437\u0430\u043A\u0446\u0438\u0438/\u043E\u0431\u043D\u043E\u0432\u043B\u0435\u043D\u0438\u0435 \u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0430: 256 \u043C\u0441.; Browser=\u041F\u0430\u043F\u043A\u0430 \u00AB\u0420\u0435\u0437\u044C\u0431\u0430 \u2014 ISO \u00B7 D30x2 \u00B7 1 \u0437\u0430\u0445\u043E\u0434 \u00B7 \u041F\u0440\u0430\u0432\u0430\u044F (R) #4\u00BB: \u043E\u0431\u044A\u0435\u043A\u0442\u043E\u0432 53, \u0443\u0437\u043B\u043E\u0432 \u0441\u0433\u0440\u0443\u043F\u043F\u0438\u0440\u043E\u0432\u0430\u043D\u043E 50; TopNode 0 \u043C\u0441, \u043F\u043E\u0438\u0441\u043A \u0438\u043C\u0435\u043D\u0438 6 \u043C\u0441, \u0441\u043D\u0438\u043C\u043E\u043A \u0434\u0435\u0440\u0435\u0432\u0430 71 \u043C\u0441, \u0440\u0435\u0437\u0435\u0440\u0432\u043D\u044B\u0439 \u043F\u043E\u0438\u0441\u043A \u0443\u0437\u043B\u043E\u0432 7 \u043C\u0441, \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u002B \u0433\u0440\u0443\u043F\u043F\u0438\u0440\u043E\u0432\u043A\u0430 127 \u043C\u0441 (batch BrowserNodes), \u0440\u0435\u0437\u0435\u0440\u0432\u043D\u044B\u0435 folder.Add 0 \u043C\u0441, BrowserNode \u043F\u0430\u043F\u043A\u0438 45 \u043C\u0441, SetEndOfPart 150 \u043C\u0441, Reorder 1 \u043C\u0441, \u0432\u0441\u0435\u0433\u043E 617 \u043C\u0441."
+}
+{
+  "Timestamp": "2026-12-16 08:51:41.694",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "SEED_PREPARE",
+  "CompletedUnits": 4,
+  "TotalUnits": 10,
+  "Sequence": 30,
+  "LastStepAt": "2026-12-16 08:51:41.694",
+  "Detail": "Seed08; expectedExistingGroups=4"
+}
+{
+  "Timestamp": "2026-12-16 08:51:43.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 255000,
+  "Stage": "SEED_PREPARE",
+  "CompletedUnits": 4,
+  "TotalUnits": 10,
+  "Sequence": 30,
+  "LastStepAt": "2026-12-16 08:51:41.694",
+  "Detail": "Seed08; expectedExistingGroups=4"
+}
+{
+  "Timestamp": "2026-12-16 08:51:43.913",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 4,
+  "TotalUnits": 10,
+  "Sequence": 31,
+  "LastStepAt": "2026-12-16 08:51:43.913",
+  "Detail": "Seed08; bodyIndex=7"
+}
+{
+  "Timestamp": "2026-12-16 08:51:58.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 270000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 4,
+  "TotalUnits": 10,
+  "Sequence": 31,
+  "LastStepAt": "2026-12-16 08:51:43.913",
+  "Detail": "Seed08; bodyIndex=7"
+}
+{
+  "Timestamp": "2026-12-16 08:52:13.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 285000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 4,
+  "TotalUnits": 10,
+  "Sequence": 31,
+  "LastStepAt": "2026-12-16 08:51:43.913",
+  "Detail": "Seed08; bodyIndex=7"
+}
+{
+  "Timestamp": "2026-12-16 08:52:28.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 300000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 4,
+  "TotalUnits": 10,
+  "Sequence": 31,
+  "LastStepAt": "2026-12-16 08:51:43.913",
+  "Detail": "Seed08; bodyIndex=7"
+}
+{
+  "Timestamp": "2026-12-16 08:52:43.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 315000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 4,
+  "TotalUnits": 10,
+  "Sequence": 31,
+  "LastStepAt": "2026-12-16 08:51:43.913",
+  "Detail": "Seed08; bodyIndex=7"
+}
+{
+  "Timestamp": "2026-12-16 08:52:58.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 330000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 4,
+  "TotalUnits": 10,
+  "Sequence": 31,
+  "LastStepAt": "2026-12-16 08:51:43.913",
+  "Detail": "Seed08; bodyIndex=7"
+}
+{
+  "Timestamp": "2026-12-16 08:53:13.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 345000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 4,
+  "TotalUnits": 10,
+  "Sequence": 31,
+  "LastStepAt": "2026-12-16 08:51:43.913",
+  "Detail": "Seed08; bodyIndex=7"
+}
+{
+  "Timestamp": "2026-12-16 08:53:28.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 360000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 4,
+  "TotalUnits": 10,
+  "Sequence": 31,
+  "LastStepAt": "2026-12-16 08:51:43.913",
+  "Detail": "Seed08; bodyIndex=7"
+}
+{
+  "Timestamp": "2026-12-16 08:53:40.005",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "SEED_BUILD_DONE",
+  "CompletedUnits": 5,
+  "TotalUnits": 10,
+  "Sequence": 32,
+  "LastStepAt": "2026-12-16 08:53:40.005",
+  "Detail": "Seed08; BuildAllMs=113128; coils=5; lofts=10; LastWarning=; Runout=\u0421\u0431\u0435\u0433 Loft (\u043F\u043B\u0430\u0432\u043D\u044B\u0439): \u0434\u043B\u0438\u043D\u0430 2 \u043C\u043C; 1 \u0448\u0430\u0433\u0430, 1 \u043E\u0431.; 12 \u0441\u0435\u0447., 8 \u0432\u0435\u0440\u0448\u0438\u043D; \u043F\u043E\u0434\u0433\u043E\u0442\u043E\u0432\u043A\u0430 \u043F\u0440\u043E\u0444\u0438\u043B\u044F 0 \u043C\u0441, \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 WorkPlane/Sketch/Profile 23413 \u043C\u0441, Loft.Add 295 \u043C\u0441, \u0432\u0441\u0435\u0433\u043E \u044D\u0442\u0430\u043F\u0430 24387 \u043C\u0441.\n\u0421\u0431\u0435\u0433 Loft (\u043F\u043B\u0430\u0432\u043D\u044B\u0439): \u0434\u043B\u0438\u043D\u0430 2 \u043C\u043C; 1 \u0448\u0430\u0433\u0430, 1 \u043E\u0431.; 12 \u0441\u0435\u0447., 8 \u0432\u0435\u0440\u0448\u0438\u043D; \u043F\u043E\u0434\u0433\u043E\u0442\u043E\u0432\u043A\u0430 \u043F\u0440\u043E\u0444\u0438\u043B\u044F 0 \u043C\u0441, \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 WorkPlane/Sketch/Profile 26774 \u043C\u0441, Loft.Add 380 \u043C\u0441, \u0432\u0441\u0435\u0433\u043E \u044D\u0442\u0430\u043F\u0430 27830 \u043C\u0441.\n\u041E\u0441\u043D\u043E\u0432\u043D\u0430\u044F \u0440\u0435\u0437\u044C\u0431\u0430: \u0444\u0430\u0441\u043A\u0438/\u043F\u0440\u043E\u0442\u043E\u0447\u043A\u0438/\u043F\u043E\u0434\u0433\u043E\u0442\u043E\u0432\u043A\u0430 0 \u043C\u0441 (\u043A\u043E\u043B\u044C\u0446\u0430 Revolve 0 \u0448\u0442. / 0 \u043C\u0441; \u0444\u0430\u0437\u0430 \u0444\u0430\u0441\u043E\u043A 0 \u043C\u0441); WorkPlane/Sketch/Profile 2569 \u043C\u0441; Coil.Add 248 \u043C\u0441; \u043F\u0440\u043E\u0447\u0435\u0435 \u044D\u0442\u0430\u043F\u0430 453 \u043C\u0441; \u0432\u0441\u0435\u0433\u043E \u044D\u0442\u0430\u043F\u0430 3270 \u043C\u0441. \u041F\u043E\u0434\u0433\u043E\u0442\u043E\u0432\u043A\u0430 \u0433\u0440\u0443\u043F\u043F\u0438\u0440\u043E\u0432\u043A\u0438 733 \u043C\u0441; \u043F\u0430\u043F\u043A\u0438 \u0434\u0435\u0440\u0435\u0432\u0430 735 \u043C\u0441.\n\u041F\u0430\u043F\u043A\u0430 \u00AB\u0420\u0435\u0437\u044C\u0431\u0430 \u2014 ISO \u00B7 D30x2 \u00B7 1 \u0437\u0430\u0445\u043E\u0434 \u00B7 \u041F\u0440\u0430\u0432\u0430\u044F (R) #5\u00BB: \u043E\u0431\u044A\u0435\u043A\u0442\u043E\u0432 53, \u0443\u0437\u043B\u043E\u0432 \u0441\u0433\u0440\u0443\u043F\u043F\u0438\u0440\u043E\u0432\u0430\u043D\u043E 50; TopNode 0 \u043C\u0441, \u043F\u043E\u0438\u0441\u043A \u0438\u043C\u0435\u043D\u0438 6 \u043C\u0441, \u0441\u043D\u0438\u043C\u043E\u043A \u0434\u0435\u0440\u0435\u0432\u0430 60 \u043C\u0441, \u0440\u0435\u0437\u0435\u0440\u0432\u043D\u044B\u0439 \u043F\u043E\u0438\u0441\u043A \u0443\u0437\u043B\u043E\u0432 6 \u043C\u0441, \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u002B \u0433\u0440\u0443\u043F\u043F\u0438\u0440\u043E\u0432\u043A\u0430 165 \u043C\u0441 (batch BrowserNodes), \u0440\u0435\u0437\u0435\u0440\u0432\u043D\u044B\u0435 folder.Add 0 \u043C\u0441, BrowserNode \u043F\u0430\u043F\u043A\u0438 49 \u043C\u0441, SetEndOfPart 192 \u043C\u0441, Reorder 2 \u043C\u0441, \u0432\u0441\u0435\u0433\u043E 733 \u043C\u0441.\n\u0424\u0438\u043A\u0441\u0430\u0446\u0438\u044F \u0442\u0440\u0430\u043D\u0437\u0430\u043A\u0446\u0438\u0438/\u043E\u0431\u043D\u043E\u0432\u043B\u0435\u043D\u0438\u0435 \u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0430: 314 \u043C\u0441.; Browser=\u041F\u0430\u043F\u043A\u0430 \u00AB\u0420\u0435\u0437\u044C\u0431\u0430 \u2014 ISO \u00B7 D30x2 \u00B7 1 \u0437\u0430\u0445\u043E\u0434 \u00B7 \u041F\u0440\u0430\u0432\u0430\u044F (R) #5\u00BB: \u043E\u0431\u044A\u0435\u043A\u0442\u043E\u0432 53, \u0443\u0437\u043B\u043E\u0432 \u0441\u0433\u0440\u0443\u043F\u043F\u0438\u0440\u043E\u0432\u0430\u043D\u043E 50; TopNode 0 \u043C\u0441, \u043F\u043E\u0438\u0441\u043A \u0438\u043C\u0435\u043D\u0438 6 \u043C\u0441, \u0441\u043D\u0438\u043C\u043E\u043A \u0434\u0435\u0440\u0435\u0432\u0430 60 \u043C\u0441, \u0440\u0435\u0437\u0435\u0440\u0432\u043D\u044B\u0439 \u043F\u043E\u0438\u0441\u043A \u0443\u0437\u043B\u043E\u0432 6 \u043C\u0441, \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u002B \u0433\u0440\u0443\u043F\u043F\u0438\u0440\u043E\u0432\u043A\u0430 165 \u043C\u0441 (batch BrowserNodes), \u0440\u0435\u0437\u0435\u0440\u0432\u043D\u044B\u0435 folder.Add 0 \u043C\u0441, BrowserNode \u043F\u0430\u043F\u043A\u0438 49 \u043C\u0441, SetEndOfPart 192 \u043C\u0441, Reorder 2 \u043C\u0441, \u0432\u0441\u0435\u0433\u043E 733 \u043C\u0441."
+}
+{
+  "Timestamp": "2026-12-16 08:53:40.009",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "SEED_PREPARE",
+  "CompletedUnits": 5,
+  "TotalUnits": 10,
+  "Sequence": 33,
+  "LastStepAt": "2026-12-16 08:53:40.009",
+  "Detail": "Seed09; expectedExistingGroups=5"
+}
+{
+  "Timestamp": "2026-12-16 08:53:42.890",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 5,
+  "TotalUnits": 10,
+  "Sequence": 34,
+  "LastStepAt": "2026-12-16 08:53:42.890",
+  "Detail": "Seed09; bodyIndex=8"
+}
+{
+  "Timestamp": "2026-12-16 08:53:43.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 375000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 5,
+  "TotalUnits": 10,
+  "Sequence": 34,
+  "LastStepAt": "2026-12-16 08:53:42.890",
+  "Detail": "Seed09; bodyIndex=8"
+}
+{
+  "Timestamp": "2026-12-16 08:53:58.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 389999,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 5,
+  "TotalUnits": 10,
+  "Sequence": 34,
+  "LastStepAt": "2026-12-16 08:53:42.890",
+  "Detail": "Seed09; bodyIndex=8"
+}
+{
+  "Timestamp": "2026-12-16 08:54:13.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 405000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 5,
+  "TotalUnits": 10,
+  "Sequence": 34,
+  "LastStepAt": "2026-12-16 08:53:42.890",
+  "Detail": "Seed09; bodyIndex=8"
+}
+{
+  "Timestamp": "2026-12-16 08:54:28.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 420000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 5,
+  "TotalUnits": 10,
+  "Sequence": 34,
+  "LastStepAt": "2026-12-16 08:53:42.890",
+  "Detail": "Seed09; bodyIndex=8"
+}
+{
+  "Timestamp": "2026-12-16 08:54:43.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 435000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 5,
+  "TotalUnits": 10,
+  "Sequence": 34,
+  "LastStepAt": "2026-12-16 08:53:42.890",
+  "Detail": "Seed09; bodyIndex=8"
+}
+{
+  "Timestamp": "2026-12-16 08:54:58.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 450000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 5,
+  "TotalUnits": 10,
+  "Sequence": 34,
+  "LastStepAt": "2026-12-16 08:53:42.890",
+  "Detail": "Seed09; bodyIndex=8"
+}
+{
+  "Timestamp": "2026-12-16 08:55:13.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 465001,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 5,
+  "TotalUnits": 10,
+  "Sequence": 34,
+  "LastStepAt": "2026-12-16 08:53:42.890",
+  "Detail": "Seed09; bodyIndex=8"
+}
+{
+  "Timestamp": "2026-12-16 08:55:28.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 480000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 5,
+  "TotalUnits": 10,
+  "Sequence": 34,
+  "LastStepAt": "2026-12-16 08:53:42.890",
+  "Detail": "Seed09; bodyIndex=8"
+}
+{
+  "Timestamp": "2026-12-16 08:55:43.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 495000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 5,
+  "TotalUnits": 10,
+  "Sequence": 34,
+  "LastStepAt": "2026-12-16 08:53:42.890",
+  "Detail": "Seed09; bodyIndex=8"
+}
+{
+  "Timestamp": "2026-12-16 08:55:58.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 510001,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 5,
+  "TotalUnits": 10,
+  "Sequence": 34,
+  "LastStepAt": "2026-12-16 08:53:42.890",
+  "Detail": "Seed09; bodyIndex=8"
+}
+{
+  "Timestamp": "2026-12-16 08:56:13.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 525000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 5,
+  "TotalUnits": 10,
+  "Sequence": 34,
+  "LastStepAt": "2026-12-16 08:53:42.890",
+  "Detail": "Seed09; bodyIndex=8"
+}
+{
+  "Timestamp": "2026-12-16 08:56:20.000",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "SEED_BUILD_DONE",
+  "CompletedUnits": 6,
+  "TotalUnits": 10,
+  "Sequence": 35,
+  "LastStepAt": "2026-12-16 08:56:20.000",
+  "Detail": "Seed09; BuildAllMs=153269; coils=6; lofts=12; LastWarning=; Runout=\u0421\u0431\u0435\u0433 Loft (\u043F\u043B\u0430\u0432\u043D\u044B\u0439): \u0434\u043B\u0438\u043D\u0430 2 \u043C\u043C; 1 \u0448\u0430\u0433\u0430, 1 \u043E\u0431.; 12 \u0441\u0435\u0447., 8 \u0432\u0435\u0440\u0448\u0438\u043D; \u043F\u043E\u0434\u0433\u043E\u0442\u043E\u0432\u043A\u0430 \u043F\u0440\u043E\u0444\u0438\u043B\u044F 0 \u043C\u0441, \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 WorkPlane/Sketch/Profile 31290 \u043C\u0441, Loft.Add 344 \u043C\u0441, \u0432\u0441\u0435\u0433\u043E \u044D\u0442\u0430\u043F\u0430 32385 \u043C\u0441.\n\u0421\u0431\u0435\u0433 Loft (\u043F\u043B\u0430\u0432\u043D\u044B\u0439): \u0434\u043B\u0438\u043D\u0430 2 \u043C\u043C; 1 \u0448\u0430\u0433\u0430, 1 \u043E\u0431.; 12 \u0441\u0435\u0447., 8 \u0432\u0435\u0440\u0448\u0438\u043D; \u043F\u043E\u0434\u0433\u043E\u0442\u043E\u0432\u043A\u0430 \u043F\u0440\u043E\u0444\u0438\u043B\u044F 0 \u043C\u0441, \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 WorkPlane/Sketch/Profile 37922 \u043C\u0441, Loft.Add 461 \u043C\u0441, \u0432\u0441\u0435\u0433\u043E \u044D\u0442\u0430\u043F\u0430 39016 \u043C\u0441.\n\u041E\u0441\u043D\u043E\u0432\u043D\u0430\u044F \u0440\u0435\u0437\u044C\u0431\u0430: \u0444\u0430\u0441\u043A\u0438/\u043F\u0440\u043E\u0442\u043E\u0447\u043A\u0438/\u043F\u043E\u0434\u0433\u043E\u0442\u043E\u0432\u043A\u0430 0 \u043C\u0441 (\u043A\u043E\u043B\u044C\u0446\u0430 Revolve 0 \u0448\u0442. / 0 \u043C\u0441; \u0444\u0430\u0437\u0430 \u0444\u0430\u0441\u043E\u043A 0 \u043C\u0441); WorkPlane/Sketch/Profile 2799 \u043C\u0441; Coil.Add 360 \u043C\u0441; \u043F\u0440\u043E\u0447\u0435\u0435 \u044D\u0442\u0430\u043F\u0430 375 \u043C\u0441; \u0432\u0441\u0435\u0433\u043E \u044D\u0442\u0430\u043F\u0430 3534 \u043C\u0441. \u041F\u043E\u0434\u0433\u043E\u0442\u043E\u0432\u043A\u0430 \u0433\u0440\u0443\u043F\u043F\u0438\u0440\u043E\u0432\u043A\u0438 1134 \u043C\u0441; \u043F\u0430\u043F\u043A\u0438 \u0434\u0435\u0440\u0435\u0432\u0430 1135 \u043C\u0441.\n\u041F\u0430\u043F\u043A\u0430 \u00AB\u0420\u0435\u0437\u044C\u0431\u0430 \u2014 ISO \u00B7 D30x2 \u00B7 1 \u0437\u0430\u0445\u043E\u0434 \u00B7 \u041F\u0440\u0430\u0432\u0430\u044F (R) #6\u00BB: \u043E\u0431\u044A\u0435\u043A\u0442\u043E\u0432 53, \u0443\u0437\u043B\u043E\u0432 \u0441\u0433\u0440\u0443\u043F\u043F\u0438\u0440\u043E\u0432\u0430\u043D\u043E 50; TopNode 2 \u043C\u0441, \u043F\u043E\u0438\u0441\u043A \u0438\u043C\u0435\u043D\u0438 7 \u043C\u0441, \u0441\u043D\u0438\u043C\u043E\u043A \u0434\u0435\u0440\u0435\u0432\u0430 60 \u043C\u0441, \u0440\u0435\u0437\u0435\u0440\u0432\u043D\u044B\u0439 \u043F\u043E\u0438\u0441\u043A \u0443\u0437\u043B\u043E\u0432 14 \u043C\u0441, \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u002B \u0433\u0440\u0443\u043F\u043F\u0438\u0440\u043E\u0432\u043A\u0430 220 \u043C\u0441 (batch BrowserNodes), \u0440\u0435\u0437\u0435\u0440\u0432\u043D\u044B\u0435 folder.Add 0 \u043C\u0441, BrowserNode \u043F\u0430\u043F\u043A\u0438 250 \u043C\u0441, SetEndOfPart 273 \u043C\u0441, Reorder 11 \u043C\u0441, \u0432\u0441\u0435\u0433\u043E 1134 \u043C\u0441.\n\u0424\u0438\u043A\u0441\u0430\u0446\u0438\u044F \u0442\u0440\u0430\u043D\u0437\u0430\u043A\u0446\u0438\u0438/\u043E\u0431\u043D\u043E\u0432\u043B\u0435\u043D\u0438\u0435 \u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0430: 373 \u043C\u0441.; Browser=\u041F\u0430\u043F\u043A\u0430 \u00AB\u0420\u0435\u0437\u044C\u0431\u0430 \u2014 ISO \u00B7 D30x2 \u00B7 1 \u0437\u0430\u0445\u043E\u0434 \u00B7 \u041F\u0440\u0430\u0432\u0430\u044F (R) #6\u00BB: \u043E\u0431\u044A\u0435\u043A\u0442\u043E\u0432 53, \u0443\u0437\u043B\u043E\u0432 \u0441\u0433\u0440\u0443\u043F\u043F\u0438\u0440\u043E\u0432\u0430\u043D\u043E 50; TopNode 2 \u043C\u0441, \u043F\u043E\u0438\u0441\u043A \u0438\u043C\u0435\u043D\u0438 7 \u043C\u0441, \u0441\u043D\u0438\u043C\u043E\u043A \u0434\u0435\u0440\u0435\u0432\u0430 60 \u043C\u0441, \u0440\u0435\u0437\u0435\u0440\u0432\u043D\u044B\u0439 \u043F\u043E\u0438\u0441\u043A \u0443\u0437\u043B\u043E\u0432 14 \u043C\u0441, \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u002B \u0433\u0440\u0443\u043F\u043F\u0438\u0440\u043E\u0432\u043A\u0430 220 \u043C\u0441 (batch BrowserNodes), \u0440\u0435\u0437\u0435\u0440\u0432\u043D\u044B\u0435 folder.Add 0 \u043C\u0441, BrowserNode \u043F\u0430\u043F\u043A\u0438 250 \u043C\u0441, SetEndOfPart 273 \u043C\u0441, Reorder 11 \u043C\u0441, \u0432\u0441\u0435\u0433\u043E 1134 \u043C\u0441."
+}
+{
+  "Timestamp": "2026-12-16 08:56:20.017",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "SEED_PREPARE",
+  "CompletedUnits": 6,
+  "TotalUnits": 10,
+  "Sequence": 36,
+  "LastStepAt": "2026-12-16 08:56:20.017",
+  "Detail": "Seed10; expectedExistingGroups=6"
+}
+{
+  "Timestamp": "2026-12-16 08:56:23.877",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 6,
+  "TotalUnits": 10,
+  "Sequence": 37,
+  "LastStepAt": "2026-12-16 08:56:23.877",
+  "Detail": "Seed10; bodyIndex=9"
+}
+{
+  "Timestamp": "2026-12-16 08:56:28.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 540000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 6,
+  "TotalUnits": 10,
+  "Sequence": 37,
+  "LastStepAt": "2026-12-16 08:56:23.877",
+  "Detail": "Seed10; bodyIndex=9"
+}
+{
+  "Timestamp": "2026-12-16 08:56:43.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 555001,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 6,
+  "TotalUnits": 10,
+  "Sequence": 37,
+  "LastStepAt": "2026-12-16 08:56:23.877",
+  "Detail": "Seed10; bodyIndex=9"
+}
+{
+  "Timestamp": "2026-12-16 08:56:58.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 570000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 6,
+  "TotalUnits": 10,
+  "Sequence": 37,
+  "LastStepAt": "2026-12-16 08:56:23.877",
+  "Detail": "Seed10; bodyIndex=9"
+}
+{
+  "Timestamp": "2026-12-16 08:57:13.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 585001,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 6,
+  "TotalUnits": 10,
+  "Sequence": 37,
+  "LastStepAt": "2026-12-16 08:56:23.877",
+  "Detail": "Seed10; bodyIndex=9"
+}
+{
+  "Timestamp": "2026-12-16 08:57:28.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 600000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 6,
+  "TotalUnits": 10,
+  "Sequence": 37,
+  "LastStepAt": "2026-12-16 08:56:23.877",
+  "Detail": "Seed10; bodyIndex=9"
+}
+{
+  "Timestamp": "2026-12-16 08:57:43.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 615000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 6,
+  "TotalUnits": 10,
+  "Sequence": 37,
+  "LastStepAt": "2026-12-16 08:56:23.877",
+  "Detail": "Seed10; bodyIndex=9"
+}
+{
+  "Timestamp": "2026-12-16 08:57:58.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 630000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 6,
+  "TotalUnits": 10,
+  "Sequence": 37,
+  "LastStepAt": "2026-12-16 08:56:23.877",
+  "Detail": "Seed10; bodyIndex=9"
+}
+{
+  "Timestamp": "2026-12-16 08:58:13.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 645001,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 6,
+  "TotalUnits": 10,
+  "Sequence": 37,
+  "LastStepAt": "2026-12-16 08:56:23.877",
+  "Detail": "Seed10; bodyIndex=9"
+}
+{
+  "Timestamp": "2026-12-16 08:58:28.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 660000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 6,
+  "TotalUnits": 10,
+  "Sequence": 37,
+  "LastStepAt": "2026-12-16 08:56:23.877",
+  "Detail": "Seed10; bodyIndex=9"
+}
+{
+  "Timestamp": "2026-12-16 08:58:43.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 675001,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 6,
+  "TotalUnits": 10,
+  "Sequence": 37,
+  "LastStepAt": "2026-12-16 08:56:23.877",
+  "Detail": "Seed10; bodyIndex=9"
+}
+{
+  "Timestamp": "2026-12-16 08:58:58.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 690001,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 6,
+  "TotalUnits": 10,
+  "Sequence": 37,
+  "LastStepAt": "2026-12-16 08:56:23.877",
+  "Detail": "Seed10; bodyIndex=9"
+}
+{
+  "Timestamp": "2026-12-16 08:59:13.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 705000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 6,
+  "TotalUnits": 10,
+  "Sequence": 37,
+  "LastStepAt": "2026-12-16 08:56:23.877",
+  "Detail": "Seed10; bodyIndex=9"
+}
+{
+  "Timestamp": "2026-12-16 08:59:28.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 720000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 6,
+  "TotalUnits": 10,
+  "Sequence": 37,
+  "LastStepAt": "2026-12-16 08:56:23.877",
+  "Detail": "Seed10; bodyIndex=9"
+}
+{
+  "Timestamp": "2026-12-16 08:59:43.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 735001,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 6,
+  "TotalUnits": 10,
+  "Sequence": 37,
+  "LastStepAt": "2026-12-16 08:56:23.877",
+  "Detail": "Seed10; bodyIndex=9"
+}
+{
+  "Timestamp": "2026-12-16 08:59:55.987",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "SEED_BUILD_DONE",
+  "CompletedUnits": 7,
+  "TotalUnits": 10,
+  "Sequence": 38,
+  "LastStepAt": "2026-12-16 08:59:55.987",
+  "Detail": "Seed10; BuildAllMs=207929; coils=7; lofts=14; LastWarning=; Runout=\u0421\u0431\u0435\u0433 Loft (\u043F\u043B\u0430\u0432\u043D\u044B\u0439): \u0434\u043B\u0438\u043D\u0430 2 \u043C\u043C; 1 \u0448\u0430\u0433\u0430, 1 \u043E\u0431.; 12 \u0441\u0435\u0447., 8 \u0432\u0435\u0440\u0448\u0438\u043D; \u043F\u043E\u0434\u0433\u043E\u0442\u043E\u0432\u043A\u0430 \u043F\u0440\u043E\u0444\u0438\u043B\u044F 0 \u043C\u0441, \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 WorkPlane/Sketch/Profile 41573 \u043C\u0441, Loft.Add 411 \u043C\u0441, \u0432\u0441\u0435\u0433\u043E \u044D\u0442\u0430\u043F\u0430 42914 \u043C\u0441.\n\u0421\u0431\u0435\u0433 Loft (\u043F\u043B\u0430\u0432\u043D\u044B\u0439): \u0434\u043B\u0438\u043D\u0430 2 \u043C\u043C; 1 \u0448\u0430\u0433\u0430, 1 \u043E\u0431.; 12 \u0441\u0435\u0447., 8 \u0432\u0435\u0440\u0448\u0438\u043D; \u043F\u043E\u0434\u0433\u043E\u0442\u043E\u0432\u043A\u0430 \u043F\u0440\u043E\u0444\u0438\u043B\u044F 0 \u043C\u0441, \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 WorkPlane/Sketch/Profile 49287 \u043C\u0441, Loft.Add 534 \u043C\u0441, \u0432\u0441\u0435\u0433\u043E \u044D\u0442\u0430\u043F\u0430 50838 \u043C\u0441.\n\u041E\u0441\u043D\u043E\u0432\u043D\u0430\u044F \u0440\u0435\u0437\u044C\u0431\u0430: \u0444\u0430\u0441\u043A\u0438/\u043F\u0440\u043E\u0442\u043E\u0447\u043A\u0438/\u043F\u043E\u0434\u0433\u043E\u0442\u043E\u0432\u043A\u0430 0 \u043C\u0441 (\u043A\u043E\u043B\u044C\u0446\u0430 Revolve 0 \u0448\u0442. / 0 \u043C\u0441; \u0444\u0430\u0437\u0430 \u0444\u0430\u0441\u043E\u043A 0 \u043C\u0441); WorkPlane/Sketch/Profile 4194 \u043C\u0441; Coil.Add 350 \u043C\u0441; \u043F\u0440\u043E\u0447\u0435\u0435 \u044D\u0442\u0430\u043F\u0430 481 \u043C\u0441; \u0432\u0441\u0435\u0433\u043E \u044D\u0442\u0430\u043F\u0430 5025 \u043C\u0441. \u041F\u043E\u0434\u0433\u043E\u0442\u043E\u0432\u043A\u0430 \u0433\u0440\u0443\u043F\u043F\u0438\u0440\u043E\u0432\u043A\u0438 1397 \u043C\u0441; \u043F\u0430\u043F\u043A\u0438 \u0434\u0435\u0440\u0435\u0432\u0430 1398 \u043C\u0441.\n\u041F\u0430\u043F\u043A\u0430 \u00AB\u0420\u0435\u0437\u044C\u0431\u0430 \u2014 ISO \u00B7 D30x2 \u00B7 1 \u0437\u0430\u0445\u043E\u0434 \u00B7 \u041F\u0440\u0430\u0432\u0430\u044F (R) #7\u00BB: \u043E\u0431\u044A\u0435\u043A\u0442\u043E\u0432 53, \u0443\u0437\u043B\u043E\u0432 \u0441\u0433\u0440\u0443\u043F\u043F\u0438\u0440\u043E\u0432\u0430\u043D\u043E 50; TopNode 0 \u043C\u0441, \u043F\u043E\u0438\u0441\u043A \u0438\u043C\u0435\u043D\u0438 8 \u043C\u0441, \u0441\u043D\u0438\u043C\u043E\u043A \u0434\u0435\u0440\u0435\u0432\u0430 70 \u043C\u0441, \u0440\u0435\u0437\u0435\u0440\u0432\u043D\u044B\u0439 \u043F\u043E\u0438\u0441\u043A \u0443\u0437\u043B\u043E\u0432 15 \u043C\u0441, \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u002B \u0433\u0440\u0443\u043F\u043F\u0438\u0440\u043E\u0432\u043A\u0430 278 \u043C\u0441 (batch BrowserNodes), \u0440\u0435\u0437\u0435\u0440\u0432\u043D\u044B\u0435 folder.Add 0 \u043C\u0441, BrowserNode \u043F\u0430\u043F\u043A\u0438 306 \u043C\u0441, SetEndOfPart 326 \u043C\u0441, Reorder 0 \u043C\u0441, \u0432\u0441\u0435\u0433\u043E 1397 \u043C\u0441.\n\u0424\u0438\u043A\u0441\u0430\u0446\u0438\u044F \u0442\u0440\u0430\u043D\u0437\u0430\u043A\u0446\u0438\u0438/\u043E\u0431\u043D\u043E\u0432\u043B\u0435\u043D\u0438\u0435 \u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0430: 474 \u043C\u0441.; Browser=\u041F\u0430\u043F\u043A\u0430 \u00AB\u0420\u0435\u0437\u044C\u0431\u0430 \u2014 ISO \u00B7 D30x2 \u00B7 1 \u0437\u0430\u0445\u043E\u0434 \u00B7 \u041F\u0440\u0430\u0432\u0430\u044F (R) #7\u00BB: \u043E\u0431\u044A\u0435\u043A\u0442\u043E\u0432 53, \u0443\u0437\u043B\u043E\u0432 \u0441\u0433\u0440\u0443\u043F\u043F\u0438\u0440\u043E\u0432\u0430\u043D\u043E 50; TopNode 0 \u043C\u0441, \u043F\u043E\u0438\u0441\u043A \u0438\u043C\u0435\u043D\u0438 8 \u043C\u0441, \u0441\u043D\u0438\u043C\u043E\u043A \u0434\u0435\u0440\u0435\u0432\u0430 70 \u043C\u0441, \u0440\u0435\u0437\u0435\u0440\u0432\u043D\u044B\u0439 \u043F\u043E\u0438\u0441\u043A \u0443\u0437\u043B\u043E\u0432 15 \u043C\u0441, \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u002B \u0433\u0440\u0443\u043F\u043F\u0438\u0440\u043E\u0432\u043A\u0430 278 \u043C\u0441 (batch BrowserNodes), \u0440\u0435\u0437\u0435\u0440\u0432\u043D\u044B\u0435 folder.Add 0 \u043C\u0441, BrowserNode \u043F\u0430\u043F\u043A\u0438 306 \u043C\u0441, SetEndOfPart 326 \u043C\u0441, Reorder 0 \u043C\u0441, \u0432\u0441\u0435\u0433\u043E 1397 \u043C\u0441."
+}
+{
+  "Timestamp": "2026-12-16 08:59:56.002",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "SEED_PREPARE",
+  "CompletedUnits": 7,
+  "TotalUnits": 10,
+  "Sequence": 39,
+  "LastStepAt": "2026-12-16 08:59:56.002",
+  "Detail": "Seed11; expectedExistingGroups=7"
+}
+{
+  "Timestamp": "2026-12-16 08:59:58.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 750000,
+  "Stage": "SEED_PREPARE",
+  "CompletedUnits": 7,
+  "TotalUnits": 10,
+  "Sequence": 39,
+  "LastStepAt": "2026-12-16 08:59:56.002",
+  "Detail": "Seed11; expectedExistingGroups=7"
+}
+{
+  "Timestamp": "2026-12-16 09:00:00.878",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 7,
+  "TotalUnits": 10,
+  "Sequence": 40,
+  "LastStepAt": "2026-12-16 09:00:00.878",
+  "Detail": "Seed11; bodyIndex=10"
+}
+{
+  "Timestamp": "2026-12-16 09:00:13.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 765000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 7,
+  "TotalUnits": 10,
+  "Sequence": 40,
+  "LastStepAt": "2026-12-16 09:00:00.878",
+  "Detail": "Seed11; bodyIndex=10"
+}
+{
+  "Timestamp": "2026-12-16 09:00:28.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 780001,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 7,
+  "TotalUnits": 10,
+  "Sequence": 40,
+  "LastStepAt": "2026-12-16 09:00:00.878",
+  "Detail": "Seed11; bodyIndex=10"
+}
+{
+  "Timestamp": "2026-12-16 09:00:43.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 795001,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 7,
+  "TotalUnits": 10,
+  "Sequence": 40,
+  "LastStepAt": "2026-12-16 09:00:00.878",
+  "Detail": "Seed11; bodyIndex=10"
+}
+{
+  "Timestamp": "2026-12-16 09:00:58.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 810000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 7,
+  "TotalUnits": 10,
+  "Sequence": 40,
+  "LastStepAt": "2026-12-16 09:00:00.878",
+  "Detail": "Seed11; bodyIndex=10"
+}
+{
+  "Timestamp": "2026-12-16 09:01:13.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 825000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 7,
+  "TotalUnits": 10,
+  "Sequence": 40,
+  "LastStepAt": "2026-12-16 09:00:00.878",
+  "Detail": "Seed11; bodyIndex=10"
+}
+{
+  "Timestamp": "2026-12-16 09:01:28.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 840000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 7,
+  "TotalUnits": 10,
+  "Sequence": 40,
+  "LastStepAt": "2026-12-16 09:00:00.878",
+  "Detail": "Seed11; bodyIndex=10"
+}
+{
+  "Timestamp": "2026-12-16 09:01:43.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 855000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 7,
+  "TotalUnits": 10,
+  "Sequence": 40,
+  "LastStepAt": "2026-12-16 09:00:00.878",
+  "Detail": "Seed11; bodyIndex=10"
+}
+{
+  "Timestamp": "2026-12-16 09:01:58.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 870000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 7,
+  "TotalUnits": 10,
+  "Sequence": 40,
+  "LastStepAt": "2026-12-16 09:00:00.878",
+  "Detail": "Seed11; bodyIndex=10"
+}
+{
+  "Timestamp": "2026-12-16 09:02:13.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 885000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 7,
+  "TotalUnits": 10,
+  "Sequence": 40,
+  "LastStepAt": "2026-12-16 09:00:00.878",
+  "Detail": "Seed11; bodyIndex=10"
+}
+{
+  "Timestamp": "2026-12-16 09:02:28.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 899999,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 7,
+  "TotalUnits": 10,
+  "Sequence": 40,
+  "LastStepAt": "2026-12-16 09:00:00.878",
+  "Detail": "Seed11; bodyIndex=10"
+}
+{
+  "Timestamp": "2026-12-16 09:02:43.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 915000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 7,
+  "TotalUnits": 10,
+  "Sequence": 40,
+  "LastStepAt": "2026-12-16 09:00:00.878",
+  "Detail": "Seed11; bodyIndex=10"
+}
+{
+  "Timestamp": "2026-12-16 09:02:58.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 930000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 7,
+  "TotalUnits": 10,
+  "Sequence": 40,
+  "LastStepAt": "2026-12-16 09:00:00.878",
+  "Detail": "Seed11; bodyIndex=10"
+}
+{
+  "Timestamp": "2026-12-16 09:03:13.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 945000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 7,
+  "TotalUnits": 10,
+  "Sequence": 40,
+  "LastStepAt": "2026-12-16 09:00:00.878",
+  "Detail": "Seed11; bodyIndex=10"
+}
+{
+  "Timestamp": "2026-12-16 09:03:28.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 960000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 7,
+  "TotalUnits": 10,
+  "Sequence": 40,
+  "LastStepAt": "2026-12-16 09:00:00.878",
+  "Detail": "Seed11; bodyIndex=10"
+}
+{
+  "Timestamp": "2026-12-16 09:03:43.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 975000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 7,
+  "TotalUnits": 10,
+  "Sequence": 40,
+  "LastStepAt": "2026-12-16 09:00:00.878",
+  "Detail": "Seed11; bodyIndex=10"
+}
+{
+  "Timestamp": "2026-12-16 09:03:58.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 990000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 7,
+  "TotalUnits": 10,
+  "Sequence": 40,
+  "LastStepAt": "2026-12-16 09:00:00.878",
+  "Detail": "Seed11; bodyIndex=10"
+}
+{
+  "Timestamp": "2026-12-16 09:04:13.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1005000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 7,
+  "TotalUnits": 10,
+  "Sequence": 40,
+  "LastStepAt": "2026-12-16 09:00:00.878",
+  "Detail": "Seed11; bodyIndex=10"
+}
+{
+  "Timestamp": "2026-12-16 09:04:28.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1020001,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 7,
+  "TotalUnits": 10,
+  "Sequence": 40,
+  "LastStepAt": "2026-12-16 09:00:00.878",
+  "Detail": "Seed11; bodyIndex=10"
+}
+{
+  "Timestamp": "2026-12-16 09:04:43.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1035001,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 7,
+  "TotalUnits": 10,
+  "Sequence": 40,
+  "LastStepAt": "2026-12-16 09:00:00.878",
+  "Detail": "Seed11; bodyIndex=10"
+}
+{
+  "Timestamp": "2026-12-16 09:04:47.903",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "SEED_BUILD_DONE",
+  "CompletedUnits": 8,
+  "TotalUnits": 10,
+  "Sequence": 41,
+  "LastStepAt": "2026-12-16 09:04:47.903",
+  "Detail": "Seed11; BuildAllMs=282340; coils=8; lofts=16; LastWarning=; Runout=\u0421\u0431\u0435\u0433 Loft (\u043F\u043B\u0430\u0432\u043D\u044B\u0439): \u0434\u043B\u0438\u043D\u0430 2 \u043C\u043C; 1 \u0448\u0430\u0433\u0430, 1 \u043E\u0431.; 12 \u0441\u0435\u0447., 8 \u0432\u0435\u0440\u0448\u0438\u043D; \u043F\u043E\u0434\u0433\u043E\u0442\u043E\u0432\u043A\u0430 \u043F\u0440\u043E\u0444\u0438\u043B\u044F 0 \u043C\u0441, \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 WorkPlane/Sketch/Profile 78571 \u043C\u0441, Loft.Add 583 \u043C\u0441, \u0432\u0441\u0435\u0433\u043E \u044D\u0442\u0430\u043F\u0430 80216 \u043C\u0441.\n\u0421\u0431\u0435\u0433 Loft (\u043F\u043B\u0430\u0432\u043D\u044B\u0439): \u0434\u043B\u0438\u043D\u0430 2 \u043C\u043C; 1 \u0448\u0430\u0433\u0430, 1 \u043E\u0431.; 12 \u0441\u0435\u0447., 8 \u0432\u0435\u0440\u0448\u0438\u043D; \u043F\u043E\u0434\u0433\u043E\u0442\u043E\u0432\u043A\u0430 \u043F\u0440\u043E\u0444\u0438\u043B\u044F 0 \u043C\u0441, \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 WorkPlane/Sketch/Profile 63482 \u043C\u0441, Loft.Add 605 \u043C\u0441, \u0432\u0441\u0435\u0433\u043E \u044D\u0442\u0430\u043F\u0430 65172 \u043C\u0441.\n\u041E\u0441\u043D\u043E\u0432\u043D\u0430\u044F \u0440\u0435\u0437\u044C\u0431\u0430: \u0444\u0430\u0441\u043A\u0438/\u043F\u0440\u043E\u0442\u043E\u0447\u043A\u0438/\u043F\u043E\u0434\u0433\u043E\u0442\u043E\u0432\u043A\u0430 0 \u043C\u0441 (\u043A\u043E\u043B\u044C\u0446\u0430 Revolve 0 \u0448\u0442. / 0 \u043C\u0441; \u0444\u0430\u0437\u0430 \u0444\u0430\u0441\u043E\u043A 0 \u043C\u0441); WorkPlane/Sketch/Profile 5127 \u043C\u0441; Coil.Add 497 \u043C\u0441; \u043F\u0440\u043E\u0447\u0435\u0435 \u044D\u0442\u0430\u043F\u0430 837 \u043C\u0441; \u0432\u0441\u0435\u0433\u043E \u044D\u0442\u0430\u043F\u0430 6461 \u043C\u0441. \u041F\u043E\u0434\u0433\u043E\u0442\u043E\u0432\u043A\u0430 \u0433\u0440\u0443\u043F\u043F\u0438\u0440\u043E\u0432\u043A\u0438 1758 \u043C\u0441; \u043F\u0430\u043F\u043A\u0438 \u0434\u0435\u0440\u0435\u0432\u0430 1759 \u043C\u0441.\n\u041F\u0430\u043F\u043A\u0430 \u00AB\u0420\u0435\u0437\u044C\u0431\u0430 \u2014 ISO \u00B7 D30x2 \u00B7 1 \u0437\u0430\u0445\u043E\u0434 \u00B7 \u041F\u0440\u0430\u0432\u0430\u044F (R) #8\u00BB: \u043E\u0431\u044A\u0435\u043A\u0442\u043E\u0432 53, \u0443\u0437\u043B\u043E\u0432 \u0441\u0433\u0440\u0443\u043F\u043F\u0438\u0440\u043E\u0432\u0430\u043D\u043E 50; TopNode 0 \u043C\u0441, \u043F\u043E\u0438\u0441\u043A \u0438\u043C\u0435\u043D\u0438 8 \u043C\u0441, \u0441\u043D\u0438\u043C\u043E\u043A \u0434\u0435\u0440\u0435\u0432\u0430 62 \u043C\u0441, \u0440\u0435\u0437\u0435\u0440\u0432\u043D\u044B\u0439 \u043F\u043E\u0438\u0441\u043A \u0443\u0437\u043B\u043E\u0432 5 \u043C\u0441, \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u002B \u0433\u0440\u0443\u043F\u043F\u0438\u0440\u043E\u0432\u043A\u0430 329 \u043C\u0441 (batch BrowserNodes), \u0440\u0435\u0437\u0435\u0440\u0432\u043D\u044B\u0435 folder.Add 0 \u043C\u0441, BrowserNode \u043F\u0430\u043F\u043A\u0438 294 \u043C\u0441, SetEndOfPart 683 \u043C\u0441, Reorder 0 \u043C\u0441, \u0432\u0441\u0435\u0433\u043E 1758 \u043C\u0441.\n\u0424\u0438\u043A\u0441\u0430\u0446\u0438\u044F \u0442\u0440\u0430\u043D\u0437\u0430\u043A\u0446\u0438\u0438/\u043E\u0431\u043D\u043E\u0432\u043B\u0435\u043D\u0438\u0435 \u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0430: 972 \u043C\u0441.; Browser=\u041F\u0430\u043F\u043A\u0430 \u00AB\u0420\u0435\u0437\u044C\u0431\u0430 \u2014 ISO \u00B7 D30x2 \u00B7 1 \u0437\u0430\u0445\u043E\u0434 \u00B7 \u041F\u0440\u0430\u0432\u0430\u044F (R) #8\u00BB: \u043E\u0431\u044A\u0435\u043A\u0442\u043E\u0432 53, \u0443\u0437\u043B\u043E\u0432 \u0441\u0433\u0440\u0443\u043F\u043F\u0438\u0440\u043E\u0432\u0430\u043D\u043E 50; TopNode 0 \u043C\u0441, \u043F\u043E\u0438\u0441\u043A \u0438\u043C\u0435\u043D\u0438 8 \u043C\u0441, \u0441\u043D\u0438\u043C\u043E\u043A \u0434\u0435\u0440\u0435\u0432\u0430 62 \u043C\u0441, \u0440\u0435\u0437\u0435\u0440\u0432\u043D\u044B\u0439 \u043F\u043E\u0438\u0441\u043A \u0443\u0437\u043B\u043E\u0432 5 \u043C\u0441, \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u002B \u0433\u0440\u0443\u043F\u043F\u0438\u0440\u043E\u0432\u043A\u0430 329 \u043C\u0441 (batch BrowserNodes), \u0440\u0435\u0437\u0435\u0440\u0432\u043D\u044B\u0435 folder.Add 0 \u043C\u0441, BrowserNode \u043F\u0430\u043F\u043A\u0438 294 \u043C\u0441, SetEndOfPart 683 \u043C\u0441, Reorder 0 \u043C\u0441, \u0432\u0441\u0435\u0433\u043E 1758 \u043C\u0441."
+}
+{
+  "Timestamp": "2026-12-16 09:04:47.906",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "SEED_PREPARE",
+  "CompletedUnits": 8,
+  "TotalUnits": 10,
+  "Sequence": 42,
+  "LastStepAt": "2026-12-16 09:04:47.906",
+  "Detail": "Seed12; expectedExistingGroups=8"
+}
+{
+  "Timestamp": "2026-12-16 09:04:54.200",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 8,
+  "TotalUnits": 10,
+  "Sequence": 43,
+  "LastStepAt": "2026-12-16 09:04:54.200",
+  "Detail": "Seed12; bodyIndex=11"
+}
+{
+  "Timestamp": "2026-12-16 09:04:58.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1050000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 8,
+  "TotalUnits": 10,
+  "Sequence": 43,
+  "LastStepAt": "2026-12-16 09:04:54.200",
+  "Detail": "Seed12; bodyIndex=11"
+}
+{
+  "Timestamp": "2026-12-16 09:05:13.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1065001,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 8,
+  "TotalUnits": 10,
+  "Sequence": 43,
+  "LastStepAt": "2026-12-16 09:04:54.200",
+  "Detail": "Seed12; bodyIndex=11"
+}
+{
+  "Timestamp": "2026-12-16 09:05:28.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1080000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 8,
+  "TotalUnits": 10,
+  "Sequence": 43,
+  "LastStepAt": "2026-12-16 09:04:54.200",
+  "Detail": "Seed12; bodyIndex=11"
+}
+{
+  "Timestamp": "2026-12-16 09:05:43.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1095000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 8,
+  "TotalUnits": 10,
+  "Sequence": 43,
+  "LastStepAt": "2026-12-16 09:04:54.200",
+  "Detail": "Seed12; bodyIndex=11"
+}
+{
+  "Timestamp": "2026-12-16 09:05:58.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1110001,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 8,
+  "TotalUnits": 10,
+  "Sequence": 43,
+  "LastStepAt": "2026-12-16 09:04:54.200",
+  "Detail": "Seed12; bodyIndex=11"
+}
+{
+  "Timestamp": "2026-12-16 09:06:13.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1125000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 8,
+  "TotalUnits": 10,
+  "Sequence": 43,
+  "LastStepAt": "2026-12-16 09:04:54.200",
+  "Detail": "Seed12; bodyIndex=11"
+}
+{
+  "Timestamp": "2026-12-16 09:06:28.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1140001,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 8,
+  "TotalUnits": 10,
+  "Sequence": 43,
+  "LastStepAt": "2026-12-16 09:04:54.200",
+  "Detail": "Seed12; bodyIndex=11"
+}
+{
+  "Timestamp": "2026-12-16 09:06:43.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1155000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 8,
+  "TotalUnits": 10,
+  "Sequence": 43,
+  "LastStepAt": "2026-12-16 09:04:54.200",
+  "Detail": "Seed12; bodyIndex=11"
+}
+{
+  "Timestamp": "2026-12-16 09:06:58.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1170000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 8,
+  "TotalUnits": 10,
+  "Sequence": 43,
+  "LastStepAt": "2026-12-16 09:04:54.200",
+  "Detail": "Seed12; bodyIndex=11"
+}
+{
+  "Timestamp": "2026-12-16 09:07:13.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1185000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 8,
+  "TotalUnits": 10,
+  "Sequence": 43,
+  "LastStepAt": "2026-12-16 09:04:54.200",
+  "Detail": "Seed12; bodyIndex=11"
+}
+{
+  "Timestamp": "2026-12-16 09:07:28.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1200000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 8,
+  "TotalUnits": 10,
+  "Sequence": 43,
+  "LastStepAt": "2026-12-16 09:04:54.200",
+  "Detail": "Seed12; bodyIndex=11"
+}
+{
+  "Timestamp": "2026-12-16 09:07:43.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1215000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 8,
+  "TotalUnits": 10,
+  "Sequence": 43,
+  "LastStepAt": "2026-12-16 09:04:54.200",
+  "Detail": "Seed12; bodyIndex=11"
+}
+{
+  "Timestamp": "2026-12-16 09:07:58.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1230000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 8,
+  "TotalUnits": 10,
+  "Sequence": 43,
+  "LastStepAt": "2026-12-16 09:04:54.200",
+  "Detail": "Seed12; bodyIndex=11"
+}
+{
+  "Timestamp": "2026-12-16 09:08:13.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1244999,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 8,
+  "TotalUnits": 10,
+  "Sequence": 43,
+  "LastStepAt": "2026-12-16 09:04:54.200",
+  "Detail": "Seed12; bodyIndex=11"
+}
+{
+  "Timestamp": "2026-12-16 09:08:28.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1260000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 8,
+  "TotalUnits": 10,
+  "Sequence": 43,
+  "LastStepAt": "2026-12-16 09:04:54.200",
+  "Detail": "Seed12; bodyIndex=11"
+}
+{
+  "Timestamp": "2026-12-16 09:08:43.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1275000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 8,
+  "TotalUnits": 10,
+  "Sequence": 43,
+  "LastStepAt": "2026-12-16 09:04:54.200",
+  "Detail": "Seed12; bodyIndex=11"
+}
+{
+  "Timestamp": "2026-12-16 09:08:58.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1290000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 8,
+  "TotalUnits": 10,
+  "Sequence": 43,
+  "LastStepAt": "2026-12-16 09:04:54.200",
+  "Detail": "Seed12; bodyIndex=11"
+}
+{
+  "Timestamp": "2026-12-16 09:09:13.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1304999,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 8,
+  "TotalUnits": 10,
+  "Sequence": 43,
+  "LastStepAt": "2026-12-16 09:04:54.200",
+  "Detail": "Seed12; bodyIndex=11"
+}
+{
+  "Timestamp": "2026-12-16 09:09:28.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1320000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 8,
+  "TotalUnits": 10,
+  "Sequence": 43,
+  "LastStepAt": "2026-12-16 09:04:54.200",
+  "Detail": "Seed12; bodyIndex=11"
+}
+{
+  "Timestamp": "2026-12-16 09:09:43.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1335000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 8,
+  "TotalUnits": 10,
+  "Sequence": 43,
+  "LastStepAt": "2026-12-16 09:04:54.200",
+  "Detail": "Seed12; bodyIndex=11"
+}
+{
+  "Timestamp": "2026-12-16 09:09:58.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1350000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 8,
+  "TotalUnits": 10,
+  "Sequence": 43,
+  "LastStepAt": "2026-12-16 09:04:54.200",
+  "Detail": "Seed12; bodyIndex=11"
+}
+{
+  "Timestamp": "2026-12-16 09:10:13.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1365000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 8,
+  "TotalUnits": 10,
+  "Sequence": 43,
+  "LastStepAt": "2026-12-16 09:04:54.200",
+  "Detail": "Seed12; bodyIndex=11"
+}
+{
+  "Timestamp": "2026-12-16 09:10:28.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1380000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 8,
+  "TotalUnits": 10,
+  "Sequence": 43,
+  "LastStepAt": "2026-12-16 09:04:54.200",
+  "Detail": "Seed12; bodyIndex=11"
+}
+{
+  "Timestamp": "2026-12-16 09:10:33.509",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "SEED_BUILD_DONE",
+  "CompletedUnits": 9,
+  "TotalUnits": 10,
+  "Sequence": 44,
+  "LastStepAt": "2026-12-16 09:10:33.509",
+  "Detail": "Seed12; BuildAllMs=333952; coils=9; lofts=18; LastWarning=; Runout=\u0421\u0431\u0435\u0433 Loft (\u043F\u043B\u0430\u0432\u043D\u044B\u0439): \u0434\u043B\u0438\u043D\u0430 2 \u043C\u043C; 1 \u0448\u0430\u0433\u0430, 1 \u043E\u0431.; 12 \u0441\u0435\u0447., 8 \u0432\u0435\u0440\u0448\u0438\u043D; \u043F\u043E\u0434\u0433\u043E\u0442\u043E\u0432\u043A\u0430 \u043F\u0440\u043E\u0444\u0438\u043B\u044F 0 \u043C\u0441, \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 WorkPlane/Sketch/Profile 74601 \u043C\u0441, Loft.Add 571 \u043C\u0441, \u0432\u0441\u0435\u0433\u043E \u044D\u0442\u0430\u043F\u0430 75846 \u043C\u0441.\n\u0421\u0431\u0435\u0433 Loft (\u043F\u043B\u0430\u0432\u043D\u044B\u0439): \u0434\u043B\u0438\u043D\u0430 2 \u043C\u043C; 1 \u0448\u0430\u0433\u0430, 1 \u043E\u0431.; 12 \u0441\u0435\u0447., 8 \u0432\u0435\u0440\u0448\u0438\u043D; \u043F\u043E\u0434\u0433\u043E\u0442\u043E\u0432\u043A\u0430 \u043F\u0440\u043E\u0444\u0438\u043B\u044F 0 \u043C\u0441, \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 WorkPlane/Sketch/Profile 80232 \u043C\u0441, Loft.Add 992 \u043C\u0441, \u0432\u0441\u0435\u0433\u043E \u044D\u0442\u0430\u043F\u0430 81945 \u043C\u0441.\n\u041E\u0441\u043D\u043E\u0432\u043D\u0430\u044F \u0440\u0435\u0437\u044C\u0431\u0430: \u0444\u0430\u0441\u043A\u0438/\u043F\u0440\u043E\u0442\u043E\u0447\u043A\u0438/\u043F\u043E\u0434\u0433\u043E\u0442\u043E\u0432\u043A\u0430 0 \u043C\u0441 (\u043A\u043E\u043B\u044C\u0446\u0430 Revolve 0 \u0448\u0442. / 0 \u043C\u0441; \u0444\u0430\u0437\u0430 \u0444\u0430\u0441\u043E\u043A 0 \u043C\u0441); WorkPlane/Sketch/Profile 5963 \u043C\u0441; Coil.Add 503 \u043C\u0441; \u043F\u0440\u043E\u0447\u0435\u0435 \u044D\u0442\u0430\u043F\u0430 520 \u043C\u0441; \u0432\u0441\u0435\u0433\u043E \u044D\u0442\u0430\u043F\u0430 6986 \u043C\u0441. \u041F\u043E\u0434\u0433\u043E\u0442\u043E\u0432\u043A\u0430 \u0433\u0440\u0443\u043F\u043F\u0438\u0440\u043E\u0432\u043A\u0438 1694 \u043C\u0441; \u043F\u0430\u043F\u043A\u0438 \u0434\u0435\u0440\u0435\u0432\u0430 1695 \u043C\u0441.\n\u041F\u0430\u043F\u043A\u0430 \u00AB\u0420\u0435\u0437\u044C\u0431\u0430 \u2014 ISO \u00B7 D30x2 \u00B7 1 \u0437\u0430\u0445\u043E\u0434 \u00B7 \u041F\u0440\u0430\u0432\u0430\u044F (R) #9\u00BB: \u043E\u0431\u044A\u0435\u043A\u0442\u043E\u0432 53, \u0443\u0437\u043B\u043E\u0432 \u0441\u0433\u0440\u0443\u043F\u043F\u0438\u0440\u043E\u0432\u0430\u043D\u043E 50; TopNode 0 \u043C\u0441, \u043F\u043E\u0438\u0441\u043A \u0438\u043C\u0435\u043D\u0438 5 \u043C\u0441, \u0441\u043D\u0438\u043C\u043E\u043A \u0434\u0435\u0440\u0435\u0432\u0430 46 \u043C\u0441, \u0440\u0435\u0437\u0435\u0440\u0432\u043D\u044B\u0439 \u043F\u043E\u0438\u0441\u043A \u0443\u0437\u043B\u043E\u0432 0 \u043C\u0441, \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u002B \u0433\u0440\u0443\u043F\u043F\u0438\u0440\u043E\u0432\u043A\u0430 387 \u043C\u0441 (batch BrowserNodes), \u0440\u0435\u0437\u0435\u0440\u0432\u043D\u044B\u0435 folder.Add 0 \u043C\u0441, BrowserNode \u043F\u0430\u043F\u043A\u0438 0 \u043C\u0441, SetEndOfPart 457 \u043C\u0441, Reorder 1 \u043C\u0441, \u0432\u0441\u0435\u0433\u043E 1694 \u043C\u0441.\n\u0424\u0438\u043A\u0441\u0430\u0446\u0438\u044F \u0442\u0440\u0430\u043D\u0437\u0430\u043A\u0446\u0438\u0438/\u043E\u0431\u043D\u043E\u0432\u043B\u0435\u043D\u0438\u0435 \u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0430: 592 \u043C\u0441.; Browser=\u041F\u0430\u043F\u043A\u0430 \u00AB\u0420\u0435\u0437\u044C\u0431\u0430 \u2014 ISO \u00B7 D30x2 \u00B7 1 \u0437\u0430\u0445\u043E\u0434 \u00B7 \u041F\u0440\u0430\u0432\u0430\u044F (R) #9\u00BB: \u043E\u0431\u044A\u0435\u043A\u0442\u043E\u0432 53, \u0443\u0437\u043B\u043E\u0432 \u0441\u0433\u0440\u0443\u043F\u043F\u0438\u0440\u043E\u0432\u0430\u043D\u043E 50; TopNode 0 \u043C\u0441, \u043F\u043E\u0438\u0441\u043A \u0438\u043C\u0435\u043D\u0438 5 \u043C\u0441, \u0441\u043D\u0438\u043C\u043E\u043A \u0434\u0435\u0440\u0435\u0432\u0430 46 \u043C\u0441, \u0440\u0435\u0437\u0435\u0440\u0432\u043D\u044B\u0439 \u043F\u043E\u0438\u0441\u043A \u0443\u0437\u043B\u043E\u0432 0 \u043C\u0441, \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u002B \u0433\u0440\u0443\u043F\u043F\u0438\u0440\u043E\u0432\u043A\u0430 387 \u043C\u0441 (batch BrowserNodes), \u0440\u0435\u0437\u0435\u0440\u0432\u043D\u044B\u0435 folder.Add 0 \u043C\u0441, BrowserNode \u043F\u0430\u043F\u043A\u0438 0 \u043C\u0441, SetEndOfPart 457 \u043C\u0441, Reorder 1 \u043C\u0441, \u0432\u0441\u0435\u0433\u043E 1694 \u043C\u0441."
+}
+{
+  "Timestamp": "2026-12-16 09:10:33.513",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "SEED_PREPARE",
+  "CompletedUnits": 9,
+  "TotalUnits": 10,
+  "Sequence": 45,
+  "LastStepAt": "2026-12-16 09:10:33.513",
+  "Detail": "Seed13; expectedExistingGroups=9"
+}
+{
+  "Timestamp": "2026-12-16 09:10:38.523",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 9,
+  "TotalUnits": 10,
+  "Sequence": 46,
+  "LastStepAt": "2026-12-16 09:10:38.523",
+  "Detail": "Seed13; bodyIndex=12"
+}
+{
+  "Timestamp": "2026-12-16 09:10:43.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1395001,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 9,
+  "TotalUnits": 10,
+  "Sequence": 46,
+  "LastStepAt": "2026-12-16 09:10:38.523",
+  "Detail": "Seed13; bodyIndex=12"
+}
+{
+  "Timestamp": "2026-12-16 09:10:58.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1410000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 9,
+  "TotalUnits": 10,
+  "Sequence": 46,
+  "LastStepAt": "2026-12-16 09:10:38.523",
+  "Detail": "Seed13; bodyIndex=12"
+}
+{
+  "Timestamp": "2026-12-16 09:11:13.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1425000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 9,
+  "TotalUnits": 10,
+  "Sequence": 46,
+  "LastStepAt": "2026-12-16 09:10:38.523",
+  "Detail": "Seed13; bodyIndex=12"
+}
+{
+  "Timestamp": "2026-12-16 09:11:28.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1440000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 9,
+  "TotalUnits": 10,
+  "Sequence": 46,
+  "LastStepAt": "2026-12-16 09:10:38.523",
+  "Detail": "Seed13; bodyIndex=12"
+}
+{
+  "Timestamp": "2026-12-16 09:11:43.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1455001,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 9,
+  "TotalUnits": 10,
+  "Sequence": 46,
+  "LastStepAt": "2026-12-16 09:10:38.523",
+  "Detail": "Seed13; bodyIndex=12"
+}
+{
+  "Timestamp": "2026-12-16 09:11:58.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1470000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 9,
+  "TotalUnits": 10,
+  "Sequence": 46,
+  "LastStepAt": "2026-12-16 09:10:38.523",
+  "Detail": "Seed13; bodyIndex=12"
+}
+{
+  "Timestamp": "2026-12-16 09:12:13.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1485001,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 9,
+  "TotalUnits": 10,
+  "Sequence": 46,
+  "LastStepAt": "2026-12-16 09:10:38.523",
+  "Detail": "Seed13; bodyIndex=12"
+}
+{
+  "Timestamp": "2026-12-16 09:12:28.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1500000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 9,
+  "TotalUnits": 10,
+  "Sequence": 46,
+  "LastStepAt": "2026-12-16 09:10:38.523",
+  "Detail": "Seed13; bodyIndex=12"
+}
+{
+  "Timestamp": "2026-12-16 09:12:43.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1515000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 9,
+  "TotalUnits": 10,
+  "Sequence": 46,
+  "LastStepAt": "2026-12-16 09:10:38.523",
+  "Detail": "Seed13; bodyIndex=12"
+}
+{
+  "Timestamp": "2026-12-16 09:12:58.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1530000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 9,
+  "TotalUnits": 10,
+  "Sequence": 46,
+  "LastStepAt": "2026-12-16 09:10:38.523",
+  "Detail": "Seed13; bodyIndex=12"
+}
+{
+  "Timestamp": "2026-12-16 09:13:13.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1545000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 9,
+  "TotalUnits": 10,
+  "Sequence": 46,
+  "LastStepAt": "2026-12-16 09:10:38.523",
+  "Detail": "Seed13; bodyIndex=12"
+}
+{
+  "Timestamp": "2026-12-16 09:13:28.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1560000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 9,
+  "TotalUnits": 10,
+  "Sequence": 46,
+  "LastStepAt": "2026-12-16 09:10:38.523",
+  "Detail": "Seed13; bodyIndex=12"
+}
+{
+  "Timestamp": "2026-12-16 09:13:43.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1575000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 9,
+  "TotalUnits": 10,
+  "Sequence": 46,
+  "LastStepAt": "2026-12-16 09:10:38.523",
+  "Detail": "Seed13; bodyIndex=12"
+}
+{
+  "Timestamp": "2026-12-16 09:13:58.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1590000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 9,
+  "TotalUnits": 10,
+  "Sequence": 46,
+  "LastStepAt": "2026-12-16 09:10:38.523",
+  "Detail": "Seed13; bodyIndex=12"
+}
+{
+  "Timestamp": "2026-12-16 09:14:13.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1605000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 9,
+  "TotalUnits": 10,
+  "Sequence": 46,
+  "LastStepAt": "2026-12-16 09:10:38.523",
+  "Detail": "Seed13; bodyIndex=12"
+}
+{
+  "Timestamp": "2026-12-16 09:14:28.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1620000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 9,
+  "TotalUnits": 10,
+  "Sequence": 46,
+  "LastStepAt": "2026-12-16 09:10:38.523",
+  "Detail": "Seed13; bodyIndex=12"
+}
+{
+  "Timestamp": "2026-12-16 09:14:43.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1635000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 9,
+  "TotalUnits": 10,
+  "Sequence": 46,
+  "LastStepAt": "2026-12-16 09:10:38.523",
+  "Detail": "Seed13; bodyIndex=12"
+}
+{
+  "Timestamp": "2026-12-16 09:14:58.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1650001,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 9,
+  "TotalUnits": 10,
+  "Sequence": 46,
+  "LastStepAt": "2026-12-16 09:10:38.523",
+  "Detail": "Seed13; bodyIndex=12"
+}
+{
+  "Timestamp": "2026-12-16 09:15:13.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1665001,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 9,
+  "TotalUnits": 10,
+  "Sequence": 46,
+  "LastStepAt": "2026-12-16 09:10:38.523",
+  "Detail": "Seed13; bodyIndex=12"
+}
+{
+  "Timestamp": "2026-12-16 09:15:28.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1679999,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 9,
+  "TotalUnits": 10,
+  "Sequence": 46,
+  "LastStepAt": "2026-12-16 09:10:38.523",
+  "Detail": "Seed13; bodyIndex=12"
+}
+{
+  "Timestamp": "2026-12-16 09:15:43.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1695001,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 9,
+  "TotalUnits": 10,
+  "Sequence": 46,
+  "LastStepAt": "2026-12-16 09:10:38.523",
+  "Detail": "Seed13; bodyIndex=12"
+}
+{
+  "Timestamp": "2026-12-16 09:15:58.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1710000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 9,
+  "TotalUnits": 10,
+  "Sequence": 46,
+  "LastStepAt": "2026-12-16 09:10:38.523",
+  "Detail": "Seed13; bodyIndex=12"
+}
+{
+  "Timestamp": "2026-12-16 09:16:13.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1725000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 9,
+  "TotalUnits": 10,
+  "Sequence": 46,
+  "LastStepAt": "2026-12-16 09:10:38.523",
+  "Detail": "Seed13; bodyIndex=12"
+}
+{
+  "Timestamp": "2026-12-16 09:16:28.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1740000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 9,
+  "TotalUnits": 10,
+  "Sequence": 46,
+  "LastStepAt": "2026-12-16 09:10:38.523",
+  "Detail": "Seed13; bodyIndex=12"
+}
+{
+  "Timestamp": "2026-12-16 09:16:43.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1755000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 9,
+  "TotalUnits": 10,
+  "Sequence": 46,
+  "LastStepAt": "2026-12-16 09:10:38.523",
+  "Detail": "Seed13; bodyIndex=12"
+}
+{
+  "Timestamp": "2026-12-16 09:16:58.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1770000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 9,
+  "TotalUnits": 10,
+  "Sequence": 46,
+  "LastStepAt": "2026-12-16 09:10:38.523",
+  "Detail": "Seed13; bodyIndex=12"
+}
+{
+  "Timestamp": "2026-12-16 09:17:13.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1785000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 9,
+  "TotalUnits": 10,
+  "Sequence": 46,
+  "LastStepAt": "2026-12-16 09:10:38.523",
+  "Detail": "Seed13; bodyIndex=12"
+}
+{
+  "Timestamp": "2026-12-16 09:17:28.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1800000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 9,
+  "TotalUnits": 10,
+  "Sequence": 46,
+  "LastStepAt": "2026-12-16 09:10:38.523",
+  "Detail": "Seed13; bodyIndex=12"
+}
+{
+  "Timestamp": "2026-12-16 09:17:43.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1815000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 9,
+  "TotalUnits": 10,
+  "Sequence": 46,
+  "LastStepAt": "2026-12-16 09:10:38.523",
+  "Detail": "Seed13; bodyIndex=12"
+}
+{
+  "Timestamp": "2026-12-16 09:17:58.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1830000,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 9,
+  "TotalUnits": 10,
+  "Sequence": 46,
+  "LastStepAt": "2026-12-16 09:10:38.523",
+  "Detail": "Seed13; bodyIndex=12"
+}
+{
+  "Timestamp": "2026-12-16 09:18:13.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1844999,
+  "Stage": "SEED_BUILD_ALL_RUNNING",
+  "CompletedUnits": 9,
+  "TotalUnits": 10,
+  "Sequence": 46,
+  "LastStepAt": "2026-12-16 09:10:38.523",
+  "Detail": "Seed13; bodyIndex=12"
+}
+{
+  "Timestamp": "2026-12-16 09:18:24.706",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "SEED_BUILD_DONE",
+  "CompletedUnits": 10,
+  "TotalUnits": 10,
+  "Sequence": 47,
+  "LastStepAt": "2026-12-16 09:18:24.706",
+  "Detail": "Seed13; BuildAllMs=459501; coils=10; lofts=20; LastWarning=; Runout=\u0421\u0431\u0435\u0433 Loft (\u043F\u043B\u0430\u0432\u043D\u044B\u0439): \u0434\u043B\u0438\u043D\u0430 2 \u043C\u043C; 1 \u0448\u0430\u0433\u0430, 1 \u043E\u0431.; 12 \u0441\u0435\u0447., 8 \u0432\u0435\u0440\u0448\u0438\u043D; \u043F\u043E\u0434\u0433\u043E\u0442\u043E\u0432\u043A\u0430 \u043F\u0440\u043E\u0444\u0438\u043B\u044F 0 \u043C\u0441, \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 WorkPlane/Sketch/Profile 97739 \u043C\u0441, Loft.Add 1079 \u043C\u0441, \u0432\u0441\u0435\u0433\u043E \u044D\u0442\u0430\u043F\u0430 99588 \u043C\u0441.\n\u0421\u0431\u0435\u0433 Loft (\u043F\u043B\u0430\u0432\u043D\u044B\u0439): \u0434\u043B\u0438\u043D\u0430 2 \u043C\u043C; 1 \u0448\u0430\u0433\u0430, 1 \u043E\u0431.; 12 \u0441\u0435\u0447., 8 \u0432\u0435\u0440\u0448\u0438\u043D; \u043F\u043E\u0434\u0433\u043E\u0442\u043E\u0432\u043A\u0430 \u043F\u0440\u043E\u0444\u0438\u043B\u044F 0 \u043C\u0441, \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 WorkPlane/Sketch/Profile 102659 \u043C\u0441, Loft.Add 692 \u043C\u0441, \u0432\u0441\u0435\u0433\u043E \u044D\u0442\u0430\u043F\u0430 105628 \u043C\u0441.\n\u041E\u0441\u043D\u043E\u0432\u043D\u0430\u044F \u0440\u0435\u0437\u044C\u0431\u0430: \u0444\u0430\u0441\u043A\u0438/\u043F\u0440\u043E\u0442\u043E\u0447\u043A\u0438/\u043F\u043E\u0434\u0433\u043E\u0442\u043E\u0432\u043A\u0430 0 \u043C\u0441 (\u043A\u043E\u043B\u044C\u0446\u0430 Revolve 0 \u0448\u0442. / 0 \u043C\u0441; \u0444\u0430\u0437\u0430 \u0444\u0430\u0441\u043E\u043A 0 \u043C\u0441); WorkPlane/Sketch/Profile 7761 \u043C\u0441; Coil.Add 571 \u043C\u0441; \u043F\u0440\u043E\u0447\u0435\u0435 \u044D\u0442\u0430\u043F\u0430 583 \u043C\u0441; \u0432\u0441\u0435\u0433\u043E \u044D\u0442\u0430\u043F\u0430 8915 \u043C\u0441. \u041F\u043E\u0434\u0433\u043E\u0442\u043E\u0432\u043A\u0430 \u0433\u0440\u0443\u043F\u043F\u0438\u0440\u043E\u0432\u043A\u0438 2039 \u043C\u0441; \u043F\u0430\u043F\u043A\u0438 \u0434\u0435\u0440\u0435\u0432\u0430 2040 \u043C\u0441.\n\u041F\u0430\u043F\u043A\u0430 \u00AB\u0420\u0435\u0437\u044C\u0431\u0430 \u2014 ISO \u00B7 D30x2 \u00B7 1 \u0437\u0430\u0445\u043E\u0434 \u00B7 \u041F\u0440\u0430\u0432\u0430\u044F (R) #10\u00BB: \u043E\u0431\u044A\u0435\u043A\u0442\u043E\u0432 53, \u0443\u0437\u043B\u043E\u0432 \u0441\u0433\u0440\u0443\u043F\u043F\u0438\u0440\u043E\u0432\u0430\u043D\u043E 50; TopNode 0 \u043C\u0441, \u043F\u043E\u0438\u0441\u043A \u0438\u043C\u0435\u043D\u0438 5 \u043C\u0441, \u0441\u043D\u0438\u043C\u043E\u043A \u0434\u0435\u0440\u0435\u0432\u0430 46 \u043C\u0441, \u0440\u0435\u0437\u0435\u0440\u0432\u043D\u044B\u0439 \u043F\u043E\u0438\u0441\u043A \u0443\u0437\u043B\u043E\u0432 0 \u043C\u0441, \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u002B \u0433\u0440\u0443\u043F\u043F\u0438\u0440\u043E\u0432\u043A\u0430 472 \u043C\u0441 (batch BrowserNodes), \u0440\u0435\u0437\u0435\u0440\u0432\u043D\u044B\u0435 folder.Add 0 \u043C\u0441, BrowserNode \u043F\u0430\u043F\u043A\u0438 463 \u043C\u0441, SetEndOfPart 554 \u043C\u0441, Reorder 0 \u043C\u0441, \u0432\u0441\u0435\u0433\u043E 2039 \u043C\u0441.\n\u0424\u0438\u043A\u0441\u0430\u0446\u0438\u044F \u0442\u0440\u0430\u043D\u0437\u0430\u043A\u0446\u0438\u0438/\u043E\u0431\u043D\u043E\u0432\u043B\u0435\u043D\u0438\u0435 \u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0430: 1129 \u043C\u0441.; Browser=\u041F\u0430\u043F\u043A\u0430 \u00AB\u0420\u0435\u0437\u044C\u0431\u0430 \u2014 ISO \u00B7 D30x2 \u00B7 1 \u0437\u0430\u0445\u043E\u0434 \u00B7 \u041F\u0440\u0430\u0432\u0430\u044F (R) #10\u00BB: \u043E\u0431\u044A\u0435\u043A\u0442\u043E\u0432 53, \u0443\u0437\u043B\u043E\u0432 \u0441\u0433\u0440\u0443\u043F\u043F\u0438\u0440\u043E\u0432\u0430\u043D\u043E 50; TopNode 0 \u043C\u0441, \u043F\u043E\u0438\u0441\u043A \u0438\u043C\u0435\u043D\u0438 5 \u043C\u0441, \u0441\u043D\u0438\u043C\u043E\u043A \u0434\u0435\u0440\u0435\u0432\u0430 46 \u043C\u0441, \u0440\u0435\u0437\u0435\u0440\u0432\u043D\u044B\u0439 \u043F\u043E\u0438\u0441\u043A \u0443\u0437\u043B\u043E\u0432 0 \u043C\u0441, \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u002B \u0433\u0440\u0443\u043F\u043F\u0438\u0440\u043E\u0432\u043A\u0430 472 \u043C\u0441 (batch BrowserNodes), \u0440\u0435\u0437\u0435\u0440\u0432\u043D\u044B\u0435 folder.Add 0 \u043C\u0441, BrowserNode \u043F\u0430\u043F\u043A\u0438 463 \u043C\u0441, SetEndOfPart 554 \u043C\u0441, Reorder 0 \u043C\u0441, \u0432\u0441\u0435\u0433\u043E 2039 \u043C\u0441."
+}
+{
+  "Timestamp": "2026-12-16 09:18:24.709",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "SEED_BATCH_10_COMPLETE",
+  "CompletedUnits": 10,
+  "TotalUnits": 10,
+  "Sequence": 48,
+  "LastStepAt": "2026-12-16 09:18:24.709",
+  "Detail": "Ten seed threads committed; starting measurements with 10 existing groups."
+}
+{
+  "Timestamp": "2026-12-16 09:18:24.712",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "MEASURE_PREPARE",
+  "CompletedUnits": 10,
+  "TotalUnits": 10,
+  "Sequence": 49,
+  "LastStepAt": "2026-12-16 09:18:24.712",
+  "Detail": "Sample10; repetition=1"
+}
+{
+  "Timestamp": "2026-12-16 09:18:28.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1860000,
+  "Stage": "MEASURE_PREPARE",
+  "CompletedUnits": 10,
+  "TotalUnits": 10,
+  "Sequence": 49,
+  "LastStepAt": "2026-12-16 09:18:24.712",
+  "Detail": "Sample10; repetition=1"
+}
+{
+  "Timestamp": "2026-12-16 09:18:37.909",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "MEASURE_BUILD_ALL_RUNNING",
+  "CompletedUnits": 10,
+  "TotalUnits": 10,
+  "Sequence": 50,
+  "LastStepAt": "2026-12-16 09:18:37.909",
+  "Detail": "Sample10; repetition=1"
+}
+{
+  "Timestamp": "2026-12-16 09:18:43.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1875000,
+  "Stage": "MEASURE_BUILD_ALL_RUNNING",
+  "CompletedUnits": 10,
+  "TotalUnits": 10,
+  "Sequence": 50,
+  "LastStepAt": "2026-12-16 09:18:37.909",
+  "Detail": "Sample10; repetition=1"
+}
+{
+  "Timestamp": "2026-12-16 09:18:58.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1890000,
+  "Stage": "MEASURE_BUILD_ALL_RUNNING",
+  "CompletedUnits": 10,
+  "TotalUnits": 10,
+  "Sequence": 50,
+  "LastStepAt": "2026-12-16 09:18:37.909",
+  "Detail": "Sample10; repetition=1"
+}
+{
+  "Timestamp": "2026-12-16 09:19:13.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1905000,
+  "Stage": "MEASURE_BUILD_ALL_RUNNING",
+  "CompletedUnits": 10,
+  "TotalUnits": 10,
+  "Sequence": 50,
+  "LastStepAt": "2026-12-16 09:18:37.909",
+  "Detail": "Sample10; repetition=1"
+}
+{
+  "Timestamp": "2026-12-16 09:19:28.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1919999,
+  "Stage": "MEASURE_BUILD_ALL_RUNNING",
+  "CompletedUnits": 10,
+  "TotalUnits": 10,
+  "Sequence": 50,
+  "LastStepAt": "2026-12-16 09:18:37.909",
+  "Detail": "Sample10; repetition=1"
+}
+{
+  "Timestamp": "2026-12-16 09:19:43.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1935000,
+  "Stage": "MEASURE_BUILD_ALL_RUNNING",
+  "CompletedUnits": 10,
+  "TotalUnits": 10,
+  "Sequence": 50,
+  "LastStepAt": "2026-12-16 09:18:37.909",
+  "Detail": "Sample10; repetition=1"
+}
+{
+  "Timestamp": "2026-12-16 09:19:58.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1950000,
+  "Stage": "MEASURE_BUILD_ALL_RUNNING",
+  "CompletedUnits": 10,
+  "TotalUnits": 10,
+  "Sequence": 50,
+  "LastStepAt": "2026-12-16 09:18:37.909",
+  "Detail": "Sample10; repetition=1"
+}
+{
+  "Timestamp": "2026-12-16 09:20:13.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1965000,
+  "Stage": "MEASURE_BUILD_ALL_RUNNING",
+  "CompletedUnits": 10,
+  "TotalUnits": 10,
+  "Sequence": 50,
+  "LastStepAt": "2026-12-16 09:18:37.909",
+  "Detail": "Sample10; repetition=1"
+}
+{
+  "Timestamp": "2026-12-16 09:20:28.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1980001,
+  "Stage": "MEASURE_BUILD_ALL_RUNNING",
+  "CompletedUnits": 10,
+  "TotalUnits": 10,
+  "Sequence": 50,
+  "LastStepAt": "2026-12-16 09:18:37.909",
+  "Detail": "Sample10; repetition=1"
+}
+{
+  "Timestamp": "2026-12-16 09:20:43.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 1995000,
+  "Stage": "MEASURE_BUILD_ALL_RUNNING",
+  "CompletedUnits": 10,
+  "TotalUnits": 10,
+  "Sequence": 50,
+  "LastStepAt": "2026-12-16 09:18:37.909",
+  "Detail": "Sample10; repetition=1"
+}
+{
+  "Timestamp": "2026-12-16 09:20:58.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 2010000,
+  "Stage": "MEASURE_BUILD_ALL_RUNNING",
+  "CompletedUnits": 10,
+  "TotalUnits": 10,
+  "Sequence": 50,
+  "LastStepAt": "2026-12-16 09:18:37.909",
+  "Detail": "Sample10; repetition=1"
+}
+{
+  "Timestamp": "2026-12-16 09:21:13.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 2025000,
+  "Stage": "MEASURE_BUILD_ALL_RUNNING",
+  "CompletedUnits": 10,
+  "TotalUnits": 10,
+  "Sequence": 50,
+  "LastStepAt": "2026-12-16 09:18:37.909",
+  "Detail": "Sample10; repetition=1"
+}
+{
+  "Timestamp": "2026-12-16 09:21:28.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 2040001,
+  "Stage": "MEASURE_BUILD_ALL_RUNNING",
+  "CompletedUnits": 10,
+  "TotalUnits": 10,
+  "Sequence": 50,
+  "LastStepAt": "2026-12-16 09:18:37.909",
+  "Detail": "Sample10; repetition=1"
+}
+{
+  "Timestamp": "2026-12-16 09:21:43.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 2055000,
+  "Stage": "MEASURE_BUILD_ALL_RUNNING",
+  "CompletedUnits": 10,
+  "TotalUnits": 10,
+  "Sequence": 50,
+  "LastStepAt": "2026-12-16 09:18:37.909",
+  "Detail": "Sample10; repetition=1"
+}
+{
+  "Timestamp": "2026-12-16 09:21:58.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 2070000,
+  "Stage": "MEASURE_BUILD_ALL_RUNNING",
+  "CompletedUnits": 10,
+  "TotalUnits": 10,
+  "Sequence": 50,
+  "LastStepAt": "2026-12-16 09:18:37.909",
+  "Detail": "Sample10; repetition=1"
+}
+{
+  "Timestamp": "2026-12-16 09:22:13.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 2085000,
+  "Stage": "MEASURE_BUILD_ALL_RUNNING",
+  "CompletedUnits": 10,
+  "TotalUnits": 10,
+  "Sequence": 50,
+  "LastStepAt": "2026-12-16 09:18:37.909",
+  "Detail": "Sample10; repetition=1"
+}
+{
+  "Timestamp": "2026-12-16 09:22:28.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 2100000,
+  "Stage": "MEASURE_BUILD_ALL_RUNNING",
+  "CompletedUnits": 10,
+  "TotalUnits": 10,
+  "Sequence": 50,
+  "LastStepAt": "2026-12-16 09:18:37.909",
+  "Detail": "Sample10; repetition=1"
+}
+{
+  "Timestamp": "2026-12-16 09:22:43.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 2115000,
+  "Stage": "MEASURE_BUILD_ALL_RUNNING",
+  "CompletedUnits": 10,
+  "TotalUnits": 10,
+  "Sequence": 50,
+  "LastStepAt": "2026-12-16 09:18:37.909",
+  "Detail": "Sample10; repetition=1"
+}
+{
+  "Timestamp": "2026-12-16 09:22:58.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 2130000,
+  "Stage": "MEASURE_BUILD_ALL_RUNNING",
+  "CompletedUnits": 10,
+  "TotalUnits": 10,
+  "Sequence": 50,
+  "LastStepAt": "2026-12-16 09:18:37.909",
+  "Detail": "Sample10; repetition=1"
+}
+{
+  "Timestamp": "2026-12-16 09:23:13.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 2145000,
+  "Stage": "MEASURE_BUILD_ALL_RUNNING",
+  "CompletedUnits": 10,
+  "TotalUnits": 10,
+  "Sequence": 50,
+  "LastStepAt": "2026-12-16 09:18:37.909",
+  "Detail": "Sample10; repetition=1"
+}
+{
+  "Timestamp": "2026-12-16 09:23:28.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 2160000,
+  "Stage": "MEASURE_BUILD_ALL_RUNNING",
+  "CompletedUnits": 10,
+  "TotalUnits": 10,
+  "Sequence": 50,
+  "LastStepAt": "2026-12-16 09:18:37.909",
+  "Detail": "Sample10; repetition=1"
+}
+{
+  "Timestamp": "2026-12-16 09:23:43.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 2175000,
+  "Stage": "MEASURE_BUILD_ALL_RUNNING",
+  "CompletedUnits": 10,
+  "TotalUnits": 10,
+  "Sequence": 50,
+  "LastStepAt": "2026-12-16 09:18:37.909",
+  "Detail": "Sample10; repetition=1"
+}
+{
+  "Timestamp": "2026-12-16 09:23:58.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 2190000,
+  "Stage": "MEASURE_BUILD_ALL_RUNNING",
+  "CompletedUnits": 10,
+  "TotalUnits": 10,
+  "Sequence": 50,
+  "LastStepAt": "2026-12-16 09:18:37.909",
+  "Detail": "Sample10; repetition=1"
+}
+{
+  "Timestamp": "2026-12-16 09:24:13.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 2205000,
+  "Stage": "MEASURE_BUILD_ALL_RUNNING",
+  "CompletedUnits": 10,
+  "TotalUnits": 10,
+  "Sequence": 50,
+  "LastStepAt": "2026-12-16 09:18:37.909",
+  "Detail": "Sample10; repetition=1"
+}
+{
+  "Timestamp": "2026-12-16 09:24:28.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 2220000,
+  "Stage": "MEASURE_BUILD_ALL_RUNNING",
+  "CompletedUnits": 10,
+  "TotalUnits": 10,
+  "Sequence": 50,
+  "LastStepAt": "2026-12-16 09:18:37.909",
+  "Detail": "Sample10; repetition=1"
+}
+{
+  "Timestamp": "2026-12-16 09:24:43.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 2235001,
+  "Stage": "MEASURE_BUILD_ALL_RUNNING",
+  "CompletedUnits": 10,
+  "TotalUnits": 10,
+  "Sequence": 50,
+  "LastStepAt": "2026-12-16 09:18:37.909",
+  "Detail": "Sample10; repetition=1"
+}
+{
+  "Timestamp": "2026-12-16 09:24:58.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 2250001,
+  "Stage": "MEASURE_BUILD_ALL_RUNNING",
+  "CompletedUnits": 10,
+  "TotalUnits": 10,
+  "Sequence": 50,
+  "LastStepAt": "2026-12-16 09:18:37.909",
+  "Detail": "Sample10; repetition=1"
+}
+{
+  "Timestamp": "2026-12-16 09:25:13.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 2265001,
+  "Stage": "MEASURE_BUILD_ALL_RUNNING",
+  "CompletedUnits": 10,
+  "TotalUnits": 10,
+  "Sequence": 50,
+  "LastStepAt": "2026-12-16 09:18:37.909",
+  "Detail": "Sample10; repetition=1"
+}
+{
+  "Timestamp": "2026-12-16 09:25:28.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 2280000,
+  "Stage": "MEASURE_BUILD_ALL_RUNNING",
+  "CompletedUnits": 10,
+  "TotalUnits": 10,
+  "Sequence": 50,
+  "LastStepAt": "2026-12-16 09:18:37.909",
+  "Detail": "Sample10; repetition=1"
+}
+{
+  "Timestamp": "2026-12-16 09:25:43.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 2295000,
+  "Stage": "MEASURE_BUILD_ALL_RUNNING",
+  "CompletedUnits": 10,
+  "TotalUnits": 10,
+  "Sequence": 50,
+  "LastStepAt": "2026-12-16 09:18:37.909",
+  "Detail": "Sample10; repetition=1"
+}
+{
+  "Timestamp": "2026-12-16 09:25:58.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 2310000,
+  "Stage": "MEASURE_BUILD_ALL_RUNNING",
+  "CompletedUnits": 10,
+  "TotalUnits": 10,
+  "Sequence": 50,
+  "LastStepAt": "2026-12-16 09:18:37.909",
+  "Detail": "Sample10; repetition=1"
+}
+{
+  "Timestamp": "2026-12-16 09:26:13.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 2325000,
+  "Stage": "MEASURE_BUILD_ALL_RUNNING",
+  "CompletedUnits": 10,
+  "TotalUnits": 10,
+  "Sequence": 50,
+  "LastStepAt": "2026-12-16 09:18:37.909",
+  "Detail": "Sample10; repetition=1"
+}
+{
+  "Timestamp": "2026-12-16 09:26:28.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 2340000,
+  "Stage": "MEASURE_BUILD_ALL_RUNNING",
+  "CompletedUnits": 10,
+  "TotalUnits": 10,
+  "Sequence": 50,
+  "LastStepAt": "2026-12-16 09:18:37.909",
+  "Detail": "Sample10; repetition=1"
+}
+{
+  "Timestamp": "2026-12-16 09:26:43.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 2355001,
+  "Stage": "MEASURE_BUILD_ALL_RUNNING",
+  "CompletedUnits": 10,
+  "TotalUnits": 10,
+  "Sequence": 50,
+  "LastStepAt": "2026-12-16 09:18:37.909",
+  "Detail": "Sample10; repetition=1"
+}
+{
+  "Timestamp": "2026-12-16 09:26:58.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 2370000,
+  "Stage": "MEASURE_BUILD_ALL_RUNNING",
+  "CompletedUnits": 10,
+  "TotalUnits": 10,
+  "Sequence": 50,
+  "LastStepAt": "2026-12-16 09:18:37.909",
+  "Detail": "Sample10; repetition=1"
+}
+{
+  "Timestamp": "2026-12-16 09:27:13.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 2385001,
+  "Stage": "MEASURE_BUILD_ALL_RUNNING",
+  "CompletedUnits": 10,
+  "TotalUnits": 10,
+  "Sequence": 50,
+  "LastStepAt": "2026-12-16 09:18:37.909",
+  "Detail": "Sample10; repetition=1"
+}
+{
+  "Timestamp": "2026-12-16 09:27:28.834",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 2400000,
+  "Stage": "MEASURE_BUILD_ALL_RUNNING",
+  "CompletedUnits": 10,
+  "TotalUnits": 10,
+  "Sequence": 50,
+  "LastStepAt": "2026-12-16 09:18:37.909",
+  "Detail": "Sample10; repetition=1"
+}
+{
+  "Timestamp": "2026-12-16 09:27:34.137",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "MEASURE_UNDO_RUNNING",
+  "CompletedUnits": 10,
+  "TotalUnits": 10,
+  "Sequence": 51,
+  "LastStepAt": "2026-12-16 09:27:34.136",
+  "Detail": "Sample10; repetition=1; BuildAllMs=528588"
+}
+{
+  "Timestamp": "2026-12-16 09:27:43.833",
+  "Event": "HEARTBEAT",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 2414999,
+  "Stage": "MEASURE_UNDO_RUNNING",
+  "CompletedUnits": 10,
+  "TotalUnits": 10,
+  "Sequence": 51,
+  "LastStepAt": "2026-12-16 09:27:34.136",
+  "Detail": "Sample10; repetition=1; BuildAllMs=528588"
+}
+{
+  "Timestamp": "2026-12-16 09:27:47.475",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "MEASURE_BUILD_UNDO_DONE",
+  "CompletedUnits": 1,
+  "TotalUnits": 4,
+  "Sequence": 52,
+  "LastStepAt": "2026-12-16 09:27:47.475",
+  "Detail": "Sample10; repetition=1; BuildAllMs=528588; UndoMs=949"
+}
+{
+  "Timestamp": "2026-12-16 09:27:54.786",
+  "Event": "STEP",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": -1,
+  "Stage": "CASE_ACTION_FINISHED",
+  "CompletedUnits": 1,
+  "TotalUnits": 4,
+  "Sequence": 53,
+  "LastStepAt": "2026-12-16 09:27:54.786",
+  "Detail": "PASS; Bounded Inventor performance control completed: three clean-document BuildAll/Undo measurements (median 16497 ms), ten committed seed builds, and one BuildAll/Undo measurement at ten existing groups (528588 ms). All four measured builds were exactly undone; ten seed builds remain in the diagnostic IPT."
+}
+{
+  "Timestamp": "2026-12-16 09:27:54.812",
+  "Event": "CASE_FINAL",
+  "CaseNumber": 6,
+  "CaseName": "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+  "ElapsedMs": 2425952,
+  "Stage": "CASE_ACTION_FINISHED",
+  "CompletedUnits": 1,
+  "TotalUnits": 4,
+  "Sequence": 53,
+  "LastStepAt": "2026-12-16 09:27:54.786",
+  "Detail": "PASS; Bounded Inventor performance control completed: three clean-document BuildAll/Undo measurements (median 16497 ms), ten committed seed builds, and one BuildAll/Undo measurement at ten existing groups (528588 ms). All four measured builds were exactly undone; ten seed builds remain in the diagnostic IPT."
+}

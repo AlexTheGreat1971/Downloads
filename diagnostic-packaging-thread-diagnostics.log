@@ -1,0 +1,412 @@
+2026-12-16 08:45:03.691 pid=6912 thread=13 component=PackagingThread stage=resolve-edge-cylinder
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: Resolving cylindrical face adjacent to selected circular edge.
+---
+2026-12-16 08:45:03.809 pid=6912 thread=13 component=PackagingThread stage=resolve-thread-type
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: face.IsParamReversed=False; autoDetectedType=internal-positive-rib; suppliedType=internal-positive-rib.
+---
+2026-12-16 08:45:04.125 pid=6912 thread=13 component=PackagingThread stage=existing-thread-overlap-metadata-scan
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: groupsLoaded=0; sameCylinderCandidates=0; matchingIntervalsReadable=0; diagnosticRecordsLogged=0; candidates=
+---
+2026-12-16 08:45:04.129 pid=6912 thread=13 component=PackagingThread stage=existing-thread-overlap-preflight
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: status=Clear; proposedOffsetMm=2.588; requestedLengthMm=20; proposedFaceSpanMm=60; conflictingThreadId=; overlapLengthMm=0; detail=No persisted Helivanta thread interval overlaps the proposed interval.
+---
+2026-12-16 08:45:04.163 pid=6912 thread=13 component=PackagingThread stage=packaging-terminal-loop-validation-passed
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: selected=maximum-axial; requireFarLoop=False; matchingCylinderFaces=1; inspectedBoundaryEdges=2; startTerminalEdges=1; endTerminalEdges=1; startSamples=257; endSamples=257; startMaxAngularGapDeg=1.406; endMaxAngularGapDeg=1.406; cylindricalPartitionEdges=0; rejectedEdges=0; maxPartitionRadialDeviationCm=4.440892098500626E-16; radiusToleranceCm=0.005; axialToleranceCm=0.002; completeStartLoop=True; completeEndLoop=True; requireStartLoop=True; requireFarLoop=False
+---
+2026-12-16 08:45:04.164 pid=6912 thread=13 component=PackagingThread stage=runout-policy-resolved
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: autoDetectedType=internal-positive-rib; maxRunoutAngle=14 deg; effectiveRunoutAngle=14 deg; targetRunoutTurnFraction=0.038889; effectiveRunoutTurnFraction=0.038889; lead=3.45 mm; startRunout=0.134 mm; endRunout=0.134 mm; coreLength=19.732 mm; coreTurns=5.719324; terminalCrestFactor=0.067; minTerminalDepth=0.2 mm.
+---
+2026-12-16 08:45:04.168 pid=6912 thread=13 component=PackagingThread stage=mating-profile-dimensions
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: D-reference=46mm; H=2.3mm; C-total-diametral=0.46mm; radial-half-clearance=0.23mm; external-crest=46mm; external-root/valley=41.4mm; internal-root/valley=46.46mm; internal-crest=41.86mm; outer-clearance=0.46mm; inner-clearance=0.46mm; profile=PCO-1881-Detail-B; loadFlank=20deg; rampFlank=10deg; rootFilletR=0.5mm; crestFilletR=0.4mm.
+---
+2026-12-16 08:45:04.170 pid=6912 thread=13 component=PackagingThread stage=build-begin
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: edgeIsLow=False; edgeAxial=6 cm; minAxial=0 cm; maxAxial=6 cm; radius=2.323 cm; profileWidth=0.276 cm; totalLength=2 cm; startRunout=0.134 mm; endRunout=0.134 mm; coreLength=19.732 mm; coreRevolutions=5.719324; phaseCount=1; internal=True
+---
+2026-12-16 08:45:04.196 pid=6912 thread=13 component=PackagingThread stage=build-update-suppression
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: SkipAllDocumentUpdates/SilentOperation/ScreenUpdating raised for the whole BuildCore transaction; applied=False.
+---
+2026-12-16 08:45:04.202 pid=6912 thread=13 component=PackagingThread stage=clearance-relief-begin
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: type=internal-bore-expand; originalRadius=23mm; compensatedRadius=23.23mm; radialRange=23..23.23mm; axialRange=-2.8375..23.45mm; frontEdgeStation=-2.5875mm; threadEndStation=20mm; transitionAnchor=internal-existing-overrun-boundaries.
+---
+2026-12-16 08:45:04.460 pid=6912 thread=13 component=PackagingThread stage=clearance-relief-profile-ready
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: radialMin=23mm; radialMax=23.23mm; start=-2.8375mm; end=23.45mm; transitionRadius=0.23mm; contourSegments=18; connectedSketchPointLoop=true; profile=8-segment-quarter-circle-polyline.
+---
+2026-12-16 08:45:04.541 pid=6912 thread=13 component=PackagingThread stage=clearance-relief-verified
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: Feature=HVPkg_ClearanceRelief_88A5CD8B0E; removedVolume=0.8680708432cm^3; bodies=1; health=kUpToDateHealth.
+---
+2026-12-16 08:45:04.545 pid=6912 thread=13 component=PackagingThread stage=vent-slot-endpoint-aware-input
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: requestedHand=RH; edgeIsLow=False; buildDirection=(-0,-0,-1); requestedCount=2; width=14 deg; endpointPhases=0,286,95652173913004 deg.
+---
+2026-12-16 08:45:04.549 pid=6912 thread=13 component=PackagingThread stage=vent-slot-endpoint-aware-layout
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: centres=53,47826086956502,233,47826086956502 deg; spacing=180 deg; endpointPhases=0,286,95652173913004 deg; equal spacing verified; minimum quarter-clear-sector endpoint margin enforced.
+---
+2026-12-16 08:45:04.550 pid=6912 thread=13 component=PackagingThread stage=resolve-handedness
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: requestedHand=RH; edgeIsLow=False; buildDirectionReversed=True; radialFrameReversed=True; buildDirection=(-0,-0,-1); radial=(-1,-0,-0); profilePlaneNormal=(0,-1,0); ClockwiseRotation=False; helixPhaseSign=1; internal=True
+---
+2026-12-16 08:45:04.552 pid=6912 thread=13 component=PackagingThread stage=start-1-create-plane
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: basePhase=0 deg; coreStartPhase=14 deg; startRunout=0.134 mm; internal=True; ClockwiseRotation=False
+---
+2026-12-16 08:45:04.748 pid=6912 thread=13 component=PackagingThread stage=pco-bell-profile
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: profileHeight=2.3mm; rootEmbed=0.46mm; baseWidth=2.76mm; crownLand=0.132mm; rootFillet=0.5mm; crestFillet=0.4mm; radiusScale=1; rootTangencyAtStock=true; undercutRoot=false
+---
+2026-12-16 08:45:04.749 pid=6912 thread=13 component=PackagingThread stage=start-1-coil-operation
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: basePhase=0 deg; coreStartPhase=14 deg; width=2.76 mm; H=2.3 mm; embed=0.46 mm; lead=3.45 mm; coreTurns=5.719; internal=True; operation=join-positive-rib; rootFillet=0.5mm; crestFillet=0.4mm; ClockwiseRotation=False
+---
+2026-12-16 08:45:04.862 pid=6912 thread=13 component=PackagingThread stage=start-1-assign-feature-name-success
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: Assigned unique Inventor-safe feature name: HVPkg_791C86A75183_S1of1_P0deg
+---
+2026-12-16 08:45:04.882 pid=6912 thread=13 component=PackagingThread stage=start-1-verified
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: Core Coil updated; health/volume/body count checks passed.
+---
+2026-12-16 08:45:04.888 pid=6912 thread=13 component=PackagingThread stage=start-1-runout-begin
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: length=0.134 mm; sections=3; startPhase=0 deg; handSign=1; internal=True; operation=join-positive-rib; profile=PCO-1881-Detail-B; loadFlank=20deg; rampFlank=10deg; rootFilletR=0.5mm; crestFilletR=0.4mm; terminalCrestFactor=0.067; minTerminalDepth=0.2 mm; sectionOrder=full-depth/core-junction-first; shallow-terminal-last; reverseStartStations=True.
+---
+2026-12-16 08:45:05.048 pid=6912 thread=13 component=PackagingThread stage=start-1-runout-section
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: section=1/3; t=0; station=0.134 mm; crestFactor=1; widthFactor=1; rootFactor=1; phase=14 deg
+---
+2026-12-16 08:45:05.217 pid=6912 thread=13 component=PackagingThread stage=start-1-runout-section
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: section=2/3; t=0.5; station=0.067 mm; crestFactor=0.5335; widthFactor=0.7708; rootFactor=0.55; phase=7 deg
+---
+2026-12-16 08:45:05.392 pid=6912 thread=13 component=PackagingThread stage=start-1-runout-section
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: section=3/3; t=1; station=0 mm; crestFactor=0.067; widthFactor=0.3699; rootFactor=0.1; phase=0 deg
+---
+2026-12-16 08:45:05.513 pid=6912 thread=13 component=PackagingThread stage=start-1-runout-baseline-recomputed
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: Pre-Loft witness baseline captured after explicit document recompute; volumeBefore=29.378921392308; bodiesBefore=1; bodyFaceCountBefore=22; restoreUpdateSuppression=False.
+---
+2026-12-16 08:45:05.810 pid=6912 thread=13 component=PackagingThread stage=start-1-runout-verified
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: Loft verified by feature B-rep; operation=join-positive-rib; featureName=HVPkg_D7E611DA49D0_S1of1_P0deg; sectionCount=3; loftFaceCount=10; bodyFaceCountBefore=22; bodyFaceCountAfter=31; volumeDelta=0.0077320081 cm^3 (diagnostic only); bodyCount=1; terminalCrestFactor=0.067; internal=True.
+---
+2026-12-16 08:45:05.812 pid=6912 thread=13 component=PackagingThread stage=end-1-runout-begin
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: length=0.134 mm; sections=3; startPhase=0 deg; handSign=1; internal=True; operation=join-positive-rib; profile=PCO-1881-Detail-B; loadFlank=20deg; rampFlank=10deg; rootFilletR=0.5mm; crestFilletR=0.4mm; terminalCrestFactor=0.067; minTerminalDepth=0.2 mm; sectionOrder=full-depth/core-junction-first; shallow-terminal-last; reverseStartStations=False.
+---
+2026-12-16 08:45:06.206 pid=6912 thread=13 component=PackagingThread stage=end-1-runout-section
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: section=1/3; t=0; station=19.866 mm; crestFactor=1; widthFactor=1; rootFactor=1; phase=2072.957 deg
+---
+2026-12-16 08:45:06.591 pid=6912 thread=13 component=PackagingThread stage=end-1-runout-section
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: section=2/3; t=0.5; station=19.933 mm; crestFactor=0.5335; widthFactor=0.7708; rootFactor=0.55; phase=2079.957 deg
+---
+2026-12-16 08:45:06.991 pid=6912 thread=13 component=PackagingThread stage=end-1-runout-section
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: section=3/3; t=1; station=20 mm; crestFactor=0.067; widthFactor=0.3699; rootFactor=0.1; phase=2086.957 deg
+---
+2026-12-16 08:45:07.034 pid=6912 thread=13 component=PackagingThread stage=end-1-runout-baseline-recomputed
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: Pre-Loft witness baseline captured after explicit document recompute; volumeBefore=29.386653400369; bodiesBefore=1; bodyFaceCountBefore=31; restoreUpdateSuppression=False.
+---
+2026-12-16 08:45:07.297 pid=6912 thread=13 component=PackagingThread stage=end-1-runout-verified
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: Loft verified by feature B-rep; operation=join-positive-rib; featureName=HVPkg_7B14125B8BB6_S1of1_P0deg; sectionCount=3; loftFaceCount=10; bodyFaceCountBefore=31; bodyFaceCountAfter=40; volumeDelta=0.0077260033 cm^3 (diagnostic only); bodyCount=1; terminalCrestFactor=0.067; internal=True.
+---
+2026-12-16 08:45:07.299 pid=6912 thread=13 component=PackagingThread stage=packaging-thread-chamfer-anchor-resolved
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: type=internal-existing; mode=1; targetRadius=23.23mm; startStation=-2.5875mm; endStation=57.4125mm; frontEdgeStation=-2.5875mm; threadEndStation=20mm; originalRadius=23mm; clearance=0.46mm.
+---
+2026-12-16 08:45:07.788 pid=6912 thread=13 component=PackagingThread stage=packaging-thread-chamfer-created
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: method=revolved-internal-45-degree-countersink; end=start; requestedDistance=1 mm; boreRadius=23.23 mm; mouthRadius=24.23 mm; coneSlope=1; internal-rib-trim=allowed; health=kUpToDateHealth.
+---
+2026-12-16 08:45:07.791 pid=6912 thread=13 component=PackagingThread stage=vent-slot-rib-end-envelope-resolved
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: slot=1/2; method=analytic-end-runout-section-envelope; endRunoutLength=0.134 mm; sectionCount=3; halfWidth=1.38 mm; terminalCrestFactor=0.067; envelopeSamples=257; axialEnvelopeExtension=1.164 mm; envelopeSafety=0.05 mm; pointInSolidProbes=0.
+---
+2026-12-16 08:45:07.792 pid=6912 thread=13 component=PackagingThread stage=vent-slot-rib-end-envelope-resolved
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: slot=2/2; method=analytic-end-runout-section-envelope; endRunoutLength=0.134 mm; sectionCount=3; halfWidth=1.38 mm; terminalCrestFactor=0.067; envelopeSamples=257; axialEnvelopeExtension=1.164 mm; envelopeSafety=0.05 mm; pointInSolidProbes=0.
+---
+2026-12-16 08:45:07.797 pid=6912 thread=13 component=PackagingThread stage=vent-slot-overrun-resolved
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: spanMode=measured-rib-end-per-slot; startOverrun=2.838 mm; selected-edge inset=2.588 mm; end-boundary safety inset=0.02 mm; end-runout included=0.134 mm; per-slot geometric rib-end envelope extensions mm=[1.164,1.164]; per-slot cutter overrun mm=[0.25,0.25]; planned remaining cylinder=37.278 mm; base axial end=20.134167 mm; per-slot cutter ends mm=[21.549,21.549].
+---
+2026-12-16 08:45:07.802 pid=6912 thread=13 component=PackagingThread stage=vent-slots-begin
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: count=2; width=14 deg; spacing=180 deg; sweepRadians=0.2443461; internal=True; positiveRibCut=true; radialRange=2.091..2.325 cm; baseAxialRange=-0.28375..2.013417 cm; perSlotEndExtensionsMm=[1.164,1.164]; perSlotEndOverrunsMm=[0.25,0.25]; radialOvercut=0.02 mm; startOverrun=2.838 mm; zeroEndOverrunAllowed=true.
+---
+2026-12-16 08:45:07.805 pid=6912 thread=13 component=PackagingThread stage=vent-slot-01-create-plane
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: slot=1/2; startAngle=60.478 deg; centreAngle=53.478 deg; width=14 deg; ribEndEnvelopeExtension=1.164 mm; cutterOverrunAfterRibEndEnvelope=0.25 mm; cutterEndStation=21.54865 mm; internal=True.
+---
+2026-12-16 08:45:08.037 pid=6912 thread=13 component=PackagingThread stage=vent-slot-01-cut-operation
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: sweep=AddByAngle(0.2443461 rad); operation=kCutOperation; radialMin=2.091 cm; radialMax=2.325 cm; axialEnd=21.54865 mm; ribEndEnvelopeExtension=1.164 mm; endOverrun=0.25 mm.
+---
+2026-12-16 08:45:08.433 pid=6912 thread=13 component=PackagingThread stage=vent-slot-01-verified
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: Vent slot cut verified; name=HVPkgV_2B55FE6205_SLOT01OF02; angle=60.478 deg; width=14 deg; ribEndEnvelopeExtension=1.164 mm; cutterOverrunAfterRibEndEnvelope=0.25 mm; cutterEndStation=21.54865 mm; volumeRemoved=0.1061783846 cm^3; bodies=1; internal=True.
+---
+2026-12-16 08:45:08.437 pid=6912 thread=13 component=PackagingThread stage=vent-slot-02-create-plane
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: slot=2/2; startAngle=240.478 deg; centreAngle=233.478 deg; width=14 deg; ribEndEnvelopeExtension=1.164 mm; cutterOverrunAfterRibEndEnvelope=0.25 mm; cutterEndStation=21.54865 mm; internal=True.
+---
+2026-12-16 08:45:08.612 pid=6912 thread=13 component=PackagingThread stage=vent-slot-02-cut-operation
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: sweep=AddByAngle(0.2443461 rad); operation=kCutOperation; radialMin=2.091 cm; radialMax=2.325 cm; axialEnd=21.54865 mm; ribEndEnvelopeExtension=1.164 mm; endOverrun=0.25 mm.
+---
+2026-12-16 08:45:09.036 pid=6912 thread=13 component=PackagingThread stage=vent-slot-02-verified
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: Vent slot cut verified; name=HVPkgV_5F0D76F149_SLOT02OF02; angle=240.478 deg; width=14 deg; ribEndEnvelopeExtension=1.164 mm; cutterOverrunAfterRibEndEnvelope=0.25 mm; cutterEndStation=21.54865 mm; volumeRemoved=0.1061783846 cm^3; bodies=1; internal=True.
+---
+2026-12-16 08:45:09.037 pid=6912 thread=13 component=PackagingThread stage=vent-slot-cuts-complete
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: expectedCount=2; verifiedCutFeatures=2; requestedHand=RH; centres=53,47826086956502,233,47826086956502 deg.
+---
+2026-12-16 08:45:09.051 pid=6912 thread=13 component=PackagingThread stage=browser-folder-mapping-policy
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: family=CapNeck; threadIdOverridePresent=False; exposeHistoryForMapping=False; requireFolderMapping=True; createdObjects=29; mode=new-build-required-folder
+---
+2026-12-16 08:45:11.811 pid=6912 thread=13 component=PackagingThread stage=packaging-thread-metadata-attached
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: threadId=3b05243a9a514d73905a8a738a0fbf07; objectCount=29; family=CapNeck; schema=2.
+---
+2026-12-16 08:45:11.812 pid=6912 thread=13 component=PackagingThread stage=packaging-thread-folder-created
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: All packaging-thread construction features were assigned to folder: Резьба крышек/горловин — внутренняя · D46 мм · P3.45 мм · 1 заход · Правая (R); registeredObjects=29; browserFolderPerformance=Папка «Резьба крышек/горловин — внутренняя · D46 мм · P3.45 мм · 1 заход · Правая (R)»: объектов 29, узлов сгруппировано 22; TopNode 0 мс, поиск имени 1 мс, снимок дерева 18 мс, резервный поиск узлов 11 мс, создание + группировка 26 мс (batch BrowserNodes), резервные folder.Add 0 мс, BrowserNode папки 317 мс, SetEndOfPart 30 мс, Reorder 0 мс, всего 468 мс.
+---
+2026-12-16 08:45:11.819 pid=6912 thread=13 component=PackagingThread stage=commit-transaction
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: Final volume/body checks passed; coreCoils=1; runoutLofts=2; ventSlotCuts=2; clearanceReliefs=1; nativeChamfers=0; revolvedChamferCuts=1; terminalFaceHealCleanup=not-used; ventSlotCount=2; ventSlotWidthDeg=14; startRunout=0.134 mm; endRunout=0.134 mm; clearance=0.46 mm; positiveRibBothSides=True; transaction=Helivanta: резьба крышек/горловин (эксперимент) AE6A3110CA.
+---
+2026-12-16 08:45:13.794 pid=6912 thread=13 component=PackagingThread stage=runtime-assembly-fingerprint
+context: <no-document>
+detail: assemblyLocation=C:\Users\ALEX\AppData\Local\Helivanta\Helivanta.dll; assemblyName=Helivanta; assemblyVersion=2.8.721.0; assemblyLastWriteUtc=2026-12-16T06:41:32.7330115Z; browserMappingSignature=Application:app,PartDocument:doc,BrowserNode:anchorBeforeBuild,IList`1:created,Double:diameterMm,Double:pitchMm,Int32:starts,Boolean:rightHand,Boolean:internalThread,Boolean:exposeHistoryForMapping,Boolean:requireFolderMapping,String:folderNameLanguage
+---
+2026-12-16 08:45:14.451 pid=6912 thread=13 component=PackagingThread stage=packaging-surface-pick-interaction-started
+context: Деталь4
+detail: eventSource=InteractionEvents.SelectEvents;selectionFilter=kPartDefaultFilter;singleSelect=True;active=True
+---
+2026-12-16 08:45:14.464 pid=6912 thread=13 component=PackagingThread stage=packaging-selection-resolved
+context: {EE196EA2-43D0-7835-79D1-59BCF23C7347}
+detail: source=interaction-onselect-cache;selectionType=System.__ComObject
+---
+2026-12-16 08:45:14.921 pid=6912 thread=13 component=PackagingThread stage=packaging-surface-start-click-resolved
+context: Деталь4
+detail: source=graphics-view-ray-cylinder-intersection;selected=minimum-axial;axialStationMm=5;minimumAxialDistanceMm=5;maximumAxialDistanceMm=28.9625;toleranceMm=0.25;radialDistanceMm=23;cylinderRadiusMm=23;radialDeviationMm=0;radialToleranceMm=0.1;isExternal=False;axis=(0,0,1);face={EFD6DD2A-BC25-1FE7-9239-3F485CB6BD1E}
+---
+2026-12-16 08:45:15.320 pid=6912 thread=13 component=PackagingThread stage=packaging-surface-start-boundary-selected
+context: Деталь4
+detail: source=graphics-click;resolvedFromGraphicsPick=True;selected=minimum-axial;isExternal=False;supportFace={EFD6DD2A-BC25-1FE7-9239-3F485CB6BD1E};selectedEdgeComIdentity=1352865D5A0;minimumCandidateEdges=1;maximumCandidateEdges=1;requireFarLoop=False; matchingCylinderFaces=1; inspectedBoundaryEdges=2; startTerminalEdges=1; endTerminalEdges=1; startSamples=257; endSamples=257; startMaxAngularGapDeg=1.406; endMaxAngularGapDeg=1.406; cylindricalPartitionEdges=0; rejectedEdges=0; maxPartitionRadialDeviationCm=4.440892098500626E-16; radiusToleranceCm=0.005; axialToleranceCm=0.002; completeStartLoop=True; completeEndLoop=True; requireStartLoop=True; requireFarLoop=False
+---
+2026-12-16 08:45:15.321 pid=6912 thread=13 component=PackagingThread stage=resolve-edge-cylinder
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: Resolving cylindrical face adjacent to selected circular edge.
+---
+2026-12-16 08:45:15.328 pid=6912 thread=13 component=PackagingThread stage=resolve-thread-type
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: face.IsParamReversed=False; autoDetectedType=internal-positive-rib; suppliedType=internal-positive-rib.
+---
+2026-12-16 08:45:16.518 pid=6912 thread=13 component=PackagingThread stage=existing-thread-overlap-metadata-scan
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: groupsLoaded=1; sameCylinderCandidates=1; matchingIntervalsReadable=1; diagnosticRecordsLogged=1; candidates=id=3b05243a9a514d73905a8a738a0fbf07;family=CapNeck;body=Твердое тело1;radiusMm=23;center=(0,0,6);axis=(-0,-0,-1);targetLengthMm=60;sameCylinder=True;intervalReadable=True;intervalMm=37.413..57.413; storedOffsetMm=2.588; storedLengthMm=20; D=46; P=3.45
+---
+2026-12-16 08:45:16.520 pid=6912 thread=13 component=PackagingThread stage=existing-thread-overlap-preflight
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: status=Clear; proposedOffsetMm=2.588; requestedLengthMm=20; proposedFaceSpanMm=33.963; conflictingThreadId=; overlapLengthMm=0; detail=No persisted Helivanta thread interval overlaps the proposed interval.
+---
+2026-12-16 08:45:16.864 pid=6912 thread=13 component=PackagingThread stage=packaging-terminal-loop-validation-passed
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: selected=minimum-axial; requireFarLoop=False; matchingCylinderFaces=1; inspectedBoundaryEdges=2; startTerminalEdges=1; endTerminalEdges=1; startSamples=257; endSamples=257; startMaxAngularGapDeg=1.406; endMaxAngularGapDeg=1.406; cylindricalPartitionEdges=0; rejectedEdges=0; maxPartitionRadialDeviationCm=4.440892098500626E-16; radiusToleranceCm=0.005; axialToleranceCm=0.002; completeStartLoop=True; completeEndLoop=True; requireStartLoop=True; requireFarLoop=False
+---
+2026-12-16 08:45:16.865 pid=6912 thread=13 component=PackagingThread stage=runout-policy-resolved
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: autoDetectedType=internal-positive-rib; maxRunoutAngle=14 deg; effectiveRunoutAngle=14 deg; targetRunoutTurnFraction=0.038889; effectiveRunoutTurnFraction=0.038889; lead=3.45 mm; startRunout=0.134 mm; endRunout=0.134 mm; coreLength=19.732 mm; coreTurns=5.719324; terminalCrestFactor=0.067; minTerminalDepth=0.2 mm.
+---
+2026-12-16 08:45:16.866 pid=6912 thread=13 component=PackagingThread stage=mating-profile-dimensions
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: D-reference=46mm; H=2.3mm; C-total-diametral=0.46mm; radial-half-clearance=0.23mm; external-crest=46mm; external-root/valley=41.4mm; internal-root/valley=46.46mm; internal-crest=41.86mm; outer-clearance=0.46mm; inner-clearance=0.46mm; profile=PCO-1881-Detail-B; loadFlank=20deg; rampFlank=10deg; rootFilletR=0.5mm; crestFilletR=0.4mm.
+---
+2026-12-16 08:45:16.868 pid=6912 thread=13 component=PackagingThread stage=build-begin
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: edgeIsLow=True; edgeAxial=0 cm; minAxial=0 cm; maxAxial=3.39625 cm; radius=2.323 cm; profileWidth=0.276 cm; totalLength=2 cm; startRunout=0.134 mm; endRunout=0.134 mm; coreLength=19.732 mm; coreRevolutions=5.719324; phaseCount=1; internal=True
+---
+2026-12-16 08:45:16.892 pid=6912 thread=13 component=PackagingThread stage=build-update-suppression
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: SkipAllDocumentUpdates/SilentOperation/ScreenUpdating raised for the whole BuildCore transaction; applied=False.
+---
+2026-12-16 08:45:16.895 pid=6912 thread=13 component=PackagingThread stage=clearance-relief-begin
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: type=internal-bore-expand; originalRadius=23mm; compensatedRadius=23.23mm; radialRange=23..23.23mm; axialRange=-2.8375..23.45mm; frontEdgeStation=-2.5875mm; threadEndStation=20mm; transitionAnchor=internal-existing-overrun-boundaries.
+---
+2026-12-16 08:45:17.292 pid=6912 thread=13 component=PackagingThread stage=clearance-relief-profile-ready
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: radialMin=23mm; radialMax=23.23mm; start=-2.8375mm; end=23.45mm; transitionRadius=0.23mm; contourSegments=18; connectedSketchPointLoop=true; profile=8-segment-quarter-circle-polyline.
+---
+2026-12-16 08:45:17.472 pid=6912 thread=13 component=PackagingThread stage=clearance-relief-verified
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: Feature=HVPkg_ClearanceRelief_7D34EE8075; removedVolume=0.8680708432cm^3; bodies=1; health=kUpToDateHealth.
+---
+2026-12-16 08:45:17.474 pid=6912 thread=13 component=PackagingThread stage=vent-slot-endpoint-aware-input
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: requestedHand=RH; edgeIsLow=True; buildDirection=(0,0,1); requestedCount=2; width=14 deg; endpointPhases=0,286,95652173913004 deg.
+---
+2026-12-16 08:45:17.475 pid=6912 thread=13 component=PackagingThread stage=vent-slot-endpoint-aware-layout
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: centres=53,47826086956502,233,47826086956502 deg; spacing=180 deg; endpointPhases=0,286,95652173913004 deg; equal spacing verified; minimum quarter-clear-sector endpoint margin enforced.
+---
+2026-12-16 08:45:17.476 pid=6912 thread=13 component=PackagingThread stage=resolve-handedness
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: requestedHand=RH; edgeIsLow=True; buildDirectionReversed=False; radialFrameReversed=False; buildDirection=(0,0,1); radial=(1,0,0); profilePlaneNormal=(0,-1,0); ClockwiseRotation=False; helixPhaseSign=1; internal=True
+---
+2026-12-16 08:45:17.477 pid=6912 thread=13 component=PackagingThread stage=start-1-create-plane
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: basePhase=0 deg; coreStartPhase=14 deg; startRunout=0.134 mm; internal=True; ClockwiseRotation=False
+---
+2026-12-16 08:45:17.770 pid=6912 thread=13 component=PackagingThread stage=pco-bell-profile
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: profileHeight=2.3mm; rootEmbed=0.46mm; baseWidth=2.76mm; crownLand=0.132mm; rootFillet=0.5mm; crestFillet=0.4mm; radiusScale=1; rootTangencyAtStock=true; undercutRoot=false
+---
+2026-12-16 08:45:17.771 pid=6912 thread=13 component=PackagingThread stage=start-1-coil-operation
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: basePhase=0 deg; coreStartPhase=14 deg; width=2.76 mm; H=2.3 mm; embed=0.46 mm; lead=3.45 mm; coreTurns=5.719; internal=True; operation=join-positive-rib; rootFillet=0.5mm; crestFillet=0.4mm; ClockwiseRotation=False
+---
+2026-12-16 08:45:17.931 pid=6912 thread=13 component=PackagingThread stage=start-1-assign-feature-name-success
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: Assigned unique Inventor-safe feature name: HVPkg_E63DA933B4D5_S1of1_P0deg
+---
+2026-12-16 08:45:17.990 pid=6912 thread=13 component=PackagingThread stage=start-1-verified
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: Core Coil updated; health/volume/body count checks passed.
+---
+2026-12-16 08:45:17.993 pid=6912 thread=13 component=PackagingThread stage=start-1-runout-begin
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: length=0.134 mm; sections=3; startPhase=0 deg; handSign=1; internal=True; operation=join-positive-rib; profile=PCO-1881-Detail-B; loadFlank=20deg; rampFlank=10deg; rootFilletR=0.5mm; crestFilletR=0.4mm; terminalCrestFactor=0.067; minTerminalDepth=0.2 mm; sectionOrder=full-depth/core-junction-first; shallow-terminal-last; reverseStartStations=True.
+---
+2026-12-16 08:45:18.269 pid=6912 thread=13 component=PackagingThread stage=start-1-runout-section
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: section=1/3; t=0; station=0.134 mm; crestFactor=1; widthFactor=1; rootFactor=1; phase=14 deg
+---
+2026-12-16 08:45:18.558 pid=6912 thread=13 component=PackagingThread stage=start-1-runout-section
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: section=2/3; t=0.5; station=0.067 mm; crestFactor=0.5335; widthFactor=0.7708; rootFactor=0.55; phase=7 deg
+---
+2026-12-16 08:45:18.862 pid=6912 thread=13 component=PackagingThread stage=start-1-runout-section
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: section=3/3; t=1; station=0 mm; crestFactor=0.067; widthFactor=0.3699; rootFactor=0.1; phase=0 deg
+---
+2026-12-16 08:45:19.042 pid=6912 thread=13 component=PackagingThread stage=start-1-runout-baseline-recomputed
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: Pre-Loft witness baseline captured after explicit document recompute; volumeBefore=30.778070427238; bodiesBefore=1; bodyFaceCountBefore=162; restoreUpdateSuppression=False.
+---
+2026-12-16 08:45:19.744 pid=6912 thread=13 component=PackagingThread stage=start-1-runout-verified
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: Loft verified by feature B-rep; operation=join-positive-rib; featureName=HVPkg_679BE64AF3DC_S1of1_P0deg; sectionCount=3; loftFaceCount=10; bodyFaceCountBefore=162; bodyFaceCountAfter=171; volumeDelta=0.0077444128 cm^3 (diagnostic only); bodyCount=1; terminalCrestFactor=0.067; internal=True.
+---
+2026-12-16 08:45:19.745 pid=6912 thread=13 component=PackagingThread stage=end-1-runout-begin
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: length=0.134 mm; sections=3; startPhase=0 deg; handSign=1; internal=True; operation=join-positive-rib; profile=PCO-1881-Detail-B; loadFlank=20deg; rampFlank=10deg; rootFilletR=0.5mm; crestFilletR=0.4mm; terminalCrestFactor=0.067; minTerminalDepth=0.2 mm; sectionOrder=full-depth/core-junction-first; shallow-terminal-last; reverseStartStations=False.
+---
+2026-12-16 08:45:20.232 pid=6912 thread=13 component=PackagingThread stage=end-1-runout-section
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: section=1/3; t=0; station=19.866 mm; crestFactor=1; widthFactor=1; rootFactor=1; phase=2072.957 deg
+---
+2026-12-16 08:45:20.717 pid=6912 thread=13 component=PackagingThread stage=end-1-runout-section
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: section=2/3; t=0.5; station=19.933 mm; crestFactor=0.5335; widthFactor=0.7708; rootFactor=0.55; phase=2079.957 deg
+---
+2026-12-16 08:45:21.295 pid=6912 thread=13 component=PackagingThread stage=end-1-runout-section
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: section=3/3; t=1; station=20 mm; crestFactor=0.067; widthFactor=0.3699; rootFactor=0.1; phase=2086.957 deg
+---
+2026-12-16 08:45:21.335 pid=6912 thread=13 component=PackagingThread stage=end-1-runout-baseline-recomputed
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: Pre-Loft witness baseline captured after explicit document recompute; volumeBefore=30.785814839993; bodiesBefore=1; bodyFaceCountBefore=171; restoreUpdateSuppression=False.
+---
+2026-12-16 08:45:21.594 pid=6912 thread=13 component=PackagingThread stage=end-1-runout-verified
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: Loft verified by feature B-rep; operation=join-positive-rib; featureName=HVPkg_AB33191067D1_S1of1_P0deg; sectionCount=3; loftFaceCount=10; bodyFaceCountBefore=171; bodyFaceCountAfter=180; volumeDelta=0.007755133 cm^3 (diagnostic only); bodyCount=1; terminalCrestFactor=0.067; internal=True.
+---
+2026-12-16 08:45:21.596 pid=6912 thread=13 component=PackagingThread stage=packaging-thread-chamfer-anchor-resolved
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: type=internal-existing; mode=1; targetRadius=23.23mm; startStation=-2.5875mm; endStation=31.375mm; frontEdgeStation=-2.5875mm; threadEndStation=20mm; originalRadius=23mm; clearance=0.46mm.
+---
+2026-12-16 08:45:22.133 pid=6912 thread=13 component=PackagingThread stage=packaging-thread-chamfer-created
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: method=revolved-internal-45-degree-countersink; end=start; requestedDistance=1 mm; boreRadius=23.23 mm; mouthRadius=24.23 mm; coneSlope=1; internal-rib-trim=allowed; health=kUpToDateHealth.
+---
+2026-12-16 08:45:22.134 pid=6912 thread=13 component=PackagingThread stage=vent-slot-rib-end-envelope-resolved
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: slot=1/2; method=analytic-end-runout-section-envelope; endRunoutLength=0.134 mm; sectionCount=3; halfWidth=1.38 mm; terminalCrestFactor=0.067; envelopeSamples=257; axialEnvelopeExtension=1.164 mm; envelopeSafety=0.05 mm; pointInSolidProbes=0.
+---
+2026-12-16 08:45:22.135 pid=6912 thread=13 component=PackagingThread stage=vent-slot-rib-end-envelope-resolved
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: slot=2/2; method=analytic-end-runout-section-envelope; endRunoutLength=0.134 mm; sectionCount=3; halfWidth=1.38 mm; terminalCrestFactor=0.067; envelopeSamples=257; axialEnvelopeExtension=1.164 mm; envelopeSafety=0.05 mm; pointInSolidProbes=0.
+---
+2026-12-16 08:45:22.137 pid=6912 thread=13 component=PackagingThread stage=vent-slot-overrun-resolved
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: spanMode=measured-rib-end-per-slot; startOverrun=2.838 mm; selected-edge inset=2.588 mm; end-boundary safety inset=0.02 mm; end-runout included=0.134 mm; per-slot geometric rib-end envelope extensions mm=[1.164,1.164]; per-slot cutter overrun mm=[0.25,0.25]; planned remaining cylinder=11.241 mm; base axial end=20.134167 mm; per-slot cutter ends mm=[21.549,21.549].
+---
+2026-12-16 08:45:22.138 pid=6912 thread=13 component=PackagingThread stage=vent-slots-begin
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: count=2; width=14 deg; spacing=180 deg; sweepRadians=0.2443461; internal=True; positiveRibCut=true; radialRange=2.091..2.325 cm; baseAxialRange=-0.28375..2.013417 cm; perSlotEndExtensionsMm=[1.164,1.164]; perSlotEndOverrunsMm=[0.25,0.25]; radialOvercut=0.02 mm; startOverrun=2.838 mm; zeroEndOverrunAllowed=true.
+---
+2026-12-16 08:45:22.141 pid=6912 thread=13 component=PackagingThread stage=vent-slot-01-create-plane
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: slot=1/2; startAngle=60.478 deg; centreAngle=53.478 deg; width=14 deg; ribEndEnvelopeExtension=1.164 mm; cutterOverrunAfterRibEndEnvelope=0.25 mm; cutterEndStation=21.54865 mm; internal=True.
+---
+2026-12-16 08:45:22.420 pid=6912 thread=13 component=PackagingThread stage=vent-slot-01-cut-operation
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: sweep=AddByAngle(0.2443461 rad); operation=kCutOperation; radialMin=2.091 cm; radialMax=2.325 cm; axialEnd=21.54865 mm; ribEndEnvelopeExtension=1.164 mm; endOverrun=0.25 mm.
+---
+2026-12-16 08:45:22.818 pid=6912 thread=13 component=PackagingThread stage=vent-slot-01-verified
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: Vent slot cut verified; name=HVPkgV_23CA18AFDB_SLOT01OF02; angle=60.478 deg; width=14 deg; ribEndEnvelopeExtension=1.164 mm; cutterOverrunAfterRibEndEnvelope=0.25 mm; cutterEndStation=21.54865 mm; volumeRemoved=0.1061783846 cm^3; bodies=1; internal=True.
+---
+2026-12-16 08:45:22.822 pid=6912 thread=13 component=PackagingThread stage=vent-slot-02-create-plane
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: slot=2/2; startAngle=240.478 deg; centreAngle=233.478 deg; width=14 deg; ribEndEnvelopeExtension=1.164 mm; cutterOverrunAfterRibEndEnvelope=0.25 mm; cutterEndStation=21.54865 mm; internal=True.
+---
+2026-12-16 08:45:23.160 pid=6912 thread=13 component=PackagingThread stage=vent-slot-02-cut-operation
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: sweep=AddByAngle(0.2443461 rad); operation=kCutOperation; radialMin=2.091 cm; radialMax=2.325 cm; axialEnd=21.54865 mm; ribEndEnvelopeExtension=1.164 mm; endOverrun=0.25 mm.
+---
+2026-12-16 08:45:23.587 pid=6912 thread=13 component=PackagingThread stage=vent-slot-02-verified
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: Vent slot cut verified; name=HVPkgV_558DFDC08E_SLOT02OF02; angle=240.478 deg; width=14 deg; ribEndEnvelopeExtension=1.164 mm; cutterOverrunAfterRibEndEnvelope=0.25 mm; cutterEndStation=21.54865 mm; volumeRemoved=0.1061783846 cm^3; bodies=1; internal=True.
+---
+2026-12-16 08:45:23.588 pid=6912 thread=13 component=PackagingThread stage=vent-slot-cuts-complete
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: expectedCount=2; verifiedCutFeatures=2; requestedHand=RH; centres=53,47826086956502,233,47826086956502 deg.
+---
+2026-12-16 08:45:23.612 pid=6912 thread=13 component=PackagingThread stage=browser-folder-mapping-policy
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: family=CapNeck; threadIdOverridePresent=False; exposeHistoryForMapping=False; requireFolderMapping=True; createdObjects=29; mode=new-build-required-folder
+---
+2026-12-16 08:45:26.821 pid=6912 thread=13 component=PackagingThread stage=packaging-thread-metadata-attached
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: threadId=aaabe3d8e3a6410dbca7851f41e0ca33; objectCount=29; family=CapNeck; schema=2.
+---
+2026-12-16 08:45:26.822 pid=6912 thread=13 component=PackagingThread stage=packaging-thread-folder-created
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: All packaging-thread construction features were assigned to folder: Резьба крышек/горловин — внутренняя · D46 мм · P3.45 мм · 1 заход · Правая (R); registeredObjects=29; browserFolderPerformance=Папка «Резьба крышек/горловин — внутренняя · D46 мм · P3.45 мм · 1 заход · Правая (R) #2»: объектов 29, узлов сгруппировано 22; TopNode 0 мс, поиск имени 6 мс, снимок дерева 30 мс, резервный поиск узлов 15 мс, создание + группировка 54 мс (batch BrowserNodes), резервные folder.Add 0 мс, BrowserNode папки 1 мс, SetEndOfPart 40 мс, Reorder 0 мс, всего 228 мс.
+---
+2026-12-16 08:45:26.824 pid=6912 thread=13 component=PackagingThread stage=commit-transaction
+context: selectedEdge=provided; browserFolderLanguage=ru; axialLength=20 mm; type=internal-positive-rib; smoothStart=True; smoothEnd=True; ventSlots=True; ventSlotCount=2; ventSlotWidthDeg=14; chamferMode=1; chamferMm=1; D=46 mm; P=3.45 mm; starts=1; lead=3.45 mm; H=2.3 mm; embed=0.46 mm; wall=3 mm; RH=True
+detail: Final volume/body checks passed; coreCoils=1; runoutLofts=2; ventSlotCuts=2; clearanceReliefs=1; nativeChamfers=0; revolvedChamferCuts=1; terminalFaceHealCleanup=not-used; ventSlotCount=2; ventSlotWidthDeg=14; startRunout=0.134 mm; endRunout=0.134 mm; clearance=0.46 mm; positiveRibBothSides=True; transaction=Helivanta: резьба крышек/горловин (эксперимент) 73E65DA80E.
+---

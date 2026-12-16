@@ -1,0 +1,25 @@
+{
+  "SchemaVersion": 2,
+  "Mode": "FAILED_CASES_ONLY",
+  "SelectionSource": "runner-provided explicit/profile CaseNames from runtime-audit-probe-options.json",
+  "BaselineReportPath": null,
+  "BaselineVersion": "",
+  "BaselineRunId": "",
+  "BaselineFailureCount": 0,
+  "RegressionControlCaseCount": 0,
+  "MatrixCaseCount": 0,
+  "NonMatrixCaseCount": 6,
+  "SelectedCaseCount": 6,
+  "CaseNames": [
+    "BUILD-PERFORMANCE-ACCUMULATION-0-10-20",
+    "CAPNECK-OPPOSITE-ENDS-SAME-SURFACE-INTERNAL-RIB",
+    "STANDARD-INTERNAL-GOST-TRAPEZOIDAL-BUILD-EDIT-UNDO",
+    "STANDARD-INTERNAL-GOST-TRAPEZOIDAL-P2Z2-RUNOUT-DIAGNOSTIC",
+    "STANDARD-INTERNAL-GOST-TRAPEZOIDAL-P2Z3-RUNOUT-DIAGNOSTIC",
+    "TAPERED-SURFACE-PICK-AFTER-PRIOR-THREAD-PARTITION"
+  ],
+  "RegressionControlCaseNames": [],
+  "FailedNonMatrixCaseNames": [],
+  "ExcludedPreviouslyPassingCases": null,
+  "Note": "The selected case IDs came from the self-contained runner profile or explicit CaseNames argument. No previous runtime-audit.json or machine-specific run folder was read. Only those exact case IDs were invoked."
+}
