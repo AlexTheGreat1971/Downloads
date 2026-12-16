@@ -1,0 +1,84 @@
+[Helivanta.DiagnosticMessage] 2026-12-16T11:00:07.7731825Z
+Context: ThreadBuilder.simple-cylinder-fast-path-proof
+selectionMode=CircularEdge; simpleCylindricalFastPath=True; proof=[proof=simple-axisymmetric-cylinder-with-two-axial-planar-caps;startStationCm=-0;endStationCm=4.5;targetLengthCm=4.5;start=[stationCm=-0;planeStationCm=0;axisAlignment=1;circleRadiusCm=1];end=[stationCm=4.5;planeStationCm=4.5;axisAlignment=1;circleRadiusCm=1];base=[selectionMode=CircularEdge; circularEdges=2; axialSeamEdges=0; unsupportedEdges=0; radiusToleranceCm=0.005; axialToleranceCm=0.002]]
+---
+[Helivanta.DiagnosticMessage] 2026-12-16T11:00:07.7783989Z
+Context: ThreadBuilder.surface-boundary-trim-surfaces-assessed
+simple-axisymmetric-axial-plane-fast-path;proof=simple-axisymmetric-cylinder-with-two-axial-planar-caps;startStationCm=-0;endStationCm=4.5;targetLengthCm=4.5;start=[stationCm=-0;planeStationCm=0;axisAlignment=1;circleRadiusCm=1];end=[stationCm=4.5;planeStationCm=4.5;axisAlignment=1;circleRadiusCm=1];base=[selectionMode=CircularEdge; circularEdges=2; axialSeamEdges=0; unsupportedEdges=0; radiusToleranceCm=0.005; axialToleranceCm=0.002]; surfaceType=kCylinderSurface; axialLengthMm=45; fullLength=False; materialAddRingExpected=True; simpleCylindricalFastPath=True; selectionMode=CircularEdge; startFromMaxAxial=False; simpleAxialRingClip=[-0,4.5]cm; trimSolidSkipped=True; planeGridSkipped=True
+---
+[Helivanta.DiagnosticMessage] 2026-12-16T11:00:07.9199128Z
+Context: ThreadBuilder.surface-boundary-ring-created
+feature=Резьба: приведение диаметра; operation=kJoinOperation; clipJoin=False; trimNotRequiredByExactDisjointness=True; trimSurfaceCount=0; startMm=0.957; endMm=15; rLowMm=9; rHighMm=10.2
+---
+[Helivanta.DiagnosticMessage] 2026-12-16T11:00:08.1322014Z
+Context: ThreadBuilder.coil-orientation
+selectionMode=CircularEdge; startFromMaxAxial=False; nativeDirectionReversed=True; reverseSurfaceStartHand=True; rightHand=True; clockwiseRotation=False; heightCm=1.3; leadCm=0.4; revolutions=3.25; profileSegments=8
+---
+[Helivanta.DiagnosticMessage] 2026-12-16T11:00:08.1403243Z
+Context: ThreadBuilder.coil-add-input
+stage=main-thread-start=minimum;operation=kCutOperation;leadCm=0.4;revolutions=3.25;heightCm=1.3;clockwiseRotation=False;taperAngleRad=0;profileClrType=System.__ComObject;axisStart2d=(0,0);axisEnd2d=(0,1.2999999999999998);axisLengthCm=1.2999999999999998
+---
+[Helivanta.DiagnosticMessage] 2026-12-16T11:00:08.3136029Z
+Context: ThreadBuilder.coil-health-after-update
+stage=main-thread-start=minimum;healthStatus=kUpToDateHealth;axisReversedFallbackAllowed=False;radialFrameReversed=True;coilFeatureCount=1
+---
+[Helivanta.DiagnosticMessage] 2026-12-16T11:00:08.5116900Z
+Context: ThreadBuilder.coil-orientation
+selectionMode=CircularEdge; startFromMaxAxial=False; nativeDirectionReversed=True; reverseSurfaceStartHand=True; rightHand=True; clockwiseRotation=False; heightCm=1.1; leadCm=0.4; revolutions=2.75; profileSegments=8
+---
+[Helivanta.DiagnosticMessage] 2026-12-16T11:00:08.5161820Z
+Context: ThreadBuilder.coil-add-input
+stage=main-thread-start=minimum;operation=kCutOperation;leadCm=0.4;revolutions=2.75;heightCm=1.1;clockwiseRotation=False;taperAngleRad=0;profileClrType=System.__ComObject;axisStart2d=(0,0);axisEnd2d=(0,1.1);axisLengthCm=1.1
+---
+[Helivanta.DiagnosticMessage] 2026-12-16T11:00:08.6748208Z
+Context: ThreadBuilder.coil-health-after-update
+stage=main-thread-start=minimum;healthStatus=kUpToDateHealth;axisReversedFallbackAllowed=False;radialFrameReversed=True;coilFeatureCount=2
+---
+[Helivanta.DiagnosticMessage] 2026-12-16T11:00:13.5885393Z
+Context: ThreadBuilder.runout-segment-unhealthy-removed
+feature=Резьба: плавный сбег в начале 1/2; segment=1/2; healthStatus=kDriverLostHealth; factor=0.25; segHeightCm=0.10000000000000003; revs=0.25000000000000006; healthBeforeUpdate=kDriverLostHealth; updateMs=10; profilePieces=8
+---
+[Helivanta.DiagnosticMessage] 2026-12-16T11:00:14.3506737Z
+Context: ThreadBuilder.runout-segment-unhealthy-removed
+feature=Резьба: плавный сбег в начале 1/2; segment=2/2; healthStatus=kDriverLostHealth; factor=0.75; segHeightCm=0.09999999999999998; revs=0.24999999999999994; healthBeforeUpdate=kDriverLostHealth; updateMs=9; profilePieces=8
+---
+[Helivanta.UIException] 2026-12-16T11:00:14.4786012Z
+Context: ThreadBuilder.GetUserFacingError.UnclassifiedException
+System.InvalidOperationException: Не удалось построить полный резервный сбег: здоровых сегментов 0 из 2 (запланировано 2). Основная операция должна быть отменена, чтобы не оставить резьбу без сбега. Контекст: feature=Резьба: плавный сбег в начале 1/2; zFromCm=0.2; zToCm=0.4; heightCm=0.2; pitchCm=0.2; starts=2; leadCm=0.4; runoutRevolutions=0.5; depthCm=0.125; segmentsPlanned=2; attempted=2; healthy=0; unhealthy=2; profilePieces=8. Сегменты: segment=1/2; zFromCm=0.2; zToCm=0.30000000000000004; factor=0.25; depthCm=0.125; leadCm=0.4; revs=0.25000000000000006; profilePieces=8; coilAddMs=67; updateMs=10; healthBeforeUpdate=kDriverLostHealth; healthAfterUpdate=kDriverLostHealth; healthStatusValue=11780; healthReadFailure=<none>; coilName=Резьба: плавный сбег в начале 1/2 · 1/2; operation=kCutOperation; clockwiseRotation=False; coilTaperAngleRad=0; geometry;axisStartCm=(0,0,4.3);axisEndCm=(0,0,4.2);axisUnit=(-0,-0,-1);radialUnit=(-1,0,0);midDepthCm=0.03125;midRadiusCm=0.93125;sketchLines=9;sketchArcs=0;profilePieces=8;profilePieceGeometry=piece=1;kind=line;P0=(-0.09920000000000001,-0.020000000000000004);Pm=<none>;P1=(0.09920000000000001,-0.020000000000000004) || piece=2;kind=line;P0=(0.09920000000000001,-0.020000000000000004);Pm=<none>;P1=(0.09920000000000001,0) || piece=3;kind=line;P0=(0.09920000000000001,0);Pm=<none>;P1=(0.06339700000000001,0) || piece=4;kind=line;P0=(0.06339700000000001,0);Pm=<none>;P1=(0.029903350946109672,0.125) || piece=5;kind=line;P0=(0.029903350946109672,0.125);Pm=<none>;P1=(-0.029903350946109672,0.125) || piece=6;kind=line;P0=(-0.029903350946109672,0.125);Pm=<none>;P1=(-0.06339700000000001,0) || piece=7;kind=line;P0=(-0.06339700000000001,0);Pm=<none>;P1=(-0.09920000000000001,0) || piece=8;kind=line;P0=(-0.09920000000000001,0);Pm=<none>;P1=(-0.09920000000000001,-0.020000000000000004) || segment=2/2; zFromCm=0.30000000000000004; zToCm=0.4; factor=0.75; depthCm=0.125; leadCm=0.4; revs=0.24999999999999994; profilePieces=8; coilAddMs=70; updateMs=9; healthBeforeUpdate=kDriverLostHealth; healthAfterUpdate=kDriverLostHealth; healthStatusValue=11780; healthReadFailure=<none>; coilName=Резьба: плавный сбег в начале 1/2 · 2/2; operation=kCutOperation; clockwiseRotation=False; coilTaperAngleRad=0; geometry;axisStartCm=(0,0,4.2);axisEndCm=(0,0,4.1000000000000005);axisUnit=(-0,-0,-1);radialUnit=(3.8285686989269494E-16,1,0);midDepthCm=0.09375;midRadiusCm=0.99375;sketchLines=9;sketchArcs=0;profilePieces=8;profilePieceGeometry=piece=1;kind=line;P0=(-0.09920000000000001,-0.020000000000000004);Pm=<none>;P1=(0.09920000000000001,-0.020000000000000004) || piece=2;kind=line;P0=(0.09920000000000001,-0.020000000000000004);Pm=<none>;P1=(0.09920000000000001,0) || piece=3;kind=line;P0=(0.09920000000000001,0);Pm=<none>;P1=(0.06339700000000001,0) || piece=4;kind=line;P0=(0.06339700000000001,0);Pm=<none>;P1=(0.029903350946109672,0.125) || piece=5;kind=line;P0=(0.029903350946109672,0.125);Pm=<none>;P1=(-0.029903350946109672,0.125) || piece=6;kind=line;P0=(-0.029903350946109672,0.125);Pm=<none>;P1=(-0.06339700000000001,0) || piece=7;kind=line;P0=(-0.06339700000000001,0);Pm=<none>;P1=(-0.09920000000000001,0) || piece=8;kind=line;P0=(-0.09920000000000001,0);Pm=<none>;P1=(-0.09920000000000001,-0.020000000000000004)
+   at ThreadPro.ThreadBuilder.<>c__DisplayClass144_10.<BuildAfterWallThicknessValidation>g__AddSegmentedRunoutCoil|59(String featureName, Double zFrom, Double zTo, Double phaseOrigin, Boolean shallowerAtEnd)
+   at ThreadPro.ThreadBuilder.<>c__DisplayClass144_10.<BuildAfterWallThicknessValidation>g__AddRunout|60(String featureName, Double zFrom, Double zTo, Double phaseOrigin, Boolean shallowerAtEnd)
+   at ThreadPro.ThreadBuilder.BuildAfterWallThicknessValidation(Application app, ThreadTarget t, ThreadParams p, Boolean ownTransaction, String threadIdOverride)
+   at ThreadPro.ThreadBuilder.BuildAll(Application app, IList`1 targets, ThreadParams p)
+---
+[Helivanta.DiagnosticMessage] 2026-12-16T11:00:18.1740653Z
+Context: ThreadBuilder.coil-orientation
+selectionMode=CircularEdge; startFromMaxAxial=False; nativeDirectionReversed=True; reverseSurfaceStartHand=True; rightHand=True; clockwiseRotation=False; heightCm=1.5; leadCm=0.6000000000000001; revolutions=2.4999999999999996; profileSegments=8
+---
+[Helivanta.DiagnosticMessage] 2026-12-16T11:00:18.1805684Z
+Context: ThreadBuilder.coil-add-input
+stage=main-thread-start=minimum;operation=kCutOperation;leadCm=0.6000000000000001;revolutions=2.4999999999999996;heightCm=1.5;clockwiseRotation=False;taperAngleRad=0;profileClrType=System.__ComObject;axisStart2d=(0,0);axisEnd2d=(0,1.5);axisLengthCm=1.5
+---
+[Helivanta.DiagnosticMessage] 2026-12-16T11:00:19.1598454Z
+Context: ThreadBuilder.coil-orientation
+selectionMode=CircularEdge; startFromMaxAxial=False; nativeDirectionReversed=True; reverseSurfaceStartHand=True; rightHand=True; clockwiseRotation=False; heightCm=1.3; leadCm=0.6000000000000001; revolutions=2.1666666666666665; profileSegments=8
+---
+[Helivanta.DiagnosticMessage] 2026-12-16T11:00:19.1647108Z
+Context: ThreadBuilder.coil-add-input
+stage=main-thread-start=minimum;operation=kCutOperation;leadCm=0.6000000000000001;revolutions=2.1666666666666665;heightCm=1.3;clockwiseRotation=False;taperAngleRad=0;profileClrType=System.__ComObject;axisStart2d=(0,0);axisEnd2d=(0,1.2999999999999998);axisLengthCm=1.2999999999999998
+---
+[Helivanta.DiagnosticMessage] 2026-12-16T11:00:19.5032574Z
+Context: ThreadBuilder.coil-orientation
+selectionMode=CircularEdge; startFromMaxAxial=False; nativeDirectionReversed=True; reverseSurfaceStartHand=True; rightHand=True; clockwiseRotation=False; heightCm=1.1; leadCm=0.6000000000000001; revolutions=1.8333333333333333; profileSegments=8
+---
+[Helivanta.DiagnosticMessage] 2026-12-16T11:00:19.5076683Z
+Context: ThreadBuilder.coil-add-input
+stage=main-thread-start=minimum;operation=kCutOperation;leadCm=0.6000000000000001;revolutions=1.8333333333333333;heightCm=1.1;clockwiseRotation=False;taperAngleRad=0;profileClrType=System.__ComObject;axisStart2d=(0,0);axisEnd2d=(0,1.1);axisLengthCm=1.1
+---
+[Helivanta.DiagnosticMessage] 2026-12-16T11:00:19.6489475Z
+Context: ThreadBuilder.coil-health-after-update
+stage=main-thread-start=minimum;healthStatus=kUpToDateHealth;axisReversedFallbackAllowed=False;radialFrameReversed=True;coilFeatureCount=3
+---
+[Helivanta.DiagnosticMessage] 2026-12-16T11:00:29.9836260Z
+Context: ThreadBuilder.Metadata.SourceTargetPreserved
+selectionMode=CircularEdge; sourceRadiusCm=1; workingRadiusCm=1; sourceLengthCm=4.5; sourceFramePreserved=true
+---
