@@ -1,0 +1,31 @@
+﻿Helivanta Inventor Runtime Audit Runner (FOCUSED mode)
+Started: 2026-12-16 14:11:49.418
+Project: C:\1\Helivanta-2.8.729
+Output: C:\1\Helivanta-2.8.729\test-results\inventor-runtime-audit\run-failed-20261216-141149-362
+AddInId: {4236F7ED-BF4D-497A-A1E9-14DFBED9B0D6}
+PowerShell: 5.1.19041.6456
+Apartment: STA
+ComBindingMode: raw IDispatch::GetIDsOfNames/Invoke (no ITypeInfo lookup)
+AuditMode: FAILED_CASES_ONLY
+SelectionSource: self-contained profile: C:\1\Helivanta-2.8.729\tools\runtime-audit-profiles\gosttr-runout-diagnostic.json
+ProfileName: GOST-TR-RUNOUT-TERMINAL-DEPTH-FINE-BRACKET
+SelectedCaseCount: 9
+SelectedCaseNames: STANDARD-INTERNAL-GOST-TRAPEZOIDAL-P2Z2-RUNOUT-DIAGNOSTIC, STANDARD-INTERNAL-GOST-TRAPEZOIDAL-P2Z3-RUNOUT-DIAGNOSTIC, STANDARD-INTERNAL-GOST-TRAPEZOIDAL-P2Z2-RUNOUT-TERMINAL-0P55PCT, STANDARD-INTERNAL-GOST-TRAPEZOIDAL-P2Z2-RUNOUT-TERMINAL-0P6PCT, STANDARD-INTERNAL-GOST-TRAPEZOIDAL-P2Z2-RUNOUT-TERMINAL-0P65PCT, STANDARD-INTERNAL-GOST-TRAPEZOIDAL-P2Z2-RUNOUT-TERMINAL-0P7PCT, STANDARD-INTERNAL-GOST-TRAPEZOIDAL-P2Z2-RUNOUT-TERMINAL-0P72PCT, STANDARD-INTERNAL-GOST-TRAPEZOIDAL-P2Z2-RUNOUT-TERMINAL-0P75PCT, STANDARD-INTERNAL-GOST-TRAPEZOIDAL-P2Z2-RUNOUT-TERMINAL-2PCT
+InventorWasAlreadyRunning: False
+InventorOwnership: RUNNER_CREATED
+InventorProcessId: 3332
+InventorProcessStartUtcTicks: 639330199098739847
+InventorInitialDocumentCount: 0
+QuitExistingInventorRequested: False
+RuntimeAuditOptInGate: enabled for this invocation only
+RuntimeAuditOptInGate: closed; Automation endpoint unavailable after run
+Completed: 2026-12-16 14:14:33.458
+Overall: FAIL
+PASS=3 FAIL=6 SKIP=0 WARN=0
+JSON: C:\1\Helivanta-2.8.729\test-results\inventor-runtime-audit\run-failed-20261216-141149-362\runtime-audit.json
+TXT: C:\1\Helivanta-2.8.729\test-results\inventor-runtime-audit\run-failed-20261216-141149-362\runtime-audit.txt
+InventorShutdownStatus: PASS
+InventorShutdownOwnership: RUNNER_CREATED
+InventorShutdownInitialDocumentCount: 0
+InventorShutdownProcessId: 3332
+InventorShutdownDetail: Inventor process exited; no Inventor.exe process remains for the captured PID.
