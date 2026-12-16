@@ -1,0 +1,31 @@
+﻿Helivanta Inventor Runtime Audit Runner (FOCUSED mode)
+Started: 2026-12-16 15:39:19.898
+Project: C:\1\Helivanta-2.8.730
+Output: C:\1\Helivanta-2.8.730\test-results\inventor-runtime-audit\run-failed-20261216-153919-831
+AddInId: {4236F7ED-BF4D-497A-A1E9-14DFBED9B0D6}
+PowerShell: 5.1.19041.6456
+Apartment: STA
+ComBindingMode: raw IDispatch::GetIDsOfNames/Invoke (no ITypeInfo lookup)
+AuditMode: FAILED_CASES_ONLY
+SelectionSource: self-contained profile: C:\1\Helivanta-2.8.730\tools\runtime-audit-profiles\gosttr-runout-diagnostic.json
+ProfileName: GOST-TR-RUNOUT-TERMINAL-DEPTH-SECOND-BRACKET
+SelectedCaseCount: 7
+SelectedCaseNames: STANDARD-INTERNAL-GOST-TRAPEZOIDAL-P2Z2-RUNOUT-DIAGNOSTIC, STANDARD-INTERNAL-GOST-TRAPEZOIDAL-P2Z3-RUNOUT-DIAGNOSTIC, STANDARD-INTERNAL-GOST-TRAPEZOIDAL-P2Z2-RUNOUT-TERMINAL-0P72PCT, STANDARD-INTERNAL-GOST-TRAPEZOIDAL-P2Z2-RUNOUT-TERMINAL-0P73PCT, STANDARD-INTERNAL-GOST-TRAPEZOIDAL-P2Z2-RUNOUT-TERMINAL-0P74PCT, STANDARD-INTERNAL-GOST-TRAPEZOIDAL-P2Z2-RUNOUT-TERMINAL-0P75PCT, STANDARD-INTERNAL-GOST-TRAPEZOIDAL-P2Z2-RUNOUT-TERMINAL-2PCT
+InventorWasAlreadyRunning: False
+InventorOwnership: RUNNER_CREATED
+InventorProcessId: 5856
+InventorProcessStartUtcTicks: 639330251603069660
+InventorInitialDocumentCount: 0
+QuitExistingInventorRequested: False
+RuntimeAuditOptInGate: enabled for this invocation only
+RuntimeAuditOptInGate: closed; Automation endpoint unavailable after run
+Completed: 2026-12-16 15:41:33.781
+Overall: FAIL
+PASS=3 FAIL=4 SKIP=0 WARN=0
+JSON: C:\1\Helivanta-2.8.730\test-results\inventor-runtime-audit\run-failed-20261216-153919-831\runtime-audit.json
+TXT: C:\1\Helivanta-2.8.730\test-results\inventor-runtime-audit\run-failed-20261216-153919-831\runtime-audit.txt
+InventorShutdownStatus: PASS
+InventorShutdownOwnership: RUNNER_CREATED
+InventorShutdownInitialDocumentCount: 0
+InventorShutdownProcessId: 5856
+InventorShutdownDetail: Inventor process exited; no Inventor.exe process remains for the captured PID.
